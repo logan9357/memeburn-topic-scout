@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-11-28T00:58:08.216311+00:00",
-  "topics_suggested": 139,
-  "topics_published": 0,
+  "generated_at": "2026-11-29T00:49:56.534511+00:00",
+  "topics_suggested": 135,
+  "topics_published": 22,
   "by_category": {
-    "tech": {
-      "suggested": 35,
-      "published": 0,
-      "pickup_rate": 0.0,
+    "ai": {
+      "suggested": 29,
+      "published": 5,
+      "pickup_rate": 0.17,
       "avg_pageviews": null
     },
-    "ai": {
+    "tech": {
       "suggested": 31,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "published": 5,
+      "pickup_rate": 0.16,
       "avg_pageviews": null
     },
     "crypto": {
-      "suggested": 19,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 17,
+      "published": 2,
+      "pickup_rate": 0.12,
       "avg_pageviews": null
     },
     "phone": {
-      "suggested": 54,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 58,
+      "published": 10,
+      "pickup_rate": 0.17,
       "avg_pageviews": null
     }
   },
   "by_format": {
     "news": {
-      "suggested": 63,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 62,
+      "published": 10,
+      "pickup_rate": 0.16,
       "avg_pageviews": null
     },
     "explainer": {
-      "suggested": 46,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 45,
+      "published": 5,
+      "pickup_rate": 0.11,
       "avg_pageviews": null
     },
     "comparison": {
       "suggested": 10,
-      "published": 0,
-      "pickup_rate": 0.0,
-      "avg_pageviews": null
-    },
-    "how-to": {
-      "suggested": 15,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "published": 3,
+      "pickup_rate": 0.3,
       "avg_pageviews": null
     },
     "listicle": {
-      "suggested": 5,
+      "suggested": 6,
+      "published": 4,
+      "pickup_rate": 0.67,
+      "avg_pageviews": null
+    },
+    "how-to": {
+      "suggested": 12,
       "published": 0,
       "pickup_rate": 0.0,
       "avg_pageviews": null

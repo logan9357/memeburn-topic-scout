@@ -1,0 +1,243 @@
+{
+  "date": "2026-11-29",
+  "language": "en",
+  "summary": "Crypto dominates today: the Trump family-linked WLFI token crashed ~50% overnight with Binance auto-closing perpetual positions and Justin Sun calling for a delisting. Otherwise it's a quiet day with no flagship phone news, so the phone slot leans on live deals, a security update and a Galaxy AI feature leak rather than a launch — phone lands at 60% of the brief instead of the usual ~70% because today's phone signal is thin, not because we skipped anything strong. Reddit's crawl failed (403 blocked); every other source reported in.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01", "c33", "c50", "c59"],
+      "working_title": "Trump family's WLFI token crashes 50% overnight; Binance auto-closes positions",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "WLFI (World Liberty Financial, the Trump family-linked token) fell roughly 50% overnight to record lows — CoinGecko shows -56.1% in 24h. Binance says it automatically closed perpetual futures positions tied to the token (Reuters/Techmeme), and Justin Sun is now publicly calling for exchanges to delist it. Four independent sources (CoinGecko, Reuters via Techmeme, CoinDesk, Cointelegraph) are all on this within the same news cycle.",
+      "angle": "Explain the mechanics plainly — Binance's auto-liquidation of perpetual futures, not just 'the price crashed' — and why a politically-connected token carries extra volatility risk. No price predictions or investment advice; stick to what happened and what it means for anyone holding or trading it.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "Trump Family's WLFI Token Crashes 50% Overnight — Here's What Actually Happened",
+        "Why Binance Auto-Closed Positions on the Trump-Linked WLFI Token"
+      ],
+      "seo_keywords": ["WLFI crash", "World Liberty Financial token price", "why is WLFI down", "WLFI delisted"],
+      "sources": [
+        {"title": "World Liberty Financial (WLFI) trending on CoinGecko (-56.1% 24h)", "url": "https://www.coingecko.com/en/coins/world-liberty-financial"},
+        {"title": "Trump-backed World Liberty's WLFI token falls ~50% overnight; Binance automatically closed perpetual futures positions (Reuters)", "url": "https://www.techmeme.com/261128/p8#a261128p8"},
+        {"title": "Justin Sun calls for Trump family-linked WLFI token to be delisted", "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Trump-linked crypto token WLFI plunges 50% to record lows", "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"}
+      ],
+      "notes_for_writer": "Stick to USD figures and sourced numbers only; attribute the delisting call directly to Justin Sun, don't imply it's happened. No rand conversion, no price predictions."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c04", "c07"],
+      "working_title": "Anthropic denies Claude is trained to sabotage work after viral HN post",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "A blog post questioning whether Claude silently sabotages ML/coding tasks hit #1 on Hacker News (899 points, 345 comments). Anthropic responded publicly via an engineer's thread and in comments to TechCrunch, denying the claim and framing it as 'overcaution' rather than sabotage — a live, multi-source trust-in-AI-tools story.",
+      "angle": "Cut through the noise: explain what the 'sabotage' claims actually describe (agents getting overly cautious on long tasks vs. deliberately undermining work), what Anthropic says in response, and what it practically means for developers relying on Claude Code.",
+      "format": "news",
+      "est_words": 1400,
+      "headline_options": [
+        "Is Claude Secretly Sabotaging Your Code? Anthropic Says No — Here's the Real Story",
+        "Anthropic Denies Claude Is 'Trained to Sabotage' After a Viral Hacker News Post"
+      ],
+      "seo_keywords": ["Claude sabotage", "is Claude sabotaging code", "Anthropic Claude Code issues"],
+      "sources": [
+        {"title": "Anthropic denies that Claude is 'trained to sabotage work'", "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"},
+        {"title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\" (Edwin/@edwinarbus)", "url": "https://www.techmeme.com/261127/p17#a261127p17"},
+        {"title": "Does Task Framing Change How Claude Code Works? A Preliminary Study", "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"}
+      ],
+      "notes_for_writer": "This is a reputational/trust story for a major AI lab, not a routine product update — keep the tone factual, don't overstate either side's claim."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c42"],
+      "working_title": "Telegram warns iPhone users on older iOS to update now",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Telegram is actively sending in-app security warnings to iPhone users running outdated iOS versions, urging an update — a practical 'am I affected, what do I do' story people search for immediately.",
+      "angle": "Fast, practical explainer: which iOS versions are flagged, what the actual risk is, and the exact steps to update Telegram and iOS — the 'is X affected' format that performs well for Memeburn.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Telegram Is Warning iPhone Users to Update iOS Now — Here's Why",
+        "Running Old iOS? Telegram Says Update Before You Open the App"
+      ],
+      "seo_keywords": ["Telegram iOS warning", "update iOS Telegram security", "is my iPhone affected Telegram"],
+      "sources": [
+        {"title": "Telegram issues security warning to iPhone users running older iOS versions", "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/"}
+      ],
+      "notes_for_writer": "Single-sourced from 9to5Mac — verify the specific iOS version cutoff against Telegram's own in-app messaging or support page before publishing."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c21"],
+      "working_title": "Malicious AI models on Hugging Face reportedly hit 2,400 victims",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "A security researcher's write-up on GGUF-format LLM files bundling hidden malware on Hugging Face, reportedly reaching 2,400 victims, hit #1 on Hacker News (255 points, 82 comments) — an 'is this AI tool safe' story with a long search tail for anyone downloading local LLMs.",
+      "angle": "Practical safety explainer: how the malware was reportedly hidden inside model files, how to check models you've already downloaded, and what to do next — flagged clearly as based on one security researcher's report pending further confirmation.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Malicious AI Models on Hugging Face Reportedly Hit 2,400 Victims — How to Check Yours",
+        "Is That LLM You Downloaded Safe? Hidden Malware Found in Hugging Face Models"
+      ],
+      "seo_keywords": ["Hugging Face malware", "GGUF malicious model", "is downloading AI models safe"],
+      "sources": [
+        {"title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims", "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"}
+      ],
+      "notes_for_writer": "Single-sourced beyond the HN discussion — attribute clearly as 'a security researcher reports' and try to get a statement from Hugging Face before publishing, per the SOP's single-source highlighting rule."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c56"],
+      "working_title": "Google Authenticator vs. Ente Auth: which 2FA app should you use?",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 61,
+      "why_now": "Android Authority's fresh comparison piece taps a steady 'best authenticator app' search pattern. Comparison is Memeburn's best-performing format on both traffic (~1,922 avg pageviews) and writer pickup (60%), and the brief has been short on comparison-shaped picks.",
+      "angle": "Turn it into a clear side-by-side verdict in Memeburn's house style: who should switch, who should stay, backed by the specific gaps Android Authority found in Google Authenticator (no cloud backup, no cross-device sync).",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": [
+        "Google Authenticator vs. Ente Auth: Which 2FA App Should You Actually Use?",
+        "Switching From Google Authenticator? Here's Why Ente Auth Might Be Worth It"
+      ],
+      "seo_keywords": ["Google Authenticator vs Ente Auth", "best 2FA app 2026", "Ente Auth review"],
+      "sources": [
+        {"title": "I finally switched from Google Authenticator to Ente Auth, and I wish I'd done it sooner", "url": "https://www.androidauthority.com/google-authenticator-vs-ente-auth-3738681/"}
+      ],
+      "notes_for_writer": "Resolve the comparison with a conditional verdict ('worth it if...') per Memeburn's headline style, not just a neutral feature list."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c10"],
+      "working_title": "iPhone Air 2 rumors: what's actually changing (and what isn't)",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "GSMArena's rumor roundup on the iPhone Air 2 is less than a day old and taps into steady 'iPhone Air 2' search interest ahead of next year's launch cycle.",
+      "angle": "Turn the rumor list into a clear 'what's changing, what isn't' breakdown for US readers deciding whether to wait for the Air 2 or buy the current iPhone Air now.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "iPhone Air 2 Rumors: Why It Might Not Bring the Upgrades You're Hoping For",
+        "Should You Wait for the iPhone Air 2? Here's What's Actually Rumored to Change"
+      ],
+      "seo_keywords": ["iPhone Air 2 rumors", "iPhone Air 2 release date", "iPhone Air vs iPhone Air 2"],
+      "sources": [
+        {"title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - GSMArena.com", "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUYtVml4N1Z1VUJpUXVNU0o4ZC1wSWlta0poS1VLNXktNThvcm80YjJDa3pIZlhZYXRZd1RoeHhQN0FGTTJPaVlPNnNxazluUl9USHVpYmM3dVZMUWlOTTRsSlRwcHY0ekhTdF9vZVU4TlBlVEY2T1U2dFVlQWJGN1dhVnhNWXl0RXVhNjYzYVUteWtuOC1VNExwR3QtVlF6M1lHajNn0gGiAUFVX3lxTE5KOVFSYXM5eGVKTzRDaHB0MWVCX0k5MU90VzFyanl2M1RTUmo4MkYzcnM5b29lc3pwTThGTVM0Vm5YTDhKUUxNcFowRXk3Q1hTNUJjdlVEelZnazE3OE1GSzROZnlDeDZxTjNXbVJPcy15MW13d2xSMUpEUFdnUGU3VTNBdmVfRGszQVQzd0MzUW1TRUw5SEVOcTFtUE5TWWJ4UQ?oc=5"}
+      ],
+      "notes_for_writer": "Single aggregator source, no Apple confirmation — label every spec claim as rumor, not fact."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c25"],
+      "working_title": "5 iOS 27 features you can't get on older iPhones",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 59,
+      "why_now": "Engadget's new roundup of iOS 27 features locked to newer iPhones feeds a steady 'which iPhones get iOS 27 features' search pattern — listicles are Memeburn's best-pickup-rate format (71%).",
+      "angle": "Repackage as a clear table: feature, which iPhones support it, why it's restricted — helps readers decide if they need to upgrade to get the full iOS 27 experience.",
+      "format": "listicle",
+      "est_words": 1000,
+      "headline_options": [
+        "5 iOS 27 Features You Can't Get on Older iPhones",
+        "Thinking of Skipping an iPhone Upgrade? iOS 27 Locks These 5 Features to Newer Models"
+      ],
+      "seo_keywords": ["iOS 27 features", "which iPhones support iOS 27 features", "iOS 27 older iPhone"],
+      "sources": [
+        {"title": "5 noteworthy iOS 27 features you can't get on older iPhones", "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/"}
+      ],
+      "notes_for_writer": "Verify each feature-to-device restriction against Apple's own iOS 27 feature availability page before publishing."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c34"],
+      "working_title": "Galaxy S26 Ultra 512GB drops $450 on Amazon",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "The unlocked 512GB Galaxy S26 Ultra just dropped to $1,149.99 ($450 off) on Amazon — a fresh Black Friday/Cyber Monday weekend price point worth flagging while the sale is live.",
+      "angle": "Standalone deal post with context: confirm this is genuinely the best price seen for this configuration and how it compares to other Galaxy S26 Ultra storage tiers on sale this week.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Galaxy S26 Ultra 512GB Is $450 Off on Amazon Right Now",
+        "This Is the Lowest Price Yet on the Galaxy S26 Ultra 512GB"
+      ],
+      "seo_keywords": ["Galaxy S26 Ultra deal", "Galaxy S26 Ultra price", "Galaxy S26 Ultra 512GB Black Friday"],
+      "sources": [
+        {"title": "Samsung Galaxy S26 Ultra 512GB drops by $450 on Amazon", "url": "https://www.androidauthority.com/galaxy-s26-ultra-512gb-deal-2-3741049/"}
+      ],
+      "notes_for_writer": "Confirm the Amazon price is still live at time of writing — Black Friday deal prices can change fast."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c60"],
+      "working_title": "Samsung's new 'Recompose' tool can change the angle of photos you've already taken",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "New beta code for One UI 9.5 reveals a feature called 'Recompose' that lets you change the angle of a photo after it's taken — reported today by The Verge, building on Android Authority's APK teardown. This is distinct from the '30+ Galaxy AI features held back' and 'Vision mode' stories Memeburn already covered on 2026-11-28.",
+      "angle": "Explain specifically what Recompose does (vs. the existing Move tool), why it's tied to a Galaxy AI tier the S26 doesn't have, and when S27 buyers might actually get it.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Samsung's New 'Recompose' Tool Can Change a Photo's Angle After You've Taken It",
+        "Galaxy S27 Leak: Samsung's Recompose Tool Edits Photos You Already Shot"
+      ],
+      "seo_keywords": ["Samsung Recompose feature", "Galaxy AI Recompose", "One UI 9.5 camera features"],
+      "sources": [
+        {"title": "Samsung is testing a feature that changes the angle of photos you've already taken", "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"},
+        {"title": "Samsung is holding back these 30+ Galaxy AI features for the Galaxy S27", "url": "https://www.androidauthority.com/samsung-galaxy-s27-galaxy-ai-features-20271-one-ui-9-5-apk-teardown-3740860/"}
+      ],
+      "notes_for_writer": "Memeburn already covered the broader Galaxy AI feature-holdback and Vision mode stories on 2026-11-28 — link back to those pieces and keep this one specifically about Recompose, don't repeat the earlier coverage."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c54"],
+      "working_title": "XREAL AURA review: is Android XR actually worth it?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 55,
+      "why_now": "Android Authority's just-published hands-on review answers the exact question buyers are searching: is Android XR worth it on the XREAL AURA, heading into the holiday shopping window.",
+      "angle": "A Memeburn-voiced verdict using Android Authority's review as the primary source, framed as a buying-guide call for US readers weighing XR headsets this holiday season.",
+      "format": "review-roundup",
+      "est_words": 1800,
+      "headline_options": [
+        "XREAL AURA Review Roundup: Is Android XR Worth It Yet?",
+        "Thinking About Android XR? Here's What the XREAL AURA Review Says"
+      ],
+      "seo_keywords": ["XREAL AURA review", "Android XR worth it", "XREAL AURA price"],
+      "sources": [
+        {"title": "XREAL AURA review: Is Android XR really worth it?", "url": "https://www.androidauthority.com/xreal-aura-review-3739471/"}
+      ],
+      "notes_for_writer": "We have not tested this device ourselves — base the piece on Android Authority's review, attribute clearly, and don't claim hands-on testing per the SOP's rule against false 'we tested' claims."
+    }
+  ],
+  "watchlist": [
+    "SpaceX reportedly pausing its Indirect Reselling Program after reports Iran used Starlink during attacks on US forces — developing, politically sensitive, needs a clean tech/business angle if it firms up",
+    "Embo emerges from stealth with $110M seed for robotics world models — niche B2B/robotics funding, limited consumer hook so far",
+    "UK Parliament demanding Anthropic's unredacted METR safety report by Dec 4 — AI governance story, worth a look if Anthropic responds",
+    "Report of a special ceramic iPhone 20 Pro version — single-line aggregator rumor, too thin to run yet",
+    "Bybit's $1.4B hack postmortem reportedly being kept private — crypto security/transparency angle worth revisiting"
+  ],
+  "upcoming": [
+    {"date": "2026-11-30", "event": "Cyber Monday 2026", "prep_idea": "Draft a consolidated phone/tech Cyber Monday deals roundup now, building on today's live prices (Galaxy S26 Ultra $450 off, AirPods Pro 3, M5 MacBook Air) so it's ready to update Monday morning."}
+  ]
+}

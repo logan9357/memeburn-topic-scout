@@ -1,145 +1,5 @@
 [
   {
-    "brief_date": "2026-11-14",
-    "rank": 1,
-    "working_title": "FAA Ground Stop Halts All US Flights — What Happened and When Flights Resume",
-    "category": "tech",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 88,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 2,
-    "working_title": "ChatGPT Wallet Lets OpenAI's AI Agents Buy Things for You — Here's How It Works",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 82,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 3,
-    "working_title": "Microsoft's Outlook and 365 Outage Is Finally Clearing Up — What Happened and What's Still Broken",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 76,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 4,
-    "working_title": "DOJ Moves to Seize $1.2 Billion From North Korea's Binance Hack — and Warns of a Deepfake Zoom Scam",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 74,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 5,
-    "working_title": "Google Now Lets Gemini Read Your Bank Accounts — Here's What It Can and Can't Do",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 72,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 6,
-    "working_title": "Apple's First Smart Home Doorbell and Cameras Are Here — How They Stack Up Against Ring and Nest",
-    "category": "tech",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 7,
-    "working_title": "Google's November Pixel Update Is Breaking Wi-Fi, Screensavers, and Hiding Private Space — Here's the Fix List",
-    "category": "phone",
-    "urgency": "today",
-    "format": "how-to",
-    "score": 65,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 8,
-    "working_title": "Meta's Muse Can Now Call Businesses for You — But Many Just Hang Up on It",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 9,
-    "working_title": "New Apple TV's YouTube App Is Broken for Some Buyers — Here's the Fix",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 10,
-    "working_title": "Why Bitcoin Just Dropped Below $70,000",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 11,
-    "working_title": "Google Is Killing Pixel's Magic Cue for a New 'Proactive Assistance' Feature",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "news",
-    "score": 57,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 12,
-    "working_title": "Trump Names His CFTC and SEC Picks as US Crypto Trust Charters Get a Green Light",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 56,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 13,
-    "working_title": "Motorola Razr Plus 2024 Is Getting Android 17 — But US Owners Are Still Waiting",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 56,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-14",
-    "rank": 14,
-    "working_title": "Nothing's Headphone (a) Just Hit 45% Off for Black Friday",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "news",
-    "score": 55,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-15",
     "rank": 1,
     "working_title": "Jensen Huang resigns as Nvidia CEO amid scandal with national-security overtones",
@@ -217,7 +77,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/motorola-signature-27-vs-galaxy-a55-vs-oneplus-12r/",
+    "article_title": "Motorola Signature 27 vs Galaxy A55 vs OnePlus 12R: The $1,600 Phone Isn’t the Worst Value Here",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 262.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-15",
@@ -227,7 +92,12 @@
     "urgency": "today",
     "format": "listicle",
     "score": 61,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
+    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
+    "author": "Michael Sacchitello",
+    "hours_to_publish": 189.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-15",
@@ -277,7 +147,12 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/jensen-huang-reinstated-nvidia-ceo/",
+    "article_title": "Jensen Huang Is Back, and Nvidia Won $952 Billion in a Day. Here Are 5 Problems His Return Doesn’t Touch",
+    "author": "Vincee Cole",
+    "hours_to_publish": 218.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-16",
@@ -307,7 +182,12 @@
     "urgency": "today",
     "format": "listicle",
     "score": 73,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
+    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
+    "author": "Michael Sacchitello",
+    "hours_to_publish": 165.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-16",
@@ -377,7 +257,12 @@
     "urgency": "today",
     "format": "news",
     "score": 78,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/jensen-huang-reinstated-nvidia-ceo/",
+    "article_title": "Jensen Huang Is Back, and Nvidia Won $952 Billion in a Day. Here Are 5 Problems His Return Doesn’t Touch",
+    "author": "Vincee Cole",
+    "hours_to_publish": 194.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-17",
@@ -397,7 +282,12 @@
     "urgency": "today",
     "format": "news",
     "score": 75,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/how-to-install-ios-27-3-beta-on-your-iphone/",
+    "article_title": "How to Install iOS 27.3 Beta on Your iPhone",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 119.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-17",
@@ -567,7 +457,12 @@
     "urgency": "evergreen",
     "format": "listicle",
     "score": 61,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/how-to-install-ios-27-3-beta-on-your-iphone/",
+    "article_title": "How to Install iOS 27.3 Beta on Your iPhone",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 95.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-18",
@@ -617,7 +512,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/iphone-18-iphone-air-2-oled-production/",
+    "article_title": "iPhone 18 and iPhone Air 2 Screens Go Into Production by January. The Air 2 Is Reusing Last Year’s Panel",
+    "author": "Vincee Cole",
+    "hours_to_publish": 114.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-19",
@@ -717,7 +617,12 @@
     "urgency": "today",
     "format": "listicle",
     "score": 85,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
+    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
+    "author": "Michael Sacchitello",
+    "hours_to_publish": 45.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-21",
@@ -817,7 +722,12 @@
     "urgency": "today",
     "format": "comparison",
     "score": 78,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
+    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
+    "author": "Michael Sacchitello",
+    "hours_to_publish": 21.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-22",
@@ -867,7 +777,12 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/honor-700-vs-vivo-v80/",
+    "article_title": "Honor 700 vs Vivo V80: The Cheaper Phone Has the Faster Chip, the Longer Zoom and the Bigger Battery",
+    "author": "Vincee Cole",
+    "hours_to_publish": 146.4,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-22",
@@ -917,7 +832,12 @@
     "urgency": "today",
     "format": "news",
     "score": 75,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
+    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
+    "author": "Michael Sacchitello",
+    "hours_to_publish": -2.4,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-23",
@@ -967,7 +887,12 @@
     "urgency": "today",
     "format": "news",
     "score": 68,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/tesla-fsd-v15-reality-view/",
+    "article_title": "Tesla’s FSD v15 Draws Your Street With AI Video Instead of a Game Engine",
+    "author": "Vincee Cole",
+    "hours_to_publish": 42.3,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-23",
@@ -977,7 +902,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 68,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/kraken-bitcoin-crash-17k/",
+    "article_title": "Bitcoin Briefly Crashed to $17K on Kraken. Here’s What Actually Happened",
+    "author": "Vincee Cole",
+    "hours_to_publish": 46.3,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-23",
@@ -1017,7 +947,12 @@
     "urgency": "today",
     "format": "news",
     "score": 71,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/claude-ship-lets-ai-approve-ai-code/",
+    "article_title": "Claude Ship Lets AI Approve AI-Written Code. Who’s Still Accountable?",
+    "author": "Vincee Cole",
+    "hours_to_publish": 71.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-24",
@@ -1027,7 +962,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/iphone-18e-camera-island/",
+    "article_title": "iPhone 18e Camera Island Leak: Apple’s Cheapest iPhone Gets a Bigger Bump, but Still One Lens",
+    "author": "Vincee Cole",
+    "hours_to_publish": 57.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-24",
@@ -1087,7 +1027,12 @@
     "urgency": "today",
     "format": "news",
     "score": 56,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-a27-5g-vs-motorola-edge-70-neo/",
+    "article_title": "Galaxy A27 5G vs Motorola Edge 70 Neo: Motorola Packs 40% More Battery, Samsung Keeps the Ultrawide and the Updates",
+    "author": "Vincee Cole",
+    "hours_to_publish": 18.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-24",
@@ -1107,7 +1052,12 @@
     "urgency": "today",
     "format": "comparison",
     "score": 78,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/motorola-signature-27-vs-galaxy-a55-vs-oneplus-12r/",
+    "article_title": "Motorola Signature 27 vs Galaxy A55 vs OnePlus 12R: The $1,600 Phone Isn’t the Worst Value Here",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 22.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-25",
@@ -1157,7 +1107,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/bitcoin-pump-and-fell-back-after-ai-trade-recovery/",
+    "article_title": "Nvidia Won Back 80% of Its Losses. Bitcoin Won Back 25%. Why the AI Rebound Is Leaving Crypto Behind?",
+    "author": "Vincee Cole",
+    "hours_to_publish": 49.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-25",
@@ -1197,7 +1152,12 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -1217,7 +1177,12 @@
     "urgency": "today",
     "format": "news",
     "score": 73,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -1237,7 +1202,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 65,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/",
+    "article_title": "New York Bans AI Chatbot Toys for 5 Years, Starting February 22",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 24.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -1386,6 +1356,106 @@
     "category": "phone",
     "urgency": "evergreen",
     "format": "explainer",
+    "score": 55,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 1,
+    "working_title": "OpenAI countersues Apple over trade secrets — what it means for ChatGPT on iPhone",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 85,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 2,
+    "working_title": "Black Friday weekend 2026: M6 MacBook Pro hits a new all-time low $250 off",
+    "category": "phone",
+    "urgency": "today",
+    "format": "listicle",
+    "score": 83,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 3,
+    "working_title": "iPhone 18 Pro Max vs. Pixel 11 Pro XL: which 2026 flagship actually wins?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 4,
+    "working_title": "Samsung is holding back 30+ Galaxy AI features for the Galaxy S27",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 5,
+    "working_title": "NY AG wins $1.37 billion judgment against NovaTech crypto fraud founders",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 6,
+    "working_title": "Is Allstate down? The outage affecting its app, site and roadside assistance",
+    "category": "tech",
+    "urgency": "today",
+    "format": "news",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 7,
+    "working_title": "Samsung's camera app is getting a Siri-style AI 'Vision mode'",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 8,
+    "working_title": "iPhone 18 and iPhone 18e production reportedly delayed again",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 9,
+    "working_title": "iOS 27.2 has two new CarPlay improvements — here's what's new",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-28",
+    "rank": 10,
+    "working_title": "Samsung Galaxy A38 benchmark leak confirms its chipset",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "news",
     "score": 55,
     "published": false
   }
