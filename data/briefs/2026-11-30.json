@@ -1,0 +1,237 @@
+{
+  "date": "2026-11-30",
+  "language": "en",
+  "summary": "AI/crypto crossover dominates: cryptography-breakthrough rumors around Anthropic have multiple outlets buzzing even though nothing is actually confirmed broken, and CZ's on-the-record pushback against Netflix's FTX show gives crypto a rare pop-culture hook. Phone news is thin today (no flagship launch, mostly spec-leak headlines and Black Friday/Cyber Monday deals) so phone lands at 40% instead of the usual ~70% — widened the net with deals and an evergreen listicle rather than forcing weak filler. Reddit's crawl failed (403 blocked); every other source reported in.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01", "c14"],
+      "working_title": "No, AI hasn't broken encryption (yet) — what the Anthropic cryptography rumors actually say",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "21 cryptographers from Stanford/MIT/Johns Hopkins formed an incident review group after an Anthropic engineer (Steve Weis) shared a link to it, sparking rumors that an AI lab cracked a theoretical cryptography barrier. Three independent outlets (Techmeme/CyberScoop, The Decoder, CoinDesk) covered it within hours, and Cointelegraph's crypto digest flags Ethereum prioritizing quantum/AI defenses as a result. Checked against the primary source: Weis himself says his post 'should not be taken as any sort of announcement,' and Scott Aaronson says the real breakthrough 'won't put any currently deployed cryptosystems in immediate danger' — only further unverified rumors claim more.",
+      "angle": "Be the clear-headed explainer, not the hype: lay out exactly what's confirmed (a review group exists, a statement is forthcoming) versus what's rumor (any actual break), quoting Weis's own walk-back and Aaronson's own caveat, while explaining what the review group's eventual statement would mean for everyday encryption if it ever escalates.",
+      "format": "explainer",
+      "est_words": 1400,
+      "headline_options": [
+        "No, AI Hasn't Broken Encryption (Yet) — What the Anthropic Cryptography Rumors Actually Say",
+        "A Cryptography Panel Is Prepping a Statement After AI-Breakthrough Rumors Go Viral: Here's What We Know"
+      ],
+      "seo_keywords": ["AI breaks encryption rumor", "Anthropic cryptography breakthrough", "is my encryption safe from AI", "cryptography incident review group"],
+      "sources": [
+        {"title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs (Greg Otto/CyberScoop via Techmeme)", "url": "https://www.techmeme.com/261129/p15#a261129p15"},
+        {"title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier", "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"},
+        {"title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption", "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"},
+        {"title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler's Digest", "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Lock these down before publishing: (1) Steve Weis (Anthropic) explicitly said his post was not an announcement; (2) Scott Aaronson says the confirmed-coming breakthrough poses no immediate danger to deployed cryptosystems — further 'more far-reaching' rumors are unverified; (3) the Cryptography Incident Review Group has not published its statement yet. Do not headline this as 'AI broke encryption' — it hasn't, per the primary sources."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c40"],
+      "working_title": "CZ calls Netflix's FTX show 'outrageously false' — here's what he's disputing",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 74,
+      "why_now": "Former Binance CEO Changpeng Zhao (CZ) publicly called Netflix's FTX dramatization 'The Altruists' 'outrageously false' (CoinDesk), specifically disputing a scene that shows him coaching Sam Bankman-Fried to front-run customers for Alameda's benefit — a fresh, quotable rebuttal as the show generates social buzz.",
+      "angle": "Break down CZ's specific claims point by point against what's publicly documented about the CZ–SBF relationship (they met roughly five times; Binance and FTX were competitors) — the clean factual breakdown the true-crime-meets-crypto audience is searching for.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "CZ Calls Netflix's FTX Show 'Outrageously False' — Here's What He's Disputing",
+        "Binance's CZ Pushes Back on Netflix's 'The Altruists': What's True and What Isn't"
+      ],
+      "seo_keywords": ["CZ Netflix FTX show", "The Altruists Netflix true story", "CZ Changpeng Zhao FTX", "is The Altruists accurate"],
+      "sources": [
+        {"title": "Binance founder CZ blasts 'outrageously false' Netflix FTX show 'The Altruists'", "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"}
+      ],
+      "notes_for_writer": "Single-sourced from CoinDesk — CZ himself says he hasn't watched the full show, only clips circulating on X. Verify the show's actual premiere date and synopsis from Netflix directly, and frame disputed scenes as CZ's claims, not established fact."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c18"],
+      "working_title": "Nvidia's Jensen Huang is testifying before Congress this week — here's what to expect",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "The Verge reports Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, with General Counsel Tim Teter also facing a closed-door session with House intelligence and foreign affairs committees — a concrete, dated hearing for the world's most valuable chipmaker.",
+      "angle": "Preview piece: which committees are involved and why (chip export policy, China exposure), what's at stake for Nvidia, and what US readers should watch for — without speculating on the outcome before it happens.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Nvidia's Jensen Huang Is Testifying Before Congress This Week — Here's What to Expect",
+        "Why Jensen Huang Is Headed to Capitol Hill: Nvidia's Congress Testimony, Explained"
+      ],
+      "seo_keywords": ["Jensen Huang Congress testimony", "Nvidia Congress hearing", "Jensen Huang Senate", "Nvidia chip export hearing"],
+      "sources": [
+        {"title": "Jensen Huang scheduled to testify before Congress this week", "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"}
+      ],
+      "notes_for_writer": "Confirm the exact hearing day/time and committee names close to publish — 'this week' is relative to Nov 29 per The Verge."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c30"],
+      "working_title": "These US states just said no to Apple Wallet driver's licenses",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "9to5Mac reports Florida (Gov. DeSantis citing digital-ID overreach concerns) and Rhode Island (citing low TSA/airport demand) recently declined to support Apple Wallet driver's licenses, even as the feature keeps expanding to more states — a concrete, quote-backed 'which states' story.",
+      "angle": "Practical state-by-state breakdown: who already has it, who just said no and why, and what it means if you're traveling with an Apple Wallet ID this holiday season — matches the exact 'is my state included' search intent.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "These US States Just Said No to Apple Wallet Driver's Licenses",
+        "Apple Wallet ID Won't Work in These US States — Here's Why"
+      ],
+      "seo_keywords": ["Apple Wallet driver's license states", "which states support Apple Wallet ID", "Florida Apple Wallet license", "Apple digital ID"],
+      "sources": [
+        {"title": "These US states recently said 'no' to Apple Wallet driver's licenses", "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/"}
+      ],
+      "notes_for_writer": "Pull the current full list of supported states from Apple's own support page to pair with the Florida/Rhode Island holdouts — 9to5Mac's piece references other articles for the complete list rather than stating it inline."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c33"],
+      "working_title": "Samsung Galaxy S25 series reportedly hit with a US sales ban",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "GSMArena is reporting a US sales ban affecting the Galaxy S25 series — a rare, high-stakes headline for a current flagship. Today's crawl only captured the headline, not the underlying cause (patent dispute vs. regulatory action), so this needs verification before it's written up.",
+      "angle": "If confirmed: explain plainly what's banned, why, and what it means for current S25 owners and Black Friday-weekend shoppers. If the underlying story turns out narrower than 'sales ban' implies, scale the headline back accordingly rather than overstating it.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Samsung Galaxy S25 Series Reportedly Hit With a US Sales Ban — What We Know So Far",
+        "Why the Galaxy S25 Might Be Pulled From US Shelves"
+      ],
+      "seo_keywords": ["Galaxy S25 sales ban", "Galaxy S25 US ban", "is Galaxy S25 banned", "Samsung Galaxy S25 news"],
+      "sources": [
+        {"title": "Samsung Galaxy S25 series faces a sales ban in the US - GSMArena.com news", "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOG5YTXJvN2VUYXRKODktcE01YlRQcDhwMkR6STYyTWF5NHh5OHpvX0FBeU5vQ3lWR0xyOWtmXzJwUDAtZEZBWlJVcFZRdkJ2RTdxM01lQ3ZiTkRhNGZ4Z2Mtc3Z4Vk41UlZ4akxPeTRmdXdmTjBJMXBIZExFVWc3SVZ2ZnJjVkFlbmJ1dU9KeFVrcVZZdEpZc9IBlAFBVV95cUxOTHlVVlc0RWZqTGw5SlpvWmh6TndlR1R4RmF4dmtneU92X2pnVld4VDhKc0huZlpWcVVkMWo1dnEzQjdNQ0NkeGlmVUVIbnl4YWdCZHVqVk84XzhpR2lfMW9MVnZhdzk5RkhKX244NTAzajNqUllYd0p1aDlGd1Z6UjBBRWR0Zk5SUmRhLS1TVFFVM0Q1?oc=5"}
+      ],
+      "notes_for_writer": "IMPORTANT: the crawl captured only the headline for this story, no body text. Read the full GSMArena article before writing anything, confirm the actual scope/cause of the ban, and do not publish based on the headline alone. If the facts are thinner than they appear, downgrade to a short news item or hold entirely."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c22"],
+      "working_title": "Smart glasses are getting banned from schools, courts, and cinemas — here's where",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Wired (via Techmeme) rounds up a fast-growing list of curbs on camera-equipped smart glasses like Meta's — Australian and Utah schools, UK and New York courts, cinemas and pools — as privacy backlash builds and some countries weigh outright bans.",
+      "angle": "Turn the roundup into a clear, US-reader-focused list: which US states/venues have already restricted smart glasses, the stated reasoning (covert recording, consent), and what wearers should know before bringing Ray-Ban Metas somewhere unfamiliar.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Smart Glasses Are Getting Banned From Schools, Courts, and Cinemas — Here's Where",
+        "Think Twice Before Wearing Meta Ray-Bans Here: The Growing List of Smart Glasses Bans"
+      ],
+      "seo_keywords": ["smart glasses ban", "Meta Ray-Ban banned", "where are smart glasses not allowed", "smart glasses privacy law"],
+      "sources": [
+        {"title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools (Matt Burgess/Wired)", "url": "https://www.techmeme.com/261129/p13#a261129p13"}
+      ],
+      "notes_for_writer": "Prioritize the US-specific examples (Utah schools, New York courts) over the international ones for a US audience; verify each restriction against primary venue/school-district policy where possible."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c17"],
+      "working_title": "Smart contact lenses and smart bandages are the next wearable frontier",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "TechCrunch profiles two startups putting electronics directly onto the human eye (contact lenses) and skin (bandages) — a tangible next step beyond today's wrist-based wearables.",
+      "angle": "Explainer framed around what these devices actually do and when you might realistically get one, grounded in the two specific startups TechCrunch covers rather than speculative sci-fi claims.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Smart Contact Lenses and Smart Bandages Are the Next Wearable Frontier",
+        "Forget Your Smartwatch: Startups Are Putting Sensors on Your Eyes and Skin"
+      ],
+      "seo_keywords": ["smart contact lenses", "smart bandage wearable tech", "wearable tech on your body 2026", "future of wearables"],
+      "sources": [
+        {"title": "From smart contact lenses to smart bandages, tech is getting closer to the human body", "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"}
+      ],
+      "notes_for_writer": "Stick to what TechCrunch reports about these two startups specifically — don't extrapolate consumer availability or pricing that isn't in the source."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c47"],
+      "working_title": "The best Android emulators in 2026, ranked",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Android Authority refreshed its best-emulators roundup for 2026, covering original Xbox and PS2 through PS3 and PC — emulator searches are a steady, evergreen Android pattern, and listicle is Memeburn's best-pickup-rate format (71%).",
+      "angle": "Rewrite in Memeburn's own voice with a clear top-pick call-out, not just a reformatted list — verify each emulator is still actively maintained and available before publishing, since availability shifts often.",
+      "format": "listicle",
+      "est_words": 1800,
+      "headline_options": [
+        "The Best Android Emulators in 2026, Ranked",
+        "Want to Play Retro Games on Android? These Are 2026's Best Emulators"
+      ],
+      "seo_keywords": ["best Android emulators 2026", "PS2 emulator Android", "Xbox emulator Android", "best retro gaming emulator Android"],
+      "sources": [
+        {"title": "These are the best new emulators for Android in 2026", "url": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319/"}
+      ],
+      "notes_for_writer": "Confirm current download links before publishing, and keep Memeburn's standard legal disclaimer (emulators are legal, ROMs are a gray area)."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c46"],
+      "working_title": "Shoppers let AI agents spend over $10,000 on Black Friday, Stripe data shows",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "The Decoder reports Stripe data shows AI shopping-agent transaction volume rose 36% from the previous record this Black Friday, with spending nearly doubling week-over-week and a third of shoppers using an AI agent for the first time — concrete numbers while Black Friday/Cyber Monday coverage is still live.",
+      "angle": "Quick data-driven piece: what Stripe's numbers actually show, what 'letting an AI agent spend $10,000' looks like in practice, and the obvious reader follow-up — how to set spending limits if you try this yourself.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Shoppers Let AI Agents Spend Over $10,000 on Black Friday, Stripe Data Shows",
+        "AI Shopping Agents Had Their Biggest Black Friday Yet — Here's the Data"
+      ],
+      "seo_keywords": ["AI shopping agents Black Friday", "AI agent Black Friday spending", "Stripe AI agent data", "AI agents online shopping"],
+      "sources": [
+        {"title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows", "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"}
+      ],
+      "notes_for_writer": "Attribute all figures directly to Stripe via The Decoder; don't round up or extrapolate beyond the reported numbers."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c39"],
+      "working_title": "The 512GB SanDisk Extreme microSD card is $65 off right now",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "Android Authority confirms the 512GB SanDisk Extreme (245MB/s read speeds) is down to $119.99, $65 off and its best price in six months — a live, verifiable Black Friday/Cyber Monday weekend deal.",
+      "angle": "Quick standalone deal post: confirm the price is still live at publish time and note what device types (phones, Switch, cameras) this card suits best.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "The 512GB SanDisk Extreme microSD Card Is $65 Off Right Now",
+        "This SanDisk 512GB microSD Card Just Hit Its Best Price in 6 Months"
+      ],
+      "seo_keywords": ["SanDisk Extreme 512GB deal", "best microSD card deal", "SanDisk microSD Black Friday"],
+      "sources": [
+        {"title": "Save 35% on the 512GB SanDisk Extreme microSD card", "url": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057/"}
+      ],
+      "notes_for_writer": "Verify the price is still live on Amazon before publishing — Cyber Monday deal prices change fast."
+    }
+  ],
+  "watchlist": [
+    "Trump-backed WLFI token 'takes another dive' — continuing an already-covered story (2026-11-29 brief), watch for a genuinely new development before running again",
+    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain — standard DeFi hack, could develop",
+    "Leopold Aschenbrenner's leaked Q3 letter going viral (Gavin Baker vs. Musk on AI-moat claims) — AI-industry VC drama, watch if it escalates beyond X",
+    "Sources: Nvidia asks neoclouds for customer lists before allocating chips (The Information) — could tie into this week's Jensen Huang Congress testimony if it comes up",
+    "EVAA Protocol / FIGHT trending +250-400% on CoinGecko — micro-cap pumps, scam risk, not worth a pick unless it sustains"
+  ]
+}

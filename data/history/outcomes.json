@@ -1,135 +1,5 @@
 [
   {
-    "brief_date": "2026-11-15",
-    "rank": 1,
-    "working_title": "Jensen Huang resigns as Nvidia CEO amid scandal with national-security overtones",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 92,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 2,
-    "working_title": "OpenAI launches ChatGPT Wallet, letting its AI agents shop and pay for you",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 84,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 3,
-    "working_title": "What actually caused Friday's nationwide FAA ground stop",
-    "category": "tech",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 81,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 4,
-    "working_title": "SpaceX catches Starship for the first time, ending Flight 15",
-    "category": "tech",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 5,
-    "working_title": "Bitcoin falls to a 3-month low as US ETFs keep bleeding money",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 76,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 6,
-    "working_title": "Tesla opens Cybercab 'personal use' pre-orders — but read the fine print",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 72,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 7,
-    "working_title": "Why GPU prices never came down: Nvidia's financing deals, explained",
-    "category": "ai",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 8,
-    "working_title": "Motorola Signature 27 vs. Samsung Galaxy S25+: which should you buy?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 64,
-    "published": true,
-    "article_url": "https://memeburn.com/motorola-signature-27-vs-galaxy-a55-vs-oneplus-12r/",
-    "article_title": "Motorola Signature 27 vs Galaxy A55 vs OnePlus 12R: The $1,600 Phone Isn’t the Worst Value Here",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 262.8,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 9,
-    "working_title": "The best early Black Friday tech deals so far",
-    "category": "tech",
-    "urgency": "today",
-    "format": "listicle",
-    "score": 61,
-    "published": true,
-    "article_url": "https://memeburn.com/trezor-black-friday-sale/",
-    "article_title": "Trezor Black Friday Sale 2026: Best Deals and Discounts",
-    "author": "Michael Sacchitello",
-    "hours_to_publish": 189.6,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 10,
-    "working_title": "9 iPhone Duo settings worth changing right now",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 59,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 11,
-    "working_title": "Anthropic says your old Claude prompting habits are slowing you down",
-    "category": "ai",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 57,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-15",
-    "rank": 12,
-    "working_title": "The hidden Android menu that shows what's draining your battery",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 55,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-16",
     "rank": 1,
     "working_title": "ULA's Vulcan rocket fails, destroys 40 Amazon Leo internet satellites",
@@ -282,12 +152,7 @@
     "urgency": "today",
     "format": "news",
     "score": 75,
-    "published": true,
-    "article_url": "https://memeburn.com/how-to-install-ios-27-3-beta-on-your-iphone/",
-    "article_title": "How to Install iOS 27.3 Beta on Your iPhone",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 119.0,
-    "pageviews": null
+    "published": false
   },
   {
     "brief_date": "2026-11-17",
@@ -457,12 +322,7 @@
     "urgency": "evergreen",
     "format": "listicle",
     "score": 61,
-    "published": true,
-    "article_url": "https://memeburn.com/how-to-install-ios-27-3-beta-on-your-iphone/",
-    "article_title": "How to Install iOS 27.3 Beta on Your iPhone",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 95.0,
-    "pageviews": null
+    "published": false
   },
   {
     "brief_date": "2026-11-18",
@@ -1456,6 +1316,106 @@
     "category": "phone",
     "urgency": "evergreen",
     "format": "news",
+    "score": 55,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 1,
+    "working_title": "Trump family's WLFI token crashes 50% overnight; Binance auto-closes positions",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "news",
+    "score": 78,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 2,
+    "working_title": "Anthropic denies Claude is trained to sabotage work after viral HN post",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 3,
+    "working_title": "Telegram warns iPhone users on older iOS to update now",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 63,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 4,
+    "working_title": "Malicious AI models on Hugging Face reportedly hit 2,400 victims",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 5,
+    "working_title": "Google Authenticator vs. Ente Auth: which 2FA app should you use?",
+    "category": "tech",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 61,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 6,
+    "working_title": "iPhone Air 2 rumors: what's actually changing (and what isn't)",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 7,
+    "working_title": "5 iOS 27 features you can't get on older iPhones",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "listicle",
+    "score": 59,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 8,
+    "working_title": "Galaxy S26 Ultra 512GB drops $450 on Amazon",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 9,
+    "working_title": "Samsung's new 'Recompose' tool can change the angle of photos you've already taken",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 57,
+    "published": false
+  },
+  {
+    "brief_date": "2026-11-29",
+    "rank": 10,
+    "working_title": "XREAL AURA review: is Android XR actually worth it?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "review-roundup",
     "score": 55,
     "published": false
   }

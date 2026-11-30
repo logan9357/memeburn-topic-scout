@@ -1,0 +1,2864 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T00:56:38.853967+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "category": "ai",
+      "prescore": 53.7,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+          "url": "https://www.techmeme.com/261129/p15#a261129p15",
+          "published": "2026-11-29T22:25:00+00:00",
+          "summary": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+          "published": "2026-11-29T19:04:31+00:00",
+          "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography ",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+          "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+          "published": "2026-11-29T18:27:05+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c01"
+    },
+    {
+      "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+      "category": "tech",
+      "prescore": 42.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+          "url": "https://www.techmeme.com/261129/p14#a261129p14",
+          "published": "2026-11-29T19:55:02+00:00",
+          "summary": "Luke Fountain / CNBC : SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service — Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service …",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "published": "2026-11-29T19:46:59+00:00",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "signal": {}
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+      "category": "ai",
+      "prescore": 38.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agents"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+          "url": "https://www.techmeme.com/261129/p6#a261129p6",
+          "published": "2026-11-29T06:35:00+00:00",
+          "summary": "Financial Times : Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices — Investors seek assurance that firms will adapt to the technology with new billing practices — US law firms considering a sale …",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "AI agents can already move money — who is accountable when they get it wrong?",
+          "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-11-29T11:30:00+00:00",
+          "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+          "signal": {}
+        }
+      ],
+      "id": "c03"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "category": "ai",
+      "prescore": 37.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 9.8,
+        "crypto_trending": 0,
+        "freshness": 7.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 589,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "agent"
+        ],
+        "crypto": [
+          "token"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published": "2026-11-29T10:46:31+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 589,
+            "hn_comments": 294
+          }
+        }
+      ],
+      "id": "c04"
+    },
+    {
+      "title": "Banned from Google?",
+      "category": "tech",
+      "prescore": 37.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.9,
+        "crypto_trending": 0,
+        "freshness": 14.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 175,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/",
+          "published": "2026-11-29T23:02:27+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 175,
+            "hn_comments": 81
+          }
+        }
+      ],
+      "id": "c05"
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "category": "ai",
+      "prescore": 35.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 5.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 303,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+          "published": "2026-11-29T16:24:27+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 303,
+            "hn_comments": 82
+          }
+        }
+      ],
+      "id": "c06"
+    },
+    {
+      "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+      "category": "ai",
+      "prescore": 35.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 19.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gpt",
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+          "url": "https://www.techmeme.com/261129/p2#a261129p2",
+          "published": "2026-11-29T05:55:15+00:00",
+          "summary": "Stephen Morris / Financial Times : Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months — Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+          "published": "2026-11-28T11:12:30+00:00",
+          "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows to",
+          "signal": {}
+        }
+      ],
+      "id": "c07"
+    },
+    {
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "category": "ai",
+      "prescore": 35.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.9,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 52,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Claude and I Found a Dwarf Planet Candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "published": "2026-11-29T23:39:37+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 52,
+            "hn_comments": 31
+          }
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
+          "url": "https://www.techmeme.com/261129/p16#a261129p16",
+          "published": "2026-11-30T00:50:15+00:00",
+          "summary": "Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies — Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market …",
+          "signal": {}
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "category": "ai",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.2,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 134,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "published": "2026-11-29T19:54:02+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 134,
+            "hn_comments": 70
+          }
+        }
+      ],
+      "id": "c10"
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "category": "phone",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.2,
+        "crypto_trending": 0,
+        "freshness": 14.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 11,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "ios"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Porting Old Llamasoft Games to iOS",
+          "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+          "published": "2026-11-29T23:37:49+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 11,
+            "hn_comments": 1
+          }
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "What was the best phone of 2026? Vote for your favorites - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "What was the best phone of 2026? Vote for your favorites - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGpFQnFTdktDUFRXUTZHMC1PbnNwUlA3ZlMzdWRoU0IwS2x0bFhkWWQwRDl0ZjREdG9rUUV1MjJObVM1Mk5Ga2l6N0xOeDI4aGVwWjJiT2hQazVnRGlkNDhMMlNqSTNvNUd1cWwzdkwxamlhd2taWldoX0txcHEwekJyelJtUGMyd0FkX1hiU0Q0RVJUV1pwRkhKTdIBlwFBVV95cUxNNUt5cHNFekU4WWZDSnoyQ3NJcHdOTHpDNVc2d1A4VnN4OWxOWFpZWjhYWnJ6TXpUejNwSkktY2F6Uy0zOTZQUFowQVpCZHZHUHhUel9CVll6OWo1d19Oelo3T2lTZWtfc0RFQ3NiT1VKZEZERjBwNTRkbjk3RWg4WnQxM0JiVXlfaTQ3RlY2S25LVnpqVlJn?oc=5",
+          "published": "2026-11-29T18:02:02+00:00",
+          "summary": "What was the best phone of 2026? Vote for your favorites - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "What was the best phone of 2026? Vote for your favorites - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LU3c2R3BFN253ZVMzdXJPYjNNbU9Cb25iR0NvVEhwdnF2a2YzbDBEOG80SHlJNG10T1piWEZ6eTVXQjZvV3YyMEhZVy05WTMwX0lYSTh3?oc=5",
+          "published": "2026-11-30T00:00:00+00:00",
+          "summary": "What was the best phone of 2026? Vote for your favorites - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c13"
+    },
+    {
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "category": "crypto",
+      "prescore": 34.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ],
+        "crypto": [
+          "ethereum",
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-11-29T23:10:47+00:00",
+          "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+          "signal": {}
+        }
+      ],
+      "id": "c14"
+    },
+    {
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "category": "crypto",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.3
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+          "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+          "published": "2026-11-29T22:37:00+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "category": "crypto",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Prediction market court moves will take some time: State of Crypto",
+          "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+          "published": "2026-11-29T22:22:44+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c16"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "category": "phone",
+      "prescore": 33.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "wearable"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "published": "2026-11-29T21:54:57+00:00",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "signal": {}
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "category": "ai",
+      "prescore": 33.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang scheduled to testify before Congress this week",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "published": "2026-11-29T21:43:48+00:00",
+          "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+          "signal": {}
+        }
+      ],
+      "id": "c18"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "category": "ai",
+      "prescore": 33.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "published": "2026-11-29T21:29:31+00:00",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "signal": {}
+        }
+      ],
+      "id": "c19"
+    },
+    {
+      "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor",
+          "motorola"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0xBTmYzSmNsYnN1VlFfTGgxVGE3SDRnZEE5TEpjN0c1MWdpRmJNa3c3cVZJWFRhWFozWE9pYkl4YVBjQUNoSk1HVzZlcGFkVnk0aUNPNlVwUFNyN0lnbTNkOUlFYjdkeG9HNU9GVUg3YUVzZFNHTTNsdmw5Rzl2blFhSVA2Z1UtMUFodHZDaDBBbWwtN3B3OVpTRE5qVHBUMUpERdIBoAFBVV95cUxOTzZERFNXVXVTRmVRMGtTWGZUSndCMTdwU0NNeEZ4SHA1VDFEdW5DckNRbHJ2ZWZvQm94N3dUdnFqS2trOGVQYzJDbV9FYUE0NFVrRGpDUUdvYjhpUmNZQzdWejd5czFpY0o1bU1zOUJTTm02cmhtRVB0T0NZNHp0Um41UDlvbURaMldFdkdpa05jdEpmLVQzSTVaRGRUNWI5?oc=5",
+          "published": "2026-11-29T21:01:02+00:00",
+          "summary": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZVFhbGl2UnJCQUZwSmRfZFRWVGVQamdtNjhmM0JVeGVRaGhPd1lXbXd2aGkzQkxSS3FaSG5PamJsQldZVzh0QUVLOUVQcVliM0RiaTR3?oc=5",
+          "published": "2026-11-29T21:05:23+00:00",
+          "summary": "Motorola Edge 70 Neo, Honor 700 series arrive, Week 48 in review GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Is the newsletter business slowing down?",
+      "category": "ai",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Is the newsletter business slowing down?",
+          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "published": "2026-11-29T20:20:12+00:00",
+          "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+          "signal": {}
+        }
+      ],
+      "id": "c21"
+    },
+    {
+      "title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+      "category": "tech",
+      "prescore": 32.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+          "url": "https://www.techmeme.com/261129/p13#a261129p13",
+          "published": "2026-11-29T19:30:02+00:00",
+          "summary": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans — Don't want some creep filming you with smart glasses? You're not alone. From the US to Australia, businesses and other institutions …",
+          "signal": {}
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+      "category": "ai",
+      "prescore": 31.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai",
+          "chatgpt"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
+          "url": "https://www.techmeme.com/261129/p12#a261129p12",
+          "published": "2026-11-29T18:50:01+00:00",
+          "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with. He thought A.I. could help.",
+          "signal": {}
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "Trump-backed crypto token takes another dive",
+      "category": "crypto",
+      "prescore": 31.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.3
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto",
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Trump-backed crypto token takes another dive",
+          "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+          "published": "2026-11-29T18:38:49+00:00",
+          "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+      "category": "ai",
+      "prescore": 31.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
+          "url": "https://www.techmeme.com/261129/p11#a261129p11",
+          "published": "2026-11-29T18:10:00+00:00",
+          "summary": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late — Good morning! Phoebe and Qianer here. As Nvidia CEO, Jensen Huang has always kept a close eye on how Nvidia chips are doled …",
+          "signal": {}
+        }
+      ],
+      "id": "c25"
+    },
+    {
+      "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+      "category": "ai",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
+          "url": "https://www.techmeme.com/261129/p10#a261129p10",
+          "published": "2026-11-29T17:35:01+00:00",
+          "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more — Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is roiling the tech community.",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "category": "tech",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "ev"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+          "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+          "published": "2026-11-29T17:35:00+00:00",
+          "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+          "published": "2026-11-29T17:06:00+00:00",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Substack's revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Substack's revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ (Wall Street Journal)",
+          "url": "https://www.techmeme.com/261129/p9#a261129p9",
+          "published": "2026-11-29T17:00:13+00:00",
+          "summary": "Wall Street Journal : Substack's revenue growth is slowing and 2026 saw CFO, product lead, others depart; investor note: Beehiiv missed Q3 sales target and sign-ups were down 20%+ — Substack is losing executives and top talent, while upstart Beehiiv missed its third-quarter revenue target — The newsletter boom is losing steam.",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
+      "category": "tech",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
+          "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
+          "published": "2026-11-29T16:27:12+00:00",
+          "summary": "Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "EVAA Protocol (EVAA) trending on CoinGecko (+258.9% 24h)",
+      "category": "crypto",
+      "prescore": 30.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "ethereum",
+          "eth"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-11-29",
+          "title": "Trump family's WLFI token crashes 50% overnight; Binance auto-closes positions"
+        }
+      ],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "EVAA Protocol (EVAA) trending on CoinGecko (+258.9% 24h)",
+          "url": "https://www.coingecko.com/en/coins/evaa-protocol",
+          "published": "2026-11-30T00:56:34.701564+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": 258.852225090534,
+            "market_cap_rank": 327
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "FIGHT (FIGHT) trending on CoinGecko (+398.2% 24h)",
+          "url": "https://www.coingecko.com/en/coins/fight-2",
+          "published": "2026-11-30T00:56:34.701592+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": 398.16599682900755,
+            "market_cap_rank": 561
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "World Liberty Financial (WLFI) trending on CoinGecko (-10.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+          "published": "2026-11-30T00:56:34.701602+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": -10.448380040348457,
+            "market_cap_rank": 103
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Pudgy Penguins (PENGU) trending on CoinGecko (+1.9% 24h)",
+          "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+          "published": "2026-11-30T00:56:34.701609+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": 1.9231902787955109,
+            "market_cap_rank": 129
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Lighter (LIT) trending on CoinGecko (+12.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/lighter",
+          "published": "2026-11-30T00:56:34.701615+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": 12.448789523585498,
+            "market_cap_rank": 81
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Official Trump (TRUMP) trending on CoinGecko (-6.6% 24h)",
+          "url": "https://www.coingecko.com/en/coins/official-trump",
+          "published": "2026-11-30T00:56:34.701620+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": -6.550228531310867,
+            "market_cap_rank": 152
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Pendle (PENDLE) trending on CoinGecko (+1.3% 24h)",
+          "url": "https://www.coingecko.com/en/coins/pendle",
+          "published": "2026-11-30T00:56:34.701625+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 1.3234934408636896,
+            "market_cap_rank": 151
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ethereum (ETH) trending on CoinGecko (+1.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ethereum",
+          "published": "2026-11-30T00:56:34.701630+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 1.003921187578422,
+            "market_cap_rank": 2
+          }
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Roku’s first OLED TV is $400 off for Black Friday",
+      "category": "tech",
+      "prescore": 29.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Roku’s first OLED TV is $400 off for Black Friday",
+          "url": "https://www.androidauthority.com/roku-pro-series-oled-tv-deal-3740956/",
+          "published": "2026-11-29T14:42:30+00:00",
+          "summary": "The 65-inch Roku Pro Series OLED TV is down to $799.99, with Dolby Vision, 120Hz gaming, and Roku's Voice Remote Pro.",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "Samsung Galaxy A58's chipset leaks - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 29.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "pixel"
+        ],
+        "tech": [
+          "google",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-11-27",
+          "title": "Best Black Friday 2026 tech deals: AirPods Pro 3 at $149, Galaxy S26 FE $200 off"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Black Friday weekend 2026: M6 MacBook Pro hits a new all-time low $250 off"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "iPhone 18 Pro Max vs. Pixel 11 Pro XL: which 2026 flagship actually wins?"
+        }
+      ],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy A58's chipset leaks - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ieThLZ0VxQ3lhVDJPUE9oTEhSbTcwM2VMXzcxSHBJNmUyVHc3bEN5MmhVU3dPNm1yMEZKZ25UTUNaWlRqWHV6cWk3eUlaQ0tLYk40SUJuWVFNUldyX2pPSzhodDcyVGtfRXl5R1RNUV9oYnpfNnU2YkUzVkRTQdIBekFVX3lxTFBmenZvZjVXNUMteU5oNDRJVlYxblNLM09jOGlZZk4xTUZJbWM0S0s4amxESHFoVEQ4VS1MQ0VMTFVWSWMzOVNDcGt3VXJMQzNsUkRmNlNnZzFVVlRIczBuTkVKUDh1VmVJQVNvd2JiLVlnNGNCbWdDTXFn?oc=5",
+          "published": "2026-11-29T12:02:02+00:00",
+          "summary": "Samsung Galaxy A58's chipset leaks - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy S25 series faces a sales ban in the US - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOG5YTXJvN2VUYXRKODktcE01YlRQcDhwMkR6STYyTWF5NHh5OHpvX0FBeU5vQ3lWR0xyOWtmXzJwUDAtZEZBWlJVcFZRdkJ2RTdxM01lQ3ZiTkRhNGZ4Z2Mtc3Z4Vk41UlZ4akxPeTRmdXdmTjBJMXBIZExFVWc3SVZ2ZnJjVkFlbmJ1dU9KeFVrcVZZdEpZc9IBlAFBVV95cUxOTHlVVlc0RWZqTGw5SlpvWmh6TndlR1R4RmF4dmtneU92X2pnVld4VDhKc0huZlpWcVVkMWo1dnEzQjdNQ0NkeGlmVUVIbnl4YWdCZHVqVk84XzhpR2lfMW9MVnZhdzk5RkhKX244NTAzajNqUllYd0p1aDlGd1Z6UjBBRWR0Zk5SUmRhLS1TVFFVM0Q1?oc=5",
+          "published": "2026-11-30T00:02:02+00:00",
+          "summary": "Samsung Galaxy S25 series faces a sales ban in the US - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "News - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkRHducjFmTHRLWWJyYUNReDNjR2w1UHJiZ0VvaG1VUTVkNEJnTjU0Rkp4VGszRjk0WEZ4emNobHJWZnB2dmQ2eHFGbE9MUEZyejNyamFPaTc?oc=5",
+          "published": "2026-11-29T18:03:55+00:00",
+          "summary": "News GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzZsZFY2LVc4cHFfZ0pLVWlOWmtFS3NiWFB5RmpaUmR1djRwS3llbHQ2Ym11UDhXTUFraHpPQ1dQSkt0RDE2Z3ktQ0kwNXloNERsbkkteFFvNnVZUG10Rm1LZDdRdGhWS1JlWUlSN1B3Y19hSkk2aUlweDM0bUstNTNIeXlUbV94WXpRXzZNQ3QzVFBCdEM3aTV3UGJQM1ZTS1VSeWpVUWtUWEZVSWpDQU5Gd3l1a0EtRHfSAbYBQVVfeXFMUFJaeEZoeE5kVk10U2lRU1ZtbjBLYmgwNVBMMFU5cUhMYnhSWkE3d3dDdUkzeUV3dHlwQjlvaFJRQ3RncTYzR0NFYkpiYXZDVmtKN3UtcGttd0h2UkVLUDN3MzMzZnFESlBfbmcyQ0gwbVI5ZjR0RzFTbTFXZmpDMlp2TzMwQmRlWF9Gai1HYmQ4LS15cmRWdFJfY1EzSW1fYWFJRGliWENsUWpHbGthTG5DVVV3V0E?oc=5",
+          "published": "2026-11-29T15:03:02+00:00",
+          "summary": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy A58's chipset leaks - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sazVRVjdQVWZjcElIMUZGc1VvNzZlYTZQY1VZeHJiX1ZOWTRQWXFJNVFQSENFWUh0SHRxUXVFT0wzcVJIc0ZRUDVLRzdZRWZNTWJB?oc=5",
+          "published": "2026-11-29T12:07:04+00:00",
+          "summary": "Samsung Galaxy A58's chipset leaks - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yOVdIRjB2VlNPSlJnQWh3T2lfdzFDdjVTZFNFRW9LZ0FneUgyTER2ZGRDTGRjV3NRTWVpTHZFbFljMi1KX1dKcVRXNnNDT3ktR204UkV3?oc=5",
+          "published": "2026-11-29T15:04:12+00:00",
+          "summary": "Deal: Save big on the Google Pixel 11 Pro Fold during Black Friday at Amazon UK - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMDJpZEFXSU5SdkhJeC1HVzJGektCVE9vajNsTDZFLUNJQkZqT0UxVDlkSTRKdEE1YXNqMjdvdnphRk5WTld5QTNMcW12MDZaTTBrM3hR?oc=5",
+          "published": "2026-11-29T06:03:56+00:00",
+          "summary": "Deal: Galaxy S26+ receives a big price cut on Amazon UK for Black Friday - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy S25 series faces a sales ban in the US - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9obFkxWGpJWXdMLVE2eFlhc3NQTWdncVNtMWRIWnBGQV83d0g0bF90LW0ydUFjbkwzWEJfRlJ0cjdsczhwMVdfNWxhUTQtLUJFRWdGMUdR?oc=5",
+          "published": "2026-11-30T00:04:01+00:00",
+          "summary": "Samsung Galaxy S25 series faces a sales ban in the US - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Honor Choice T20 - Full phone specifications - GSMArena.com",
+      "category": "phone",
+      "prescore": 29.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Honor Choice T20 - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odlhkWU1LTU1NTXAxYzlBM2tXVEdvcVU4N211MXllREtmM0dWODlET0JnRGQwMmg1WEVMcnhZXzJ3UWJPSUhvWlQ2c0hwcjgzUWsyUkh6dFpSYnROMVlGdQ?oc=5",
+          "published": "2026-11-29T01:28:33+00:00",
+          "summary": "Honor Choice T20 - Full phone specifications GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "TCL K70 - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93cE1QNVNia2VBMTBDc3VtSGxOV2wtOWlKU2E5eU5iTDkxajB5eVgwWDVIekQ3QWR5aklaOC1NcWZOTUVuc2pNd0tSQ1h4MEozeTFod0dhUlM?oc=5",
+          "published": "2026-11-29T13:53:16+00:00",
+          "summary": "TCL K70 - Full phone specifications GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Honor Magic9 Pro Max - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMcWQtclJiS0ZfVFNYT3BuYzdkblVEbFVxQ2J0NERFWTM5aEFMNGpOLUN6TWppUnNoS19xTXBibk9neURlSU1GR1JlRXc1b1Zmbld0anl3OUdUSWFQbjVkTFYzTHJmUzNDS2c?oc=5",
+          "published": "2026-11-29T06:31:17+00:00",
+          "summary": "Honor Magic9 Pro Max - Full phone specifications GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "category": "ai",
+      "prescore": 29.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+          "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+          "published": "2026-11-29T14:00:22+00:00",
+          "summary": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas N",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - Reader comments - GSMArena.com",
+      "category": "phone",
+      "prescore": 29.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DeUN4MTRjQWZ6QUF1dWRvS1dnelA5b2swVXkxclBHQzZ4bnVTWV9CMGdxeFlJRkpEU2NkZFUwUk5XYnNHd0tPSDhoYkphSWVkZDZN?oc=5",
+          "published": "2026-11-29T13:19:25+00:00",
+          "summary": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01TjV5SHpCcnB3MVdac1NyeFFfa3BfZ3cydTdmaE1JUVpsTU95d2xpZk9YS04xUXFXUnZLc3U1bVlXZmpza1M3eklMeGZuUGU0SzYyalVn?oc=5",
+          "published": "2026-11-29T07:12:59+00:00",
+          "summary": "Report: Apple to offer the iPhone 20 Pro in a special ceramic version - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "category": "crypto",
+      "prescore": 29.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "crypto",
+          "blockchain",
+          "defi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-11-29T13:22:00+00:00",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "category": "crypto",
+      "prescore": 29.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+          "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-11-29T13:18:00+00:00",
+          "summary": "States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers.",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+      "category": "phone",
+      "prescore": 29.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Save 35% on the 512GB SanDisk Extreme microSD card",
+          "url": "https://www.androidauthority.com/sandisk-extreme-512gb-microsd-deal-3741057/",
+          "published": "2026-11-29T13:07:49+00:00",
+          "summary": "The 512GB SanDisk Extreme microSD card with 245MB/s read speeds is down to $119.99, $65 off and its best price in six months.",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "category": "crypto",
+      "prescore": 28.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.2
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "binance"
+        ],
+        "tech": [
+          "netflix"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+          "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+          "published": "2026-11-29T12:43:57+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "The best Cyber Monday deals you can already shop",
+      "category": "tech",
+      "prescore": 28.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "ios",
+          "airpods"
+        ],
+        "ai": [
+          "ai",
+          "nvidia"
+        ],
+        "tech": [
+          "apple",
+          "amazon",
+          "gaming",
+          "laptop",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-11-27",
+          "title": "Best Black Friday 2026 tech deals: AirPods Pro 3 at $149, Galaxy S26 FE $200 off"
+        },
+        {
+          "date": "2026-11-27",
+          "title": "iOS 28 will 'revamp' iPhone notifications, per report"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Black Friday weekend 2026: M6 MacBook Pro hits a new all-time low $250 off"
+        }
+      ],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "The best Cyber Monday deals you can already shop",
+          "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+          "published": "2026-11-29T22:21:43+00:00",
+          "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "These are some of our favorite Cyber Monday deals under $100",
+          "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+          "published": "2026-11-29T19:48:46+00:00",
+          "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff […]",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+          "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026",
+          "published": "2026-11-29T17:53:06+00:00",
+          "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, even with Black Friday winding down, […]",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+          "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+          "published": "2026-11-29T17:46:36+00:00",
+          "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time […]",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+          "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+          "published": "2026-11-29T17:17:00+00:00",
+          "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "These are the best AirPods deals for Black Friday",
+          "url": "https://9to5mac.com/2026/11/29/airpods-pro-black-friday-deals-pirces/",
+          "published": "2026-11-29T14:40:00+00:00",
+          "summary": "Update November 29, 2026 : Amazon has now updated its Cyber Monday sale with an even better deal on AirPods Max 2 – all five colors are now $150 off to match the lowest price ever. The AirPods Pro 3 deal at $100 off is still live. The massive main event Amazon Black Friday sale is now flying with some of the best AirPods deals ever. Delivering what is quite possibly the very best deal we have trac",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+          "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/",
+          "published": "2026-11-28T16:51:03+00:00",
+          "summary": "November 28, 2026 : CardPointers is on sale for Black Friday right now. That brings the annual subscription to $50 per year (Reg. $100) and the lifetime purchase to $150 (Reg. $300) . I’ve covered CardPointers before at 9to5Mac, highlighting how helpful it is for maximizing credit card rewards and offers. Now, CardPointers 8 has been released with Siri AI integration, new widgets, and much more. m",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Best HomeKit Black Friday deals: Home Key locks, Adaptive Temperature, more",
+          "url": "https://9to5mac.com/2026/11/28/best-homekit-black-friday-deals-home-key-locks-adaptive-temperature-more/",
+          "published": "2026-11-28T15:02:18+00:00",
+          "summary": "With AirPods Pro 3 still down at a wild $100 off , and the crazy $400 price drop on M5 MacBook Air , it’s time to take stock of your Apple Home rig. While you’re going to have a hard time securing the new HomeView with delivery any time soon at this point, there are loads of brilliant deals on gear to upgrade the rest of your Apple Home in the meantime. With the Black Friday deals still rolling an",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "Amazon’s Alexa Tablet 11 drops to a new low of $219.99",
+      "category": "tech",
+      "prescore": 28.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Amazon’s Alexa Tablet 11 drops to a new low of $219.99",
+          "url": "https://www.androidauthority.com/amazon-alexa-tablet-11-record-low-deal-3741041/",
+          "published": "2026-11-29T12:18:02+00:00",
+          "summary": "Amazon's 11-inch Alexa Tablet with 8GB of RAM, 128GB of storage, and Google Play is 42% off, its lowest price yet.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Nebula P1 projector with detachable speakers gets $250 markdown",
+          "url": "https://www.androidauthority.com/soundcore-nebula-p1-black-friday-deal-3740618/",
+          "published": "2026-11-28T13:21:21+00:00",
+          "summary": "The Nebula P1 drops to $549, its lowest price yet, with two wireless speakers you can place around the room.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+      "category": "ai",
+      "prescore": 28.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+          "url": "https://www.techmeme.com/261129/p8#a261129p8",
+          "published": "2026-11-29T12:01:38+00:00",
+          "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in some of the most dangerous jobs",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "Black Friday drops eufy’s C28 robot vacuum by 53%",
+      "category": "phone",
+      "prescore": 28.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Black Friday drops eufy’s C28 robot vacuum by 53%",
+          "url": "https://www.androidauthority.com/eufy-c28-robot-vacuum-deal-3740959/",
+          "published": "2026-11-29T11:35:45+00:00",
+          "summary": "Save $420 on eufy's robot vacuum and mop with a self-cleaning roller mop and anti-tangle brushes for pet hair.",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "XGIMI’s book-sized Elfin Flip Plus projector falls to $293",
+      "category": "tech",
+      "prescore": 28.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "XGIMI’s book-sized Elfin Flip Plus projector falls to $293",
+          "url": "https://www.androidauthority.com/xgimi-elfin-flip-plus-deal-3740620/",
+          "published": "2026-11-29T11:35:08+00:00",
+          "summary": "XGIMI's compact Elfin Flip Plus is $86 off on Amazon, with Google TV, 500 ISO lumens, and a flip-up stand.",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "category": "ai",
+      "prescore": 28.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agent",
+          "agents"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "published": "2026-11-29T11:12:57+00:00",
+          "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "These are the best new emulators for Android in 2026",
+      "category": "phone",
+      "prescore": 28.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "xbox"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "These are the best new emulators for Android in 2026",
+          "url": "https://www.androidauthority.com/best-new-emulators-for-android-in-2026-3738319/",
+          "published": "2026-11-29T11:00:53+00:00",
+          "summary": "From original Xbox and PS2 to PS3 and PC, there was no shortage of quality apps released this year.",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "category": "crypto",
+      "prescore": 27.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+          "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-11-29T10:38:00+00:00",
+          "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "category": "ai",
+      "prescore": 27.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "gpt"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+          "published": "2026-11-29T10:14:12+00:00",
+          "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "category": "ai",
+      "prescore": 27.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+          "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+          "published": "2026-11-29T09:35:23+00:00",
+          "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+      "category": "ai",
+      "prescore": 26.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 6.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 17.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+          "url": "https://www.techmeme.com/261129/p7#a261129p7",
+          "published": "2026-11-29T07:00:01+00:00",
+          "summary": "Ivan Nechepurenko / New York Times : At Russia's AI Journey conference, Putin pushed for AI in “all spheres of the economy and people's lives”, but labor shortages and war undercut Russia's AI aims — Russian officials see artificial intelligence as a way to solve the country's pressing problems.",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+      "category": "ai",
+      "prescore": 25.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 18.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence",
+          "deepseek"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+          "url": "https://www.techmeme.com/261129/p5#a261129p5",
+          "published": "2026-11-29T06:30:00+00:00",
+          "summary": "Chong Ming Lee / South China Morning Post : A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its creators — Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model …",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
+      "category": "crypto",
+      "prescore": 25.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 18.5
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
+          "url": "https://www.techmeme.com/261129/p4#a261129p4",
+          "published": "2026-11-29T06:25:16+00:00",
+          "summary": "Financial Times : Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year — Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
+      "category": "tech",
+      "prescore": 25.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 18.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "netflix"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
+          "url": "https://www.techmeme.com/261129/p3#a261129p3",
+          "published": "2026-11-29T06:10:17+00:00",
+          "summary": "The Times : Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions — “Netflix viewers will be forced to pay the BBC licence fee even if they do not watch its programmes under plans for streaming giants to help fund the corporation.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "3D size compare - GSMArena.com",
+      "category": "phone",
+      "prescore": 25.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 19.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "3D size compare - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2tGd3dHTTR5SlRWakJSWGJrYVByTUtrQzY2WF9PVWE0eWpPQmhWN1ZPUTBUNElFQ2I5Z3FDSHByR1M4bFN3bzI2MDJHdkNMODNNaGxnMmZUNW9xQlN3Nm1RdTE5TlR0MjlnMGQzN3NES0laSVMwSkpqRWs0T0hhOA?oc=5",
+          "published": "2026-11-29T05:41:09+00:00",
+          "summary": "3D size compare GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "Realme 17 Ultra's specs and image surface - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 24.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 21.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Realme 17 Ultra's specs and image surface - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54NTQ1RmpTME15VU96V21YNll3ejM4RWtzdFFwbjE3Mnc4eG5DQUNobXlFaUFrLVY5MXc3cmRQWTl0eXRQQ0ZjaU9LLVZBX2FHVUhXOGFIUVkydVhwYkhXRkhvTms1dFQ5OEx5LUlOeUxzdDc0ZWZr0gFzQVVfeXFMUDFkZHRfRTYzZGl3S05vTzVsalpvdkxIbU5OOWw0UG1vLXhZeWdxbFJXcjNNMnBCYVJsU3FZbmRQMXcyRFFzeWdKczdDbl9SQzE0Wmw2ZU5fOTFVXzF0Q2JONXk0R3kxYml1cUF0c1kya2pNSQ?oc=5",
+          "published": "2026-11-29T03:09:02+00:00",
+          "summary": "Realme 17 Ultra's specs and image surface - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "category": "ai",
+      "prescore": 23.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic",
+          "chatbot"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-11-29",
+          "title": "Anthropic denies Claude is trained to sabotage work after viral HN post"
+        }
+      ],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "published": "2026-11-28T20:45:00+00:00",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "published": "2026-11-29T12:37:38+00:00",
+          "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages c",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "BMW explains why it’s skipping CarPlay Ultra",
+      "category": "tech",
+      "prescore": 22.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 2.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 25.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "BMW explains why it’s skipping CarPlay Ultra",
+          "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+          "published": "2026-11-28T23:42:46+00:00",
+          "summary": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac is supported by Twelve South: AirFly Drive converts wired CarPlay to wireless in thousands of cars. Now just $32, down fr",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
+      "category": "phone",
+      "prescore": 20.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 28.4
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Indie App Spotlight: ‘Misma’ is a gamified savings app that helps you reach your goals",
+          "url": "https://9to5mac.com/2026/11/28/indie-app-spotlight-misma-is-a-gamified-savings-app-that-helps-you-reach-your-goals/",
+          "published": "2026-11-28T20:30:00+00:00",
+          "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . Everyone ideally wants to save more of their hard earned money, but it isn’t always easy to. Misma takes a gamified approach, where rather than following streaks, you can build up a little in game farm ba",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "category": "crypto",
+      "prescore": 20.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 29.8
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+          "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+          "published": "2026-11-28T19:06:11+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}
