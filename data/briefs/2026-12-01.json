@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-01",
+  "language": "en",
+  "summary": "Today's dominant story is Anthropic delaying its next model while pushing for a binding AI-pacing law, with OpenAI countering with its own superintelligence safety principles — by far the day's highest-traffic pick. Phone news is thinner than usual (mostly leaks, an iPhone spyware scare, and Cyber Monday deal carryover), so the brief widens the net on phone rather than forcing weak filler. Reddit's API returned a 403 during today's crawl, a minor single-source gap.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01", "c03", "c06", "c27"],
+      "working_title": "Anthropic delays its next AI model and pushes for a binding AI safety law",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Anthropic confirmed a 6-week pretraining delay and CEO Dario Amodei is lobbying for legislation requiring a 60-90 day pause before releasing future frontier models; covered within hours by TechCrunch, The Decoder, Techmeme and Cointelegraph, and OpenAI immediately countered with its own superintelligence safety principles. Memeburn has nothing on this yet.",
+      "angle": "Cut through the dueling press releases: explain in plain terms what Anthropic's delay and OpenAI's competing proposal actually mean for when the next wave of frontier AI models ships, and why both companies are suddenly talking about government-enforced slowdowns.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "Anthropic Delays Its Next AI Model, Pushes for a Law to Slow Down the Industry",
+        "Why Anthropic and OpenAI Both Want the Government to Slow AI Down",
+        "Is AI Too Dangerous to Ship? Anthropic and OpenAI Are Suddenly Worried"
+      ],
+      "seo_keywords": ["anthropic ai model delay", "dario amodei ai law", "openai superintelligence safety", "ai pacing law"],
+      "sources": [
+        {"title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+        {"title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"},
+        {"title": "OpenAI echoes Anthropic's call to pace AI, minus the details", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"},
+        {"title": "Anthropic releases a set of mathematical results on lattice cryptography (@anthropicai)", "url": "https://www.techmeme.com/261130/p49#a261130p49"}
+      ],
+      "notes_for_writer": "Multiple fast-moving threads today (model delay, proposed legislation, OpenAI's counter-statement, and separate claims about a cryptography breakthrough) — focus this piece on the delay + legislation angle. The cryptography claims are a distinct, more technical story that Anthropic itself says has 'no practical consequences' — don't conflate the two in the headline or lead."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c40", "c48"],
+      "working_title": "A spyware app disguised as a diagnostics tool was on the App Store for six months",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 75,
+      "why_now": "Engadget and 9to5Mac (citing 404 Media) both report the app, UltraMob, could access an iPhone's mic, photos, videos and WhatsApp chats before Apple removed it. Fresh within the last few hours, no Memeburn coverage, and strong 'is my iPhone affected' search intent.",
+      "angle": "Practical and fast: what UltraMob is, how to check if you installed it, and what to do if you did — the kind of outage/breach service journalism that performs well for Memeburn.",
+      "format": "news",
+      "est_words": 1000,
+      "headline_options": [
+        "A Spyware App Was on the iPhone App Store for 6 Months — Here's What to Check",
+        "UltraMob Spyware Hid on the App Store for Months: What It Took and How to Check Your iPhone"
+      ],
+      "seo_keywords": ["ultramob spyware iphone", "spyware app store iphone", "is my iphone affected spyware"],
+      "sources": [
+        {"title": "A spyware app was reportedly on the App Store for six months", "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/"},
+        {"title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store", "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/"}
+      ],
+      "notes_for_writer": "Primary report is 404 Media, relayed via 9to5Mac — verify the app's name and exact permissions against both source articles before publishing. Neither source gives a number of affected users; don't invent one."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c52", "c60"],
+      "working_title": "Samsung Galaxy S27 Ultra and Plus leaks: new colors and a bigger front camera upgrade",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Two separate GSMArena and Android Authority leaks surfaced in the same 24 hours: Open Gate video recording and an upgraded front camera, plus a Black/Blue/Light Pink/White color lineup for the S27 series. Memeburn hasn't covered either leak yet.",
+      "angle": "Combine both leaks into one roundup of everything reportedly changing on the S27 Ultra and Plus versus the current S26 generation, for readers already searching ahead of the next Unpacked.",
+      "format": "explainer",
+      "est_words": 1400,
+      "headline_options": [
+        "Galaxy S27 Ultra and S27 Plus Leaks: New Colors, Bigger Front Camera, Open Gate Video",
+        "What's Changing on the Galaxy S27? Here's Every Leak So Far"
+      ],
+      "seo_keywords": ["galaxy s27 leaks", "galaxy s27 colors", "galaxy s27 ultra camera", "galaxy s27 release date"],
+      "sources": [
+        {"title": "Galaxy S27 Ultra and S27 Pro could get upgraded front camera, Open Gate video recording", "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFJwa2VaY0dLZmUxaWQ2QmVNTGpqV3J4UXU3c3UzcHFpQVl2VzhjMHVXZ09aQVhhUDI5Rm9JRkdWX2VJb3pOUFpaMDJpNjhtT0xMMlk4aGtEdWxIbjE4QmgzdC1BZnRYYmpic0ZGdWc4cGYxN2k0T0JQdE94cWtYS3lUSXBkRFR2RnV4eHVHSzZXOW1QS0VZbC1MQ25yTVdCYmJBcU1sWnRLQTVVNkpRNXMwZ1hsWXJVeXV0eTIwZnlqUC1v0gHAAUFVX3lxTE91UzhBaWxDdnVhdjdZNHlveTdhbFZMNWZRMjY0Ulp2eW85Q3hNVTB5NENMUjBmSm11RGFGbmlJZ0hFOXBTb1dLUVNIOUMtMm9OeDVnR0cyT0tnVTdqMkZ6bkVDWThDOHhQbEJwTUwyWE9FV01rYVdiaTY4WlBsMTZFRTc5WVJqRFNab2NLSkEtdmVxUUs0WjNra1Y0aXpwLVAyeVBzbDJFbmxBdXFXV2NkMXB5YlZRT21qOWhaV2ppNA?oc=5"},
+        {"title": "Samsung Galaxy S27 and S27 Plus could launch in Black, Blue, Light Pink, and White colors", "url": "https://www.androidauthority.com/samsung-galaxy-s27-s27-plus-colors-leak-3741390/"}
+      ],
+      "notes_for_writer": "Both leaks trace back to supply-chain tipsters, not Samsung — label clearly as unconfirmed rumors. No official Unpacked date yet; don't guess one."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c04"],
+      "working_title": "Amazon launches AI-native Docs, Sheets and Slides to take on Microsoft and Google",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "TechCrunch and The Decoder both confirm AWS is rolling out AI-agent-powered office apps (internally 'Quick') starting in December, directly challenging Google Workspace and Microsoft 365. Fresh within 24 hours, no Memeburn coverage.",
+      "angle": "Frame it for readers who already use Google Docs or Microsoft Office: what Amazon's AI agents inside the new apps can actually do, and whether there's a reason to switch when they roll out this month.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "Amazon's New AI-Native Office Apps Are Coming for Google Docs and Microsoft Office",
+        "Amazon Just Launched an AI Rival to Google Docs and Microsoft 365 — Here's What's In It"
+      ],
+      "seo_keywords": ["amazon ai docs sheets slides", "amazon quick ai office apps", "amazon vs google docs microsoft office"],
+      "sources": [
+        {"title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"},
+        {"title": "Amazon starts rolling out AI office tools in December", "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/"}
+      ],
+      "notes_for_writer": "The Decoder says rollout begins in December — don't imply it's already widely available. Check if AWS has posted a specific release date or waitlist before publishing."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c07"],
+      "working_title": "Apple strikes deals with news publishers to make Siri's AI smarter",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "TechCrunch and 9to5Mac both confirm Apple has signed content deals with AP, The Atlantic, CNN, The Washington Post and other outlets to feed Siri's AI overhaul — direct relevance to iPhone owners waiting on Apple's delayed Siri revamp. Memeburn hasn't covered it.",
+      "angle": "Explain what these publisher deals actually unlock for Siri (real-time news answers) versus what's still unknown (rollout timing), for readers tracking Apple's long-delayed AI assistant relaunch.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Apple Is Paying News Publishers to Make the New Siri Smarter",
+        "Why Siri's AI Upgrade Now Depends on News Publisher Deals"
+      ],
+      "seo_keywords": ["siri ai upgrade", "apple news publisher deals siri", "new siri release date"],
+      "sources": [
+        {"title": "Apple strikes deals with news publishers to make Siri AI more useful", "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"},
+        {"title": "Apple announces Siri AI upgrade to integrate news from many publishers", "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/"}
+      ],
+      "notes_for_writer": "Neither source gives a firm release date for the revamped Siri — don't state one. Check Memeburn's recent archive for prior Siri-delay coverage to link back to."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c36"],
+      "working_title": "Qualcomm's next Snapdragon flagship chip reportedly won't support LPDDR6 memory",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "GSMArena reports Qualcomm is dropping planned LPDDR6 support from its next flagship Snapdragon, a chip likely to power 2027's top Samsung and OnePlus phones — thin, GSMArena-only coverage so far, a gap Memeburn can fill with a clearer explainer.",
+      "angle": "Translate the spec-sheet story into what it actually means for next year's flagship Android phones' speed and battery life, since most readers won't know what LPDDR6 is or why losing it matters.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Qualcomm Is Reportedly Dropping LPDDR6 From Its Next Flagship Chip — Here's Why It Matters",
+        "No LPDDR6? What Qualcomm Skipping New RAM Means for Your Next Android Phone"
+      ],
+      "seo_keywords": ["snapdragon lpddr6", "next snapdragon flagship chip", "lpddr6 vs lpddr5x"],
+      "sources": [
+        {"title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2dCWXdFcDlaR0ZpWTczY0pRY3VJdlB1ZnJjcUxEc2FHdzE1TWhzbXNVaVR3VTI5VEpmbExKVVhkMmEzbWF3bmp5Ym1pV1FLdHVIQmEtWTRKRk1lSk9XNGwtVXI2WDZQaHJzdEp2YnlSZTNVRVZ1QXA4YU40cl93dE8wX3EzQUxaVS1ZX1pNN2lGUHhfbnhQdkd2QWgtblA0R2JVZW5vRFVwb2J0WWpN?oc=5"}
+      ],
+      "notes_for_writer": "Single-source GSMArena report citing its own tipster network — frame as 'reportedly'. The next Snapdragon flagship hasn't been officially named yet."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c56"],
+      "working_title": "Apple reportedly moving away from full-unit replacements for cracked iPhone Duo displays",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "9to5Mac reports Apple is now prioritizing component-level repairs over whole-device swaps for iPhone Duo's known inner-display cracking issue, now that replacement parts are available to service providers. Fresh in the last few hours, no Memeburn coverage.",
+      "angle": "Service-journalism angle for iPhone Duo owners with a cracked inner display: what changes about repair cost and wait time now that Apple has retooled its repair policy.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Apple Changes How It Repairs Cracked iPhone Duo Displays — What Owners Should Know",
+        "Cracked iPhone Duo Screen? Apple's Repair Policy Just Changed"
+      ],
+      "seo_keywords": ["iphone duo display crack repair", "iphone duo repair policy", "iphone duo screen replacement cost"],
+      "sources": [
+        {"title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays", "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/"}
+      ],
+      "notes_for_writer": "Single-source report, no official Apple statement yet — verify against Apple's support page before publishing any cost figures, since none are given in the source."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c12", "c08"],
+      "working_title": "Bitcoin is on track for its worst month since 2022 — here's why it's down",
+      "category": "crypto",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "CoinDesk and Cointelegraph both report Bitcoin down roughly 23% in November, with Strategy's MSCI index removal and upcoming US jobs data and Jensen Huang's congressional testimony cited as pressure points — strong 'why is bitcoin down' search demand, no recent Memeburn coverage.",
+      "angle": "A clear, non-speculative explainer on the concrete things moving Bitcoin's price this week (MSCI index exit, jobs data, Huang testimony) — explicitly avoid price predictions per the no-investment-advice rule.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Bitcoin's Worst Month Since 2022: 3 Real Reasons It's Down 23%",
+        "Why Is Bitcoin Down? Here's What's Actually Driving the November Crash"
+      ],
+      "seo_keywords": ["why is bitcoin down", "bitcoin worst month 2026", "bitcoin price november 2026"],
+      "sources": [
+        {"title": "Bitcoin on course to close worst month since June 2022", "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"},
+        {"title": "Worst November since 2018: Three things to know in Bitcoin this week", "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Strategy's MSCI index exit may weigh on bitcoin's price", "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"},
+        {"title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Stick to cited facts (23% November decline, MSCI removal, Strategy's $71.5M purchase, upcoming jobs data/Huang testimony) — no price predictions or 'should you buy' framing, per editorial rules."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c20", "c41", "c53"],
+      "working_title": "3 Cyber Monday tech deals still live today: controllers, cables and earbuds",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Three separate Verge/Android Authority deal posts from the last few hours (8BitDo Ultimate 2 controller down to $45, Ugreen's 240W USB-C display cable at $16, Soundcore Space A40 earbuds at $51.99) all still show live Cyber Monday pricing — a quick roundup catches shoppers who missed them yesterday.",
+      "angle": "Bundle the three verified deals into one quick-hit roundup rather than three thin posts, and note clearly that prices can change hourly post-Cyber Monday.",
+      "format": "listicle",
+      "est_words": 900,
+      "headline_options": [
+        "3 Cyber Monday Tech Deals Still Live Today: Controllers, Cables and Earbuds",
+        "Missed Cyber Monday? These 3 Tech Deals Are Still Live"
+      ],
+      "seo_keywords": ["cyber monday tech deals still live", "8bitdo ultimate 2 deal", "soundcore earbuds deal"],
+      "sources": [
+        {"title": "8BitDo's Ultimate 2 is a Verge-favorite controller that's rarely under $50 dollars", "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale"},
+        {"title": "Ugreen's 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16", "url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale"},
+        {"title": "Soundcore Space A40 noise canceling earbuds are 35% off on Amazon", "url": "https://www.androidauthority.com/soundcore-space-a40-deal-3741439/"}
+      ],
+      "notes_for_writer": "Re-verify all three prices at publish time — Cyber Monday pricing is expiring fast on Dec 1; drop any deal that has reverted to full price."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c43"],
+      "working_title": "Galaxy Watch 8 Classic LTE drops $150, its lowest price since June",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "Android Authority flags a $150 discount on the LTE Galaxy Watch 8 Classic at Amazon as Cyber Monday deals wind down — concrete, actionable price drop with no Memeburn coverage yet.",
+      "angle": "Quick, practical deal post confirming the live sale price and availability, since Cyber Monday pricing can expire fast the day after.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Galaxy Watch 8 Classic LTE Is $150 Off — Its Lowest Price Since June",
+        "This Galaxy Watch 8 Classic Deal Won't Last: $150 Off Right Now"
+      ],
+      "seo_keywords": ["galaxy watch 8 classic deal", "galaxy watch 8 lte price"],
+      "sources": [
+        {"title": "Save $150 on the Galaxy Watch 8 Classic with LTE", "url": "https://www.androidauthority.com/galaxy-watch-8-classic-lte-deal-cyber-monday-3741429/"}
+      ],
+      "notes_for_writer": "Source only states the $150 discount, not the resulting sale price — check Amazon directly and confirm the deal is still live before publishing."
+    }
+  ],
+  "watchlist": [
+    "Nvidia reportedly considering 'sweeping changes' to its board following the Jensen Huang crisis",
+    "Jensen Huang testifies before Congress this week; House GOP excluded the Intelligence Committee from one closed-door briefing",
+    "The College Board says SAT test-taker data was breached with help from AI",
+    "Google is adding a new way to opt out of its AI training programs in Search",
+    "Cosmos Hub validators halt their blockchain to patch a security flaw"
+  ]
+}
