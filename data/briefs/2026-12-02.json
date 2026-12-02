@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-02",
+  "language": "en",
+  "summary": "Real phone news was thin today (most of the GSMArena feed was spam user-account pages or empty spec stubs), so the brief leans on one strong foldable sales comparison plus a widened phone net (leaks, an app sighting, an antitrust explainer) and two genuinely major AI business stories; Reddit's crawl failed with a 403 but it's the only source that dropped.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c44"],
+      "working_title": "iPhone Duo outsold Samsung's Galaxy Z Fold8 duo by 37% in week three",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 83,
+      "why_now": "Counterpoint Research data via 9to5Mac (Dec 1): iPhone Duo trailed Samsung's combined Z Fold8/Z Fold8 Ultra sales by 20% in week 1, narrowed to 14% behind in week 2, then outsold them by 37% in week 3 of their respective launches — the first real sales verdict on Apple's debut foldable. Memeburn has no foldable sales-comparison piece yet, and comparison is Memeburn's single best-performing format (60% pickup, ~1,900 avg pageviews).",
+      "angle": "Lead with the week-3 reversal number, then explain why: $1,999 starting price, supply constraints vs. demand, and whether buyers are choosing one premium foldable over two Samsung SKUs. Don't overstate an Apple 'win' — the cumulative 3-week total still favors Samsung by 2%, so frame it as a close, fast-closing race, not a verdict.",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": [
+        "iPhone Duo Beat Samsung's Z Fold8 Duo by 37% in Sales Last Week",
+        "iPhone Duo vs Galaxy Z Fold8: Why Week 3 Sales Flipped in Apple's Favor",
+        "Apple's $1,999 Foldable Just Outsold Samsung's Two Phones Combined"
+      ],
+      "seo_keywords": ["iphone duo sales", "iphone duo vs galaxy z fold8", "iphone duo price", "galaxy z fold8 ultra sales"],
+      "sources": [
+        {"title": "Report: iPhone Duo outsold Samsung's flagship foldables by 37% in its third week", "url": "https://9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week/"}
+      ],
+      "notes_for_writer": "Cumulative 3-week total still favors Samsung by ~2% — only week 3 alone favors Apple by 37%; keep that nuance instead of a flat 'Apple wins' framing. Verify Counterpoint's original note if publicly available."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c14"],
+      "working_title": "OpenAI cuts its funding target to $20B as investors balk at its valuation and losses",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 77,
+      "why_now": "OpenAI scaled its round back from $30B at a $1.4T valuation to $20B at $1.25T after investor pushback, per The Decoder/CoinDesk (Dec 1) — alongside a reported $13.5B quarterly loss (vs. Anthropic's $567M in the same period) and days after Anthropic's $100B IPO. A genuinely major AI business story, not a routine product update, so it earns a high score per the profile's guidance on reserving top AI scores for IPO/valuation-scale news.",
+      "angle": "Frame it as the AI-bubble-debate story: contrast OpenAI's $13.5B loss against Anthropic's $567M loss in the same quarter, explain why investors are suddenly pickier, and what a smaller/cheaper round could mean for ChatGPT pricing or enterprise deals going forward.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "OpenAI Cuts Funding Target to $20B as Investors Balk at $13.5B Loss",
+        "OpenAI's $30B Round Shrinks to $20B After Anthropic's Blockbuster IPO"
+      ],
+      "seo_keywords": ["openai funding round", "openai valuation 2026", "openai 20 billion", "openai loss"],
+      "sources": [
+        {"title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss", "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"}
+      ],
+      "notes_for_writer": "The Decoder's reporting traces back to the FT — flag as 'reports say' if Memeburn can't verify directly. Attribute the loss/valuation numbers to whoever published them first, don't round or inflate."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c07", "c12"],
+      "working_title": "Amazon releases Ergo, its first open-weight AI model",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Amazon announced Ergo, a 1.1-trillion-parameter open-weight model, Dec 1 — covered by TechCrunch and The Decoder and it hit Hacker News's front page the same day, explicitly pitched as a 'US answer' to Chinese open models like Kimi K3.1 Pro. Memeburn has no Ergo coverage yet. This is Amazon's first in-house model, not a routine update, so it clears the bar the profile sets for AI picks.",
+      "angle": "Explain what 'open-weight' and 'protect enterprise exhaust' actually mean in plain terms, who can use it today (enterprise/AWS customers via SGLang or vLLM, not a consumer chatbot), and the US-vs-China open-model race driving the pitch.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "What Is Amazon Ergo? Its First Open-Weight AI Model, Explained",
+        "Amazon Ergo vs China's Open AI Models: What's Actually Different"
+      ],
+      "seo_keywords": ["amazon ergo ai model", "amazon ergo open weight", "is amazon ergo free", "amazon ergo vs kimi"],
+      "sources": [
+        {"title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"},
+        {"title": "Amazon Ergo: A fast, cost-effective open-weights model", "url": "https://www.aboutamazon.com/amazon-ergo"}
+      ],
+      "notes_for_writer": "Confirm pricing/licensing directly from Amazon's own post — TechCrunch's coverage doesn't include licensing terms. Don't state specific benchmark numbers vs. Kimi K3.1 Pro unless Amazon's own announcement confirms them; The Decoder's framing of the China-rival angle is safe to cite."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c37"],
+      "working_title": "Samsung Galaxy S27 and S27+ color options leak",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "GSMArena leak (Dec 1, two corroborating posts) surfaces Galaxy S27/S27+ color options ahead of Samsung's historically Jan/Feb Unpacked event. Memeburn has no S27 color coverage yet.",
+      "angle": "Short, search-led leak roundup: list the leaked colors, label it clearly as unverified, and set up the S27 as the next 'what to expect at Unpacked' piece once a real event date surfaces.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Samsung Galaxy S27 and S27+ Color Options Leak Ahead of Launch",
+        "Leak: Here Are the Colors the Galaxy S27 and S27+ Might Come In"
+      ],
+      "seo_keywords": ["galaxy s27 colors", "galaxy s27 leak", "galaxy s27+ release date"],
+      "sources": [
+        {"title": "Samsung Galaxy S27 and S27+ color options leak - GSMArena.com", "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObk9rMzNnbUVmV2J5MjlVOXk0YXJuVVB1QkdMMzFNWjF4SEotOWxYX09NZTNPd1VlbEZNQTVsSlE3TjJ5SXpicm1DOWVibFVwZUN3ZUF3N191WnhmU2YzajdjVXJpQ3BsTzAyVEJNbnZuOFdoQm8tYzdDbkwxQ1VBODU1cTY5T3NxN2xOWXZB0gGKAUFVX3lxTE5zRERJU2lKRWtOVlFma29qbkFpY0VjZFpfTnlFWkp0SEh5Z0s0YzJlenRrYkdZaHVUTVlnTW02THI3QlU2OXRWWVB6UWVVODFtMndKR28zNGtKUlBFVW83SmtoaVMwa1o5eWhRMUhfWkYxT2tBRzJaZl9DdzdKR2YyV1lBRWhzX3pSUQ?oc=5"}
+      ],
+      "notes_for_writer": "Label clearly as an unverified leak, no Samsung confirmation. No specific Unpacked date is sourced yet, so don't guess one."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c02"],
+      "working_title": "Meta spotted testing IRL, a new local-events app",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "The Verge, TechCrunch and 9to5Mac (all Dec 1) spotted an App Store listing for Meta's new IRL app, a local-events discovery tool for iOS and Android. Three independent outlets corroborate it the same day; Memeburn has no IRL coverage yet.",
+      "angle": "Be precise about status: this is an early sighting (App Store listing spotted, not a public launch), so frame as 'what it is / is it out yet' rather than a how-to, and note it as Meta's latest standalone social app after Muse Charm.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Meta Is Testing IRL, a New App for Finding Local Events",
+        "What Is Meta's IRL App? Here's What We Know So Far"
+      ],
+      "seo_keywords": ["meta irl app", "meta irl local events", "is meta irl app out yet"],
+      "sources": [
+        {"title": "Meta is launching a new app to help you find local events", "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"},
+        {"title": "Meta's next social app, IRL, is designed to get people offline", "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"}
+      ],
+      "notes_for_writer": "Not yet publicly released — say so clearly rather than implying it's downloadable today."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c20"],
+      "working_title": "How accurate are Fitbit, Apple Watch and other sleep trackers?",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Engadget published a sleep-tracker accuracy comparison (Fitbit, Apple Watch and others) against clinical studies, Dec 2 — a brand-new, high-search-intent topic ('is my Fitbit sleep score accurate'). Memeburn has no sleep-tracker accuracy piece.",
+      "angle": "Turn Engadget's survey into a scored verdict: which wearable brand's sleep tracking comes closest to clinical-grade, and what that means for a buying decision — not just a recap.",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": [
+        "Fitbit vs. Apple Watch: Whose Sleep Tracking Is More Accurate?",
+        "How Accurate Is Your Sleep Tracker, Really? Here's What Studies Show"
+      ],
+      "seo_keywords": ["fitbit sleep tracker accuracy", "apple watch sleep tracking accurate", "best sleep tracker 2026"],
+      "sources": [
+        {"title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you", "url": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/"}
+      ],
+      "notes_for_writer": "Engadget's piece is itself summarizing a study — trace back to the original clinical research it cites and credit that as the primary source where possible."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c56"],
+      "working_title": "Apple loses bid to appeal class certification in the Apple Pay antitrust case",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "The Ninth Circuit denied Apple's request to appeal class certification in the multibillion-dollar Apple Pay antitrust suit (9to5Mac, Dec 1) — a real court development, not a rumor. Memeburn has no coverage of this case's latest step.",
+      "angle": "Explain plainly what class certification means here, who's covered by the suit (financial institutions and, indirectly, Apple Pay users via fees), and what happens next in the case — a 'what it means for you' explainer, not a recap of the filing.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Apple Pay Antitrust Case: Why a Court Just Ruled Against Apple",
+        "What the Apple Pay Antitrust Ruling Actually Means for You"
+      ],
+      "seo_keywords": ["apple pay antitrust case", "apple pay lawsuit explained", "apple pay class action"],
+      "sources": [
+        {"title": "Apple loses bid to appeal class certification in Apple Pay antitrust case", "url": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/"}
+      ],
+      "notes_for_writer": "This is a procedural ruling (certification stands), not a final verdict or damages award — don't overstate what it decides."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c18"],
+      "working_title": "Waze vs Google Maps: reliability depends on where you are",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "Engadget published a Waze vs Google Maps reliability-by-location comparison, Dec 2 — evergreen 'which app is better' search demand. Memeburn has no recent Waze vs Maps piece.",
+      "angle": "Make it US-specific: which app wins in cities vs. rural US highways, and give a clear recommendation instead of leaving it at 'it depends' — matches Memeburn's scored-comparison headline style.",
+      "format": "comparison",
+      "est_words": 1700,
+      "headline_options": [
+        "Waze vs Google Maps: Which One Should You Actually Use?",
+        "Google Maps or Waze? Your Location Decides Which One Wins"
+      ],
+      "seo_keywords": ["waze vs google maps", "most accurate navigation app", "google maps vs waze reliability"],
+      "sources": [
+        {"title": "Waze vs Google Maps: Their reliability depends on where you are", "url": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/"}
+      ],
+      "notes_for_writer": "Engadget's comparison is location-dependent by design — don't flatten it into a single 'X always wins' claim without the caveats; cite their methodology."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c24"],
+      "working_title": "iPhone 18e dummy unit shows an updated front design",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 55,
+      "why_now": "A GSMArena dummy-unit leak (Dec 1) shows a changed iPhone 18e front design months ahead of an expected launch. Memeburn has no iPhone 18e design coverage yet.",
+      "angle": "Quick leak roundup: what changed in the front design vs. the 16e/17e, what's still unconfirmed, and link to Memeburn's existing iPhone 17e vs iPhone 15 comparison (published Nov 28) as related reading.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "iPhone 18e Dummy Unit Leak Shows a Redesigned Front",
+        "Leaked iPhone 18e Dummy Hints at a New Front Design"
+      ],
+      "seo_keywords": ["iphone 18e design", "iphone 18e leak", "iphone 18e release date"],
+      "sources": [
+        {"title": "iPhone 18e dummy unit shows updated front design - GSMArena.com", "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdlpLM0UtQ2ZjWTUwX1VZRkluQS1pRHZCSVpDWXRQbXVwZVhpcXlpLVoyMUZWb1NmMWc0TElsaEZQZnZ6ZUxXbkNkWlF4MG13MDl6RFliOU0yQjZuY2xQTUhVdlhiV3lCeUV0UkRLdmEwUTNadERSUDZvWkJkNGcwOWNMRjJvVVB1a3dNbDZTdWptUdIBjgFBVV95cUxQNzdzS3BTTEhRYzRWMG9ra3l6WnRWMEpHUE5KUE5xMzFhOEZqQmhjcDVLSEo0VGh2T2l2RkU3dHc5OUlWNGJDb1pqNlp2N3huOUVVMDF4YzlPOFdpUURtUHM2QzU4T0dVRjZfLWZZOVBwT1NBYUdTTVllVHhMczZNaHFqZy1KUWdQTWhoOWlB?oc=5"}
+      ],
+      "notes_for_writer": "Dummy units are early and sometimes inaccurate — say so explicitly."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c16"],
+      "working_title": "Trump Media borrows $450 million against its bitcoin to pay off debt",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 55,
+      "why_now": "CoinDesk and Cointelegraph (both Dec 1) independently report Trump Media borrowed $450M against its bitcoin holdings to repay $883.5M in convertible notes, signaling possible further BTC sales. Memeburn covered a different Trump-adjacent crypto story Nov 29 (WLFI crash) but not this move.",
+      "angle": "Explain plainly what 'borrowing against bitcoin' means for a public company's balance sheet and what it signals about Trump Media's BTC treasury strategy — no price-prediction framing.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Trump Media Borrows $450M Against Its Bitcoin to Pay Off Debt",
+        "Trump Media's $450M Bitcoin-Backed Loan, Explained"
+      ],
+      "seo_keywords": ["trump media bitcoin", "trump media btc loan", "trump media convertible notes"],
+      "sources": [
+        {"title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC", "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"},
+        {"title": "Trump Media borrows $450M against Bitcoin to repay convertible debt", "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Both sources agree on the $450M and $883.5M figures — safe to state as fact; don't speculate on future BTC sales beyond what Cointelegraph directly reports."
+    }
+  ],
+  "watchlist": [
+    "Character.AI's $10M user-data sale to an anonymous bidder — 42 state AGs trying to block it",
+    "Jensen Huang's ongoing congressional hearings on Nvidia and chip exports",
+    "Google's internal roadmap to turn Search into an 'agentic' personal assistant — no public rollout date yet",
+    "Cerebras stock up 17%+ on a new multiyear agentic-AI deal with Nvidia",
+    "Anthropic's cryptography research fueling a bitcoin/encryption-safety debate online"
+  ]
+}
