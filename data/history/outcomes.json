@@ -1,105 +1,5 @@
 [
   {
-    "brief_date": "2026-11-18",
-    "rank": 1,
-    "working_title": "Apple services outage: iCloud, App Store, Apple Music down for users",
-    "category": "tech",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 85,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 2,
-    "working_title": "OpenAI launches GPT-6.2 Astra and Sol: what's new in ChatGPT and Codex",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 82,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 3,
-    "working_title": "Nvidia's first earnings since Jensen Huang's exit: $115.8B revenue, no more H200 sales to China, SEC investigation",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 4,
-    "working_title": "178 websites hacked to steal crypto from iPhone users — is your wallet at risk?",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 76,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 5,
-    "working_title": "Why does it feel like everything is breaking? Inside a week of Apple, Microsoft and FAA outages",
-    "category": "tech",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 63,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 6,
-    "working_title": "Why is Bitcoin dropping? Nvidia's selloff is dragging crypto toward $60K",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 7,
-    "working_title": "iOS 27.3 beta: face unlock for iPhone Duo, a redesigned Health app, and 200K optimized apps",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "listicle",
-    "score": 61,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 8,
-    "working_title": "Google Wallet is coming to iPhone — here's what it can (and can't) do",
-    "category": "tech",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 59,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 9,
-    "working_title": "How to set up EV routing on CarPlay and Android Auto",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-18",
-    "rank": 10,
-    "working_title": "Leak: Samsung could beat Apple to a bezel-less phone display",
-    "category": "phone",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 57,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-19",
     "rank": 1,
     "working_title": "Anthropic prices IPO at $83 a share, valuing Claude's maker at $1.5 trillion",
@@ -482,12 +382,7 @@
     "urgency": "today",
     "format": "explainer",
     "score": 68,
-    "published": true,
-    "article_url": "https://memeburn.com/kraken-bitcoin-crash-17k/",
-    "article_title": "Bitcoin Briefly Crashed to $17K on Kraken. Here’s What Actually Happened",
-    "author": "Vincee Cole",
-    "hours_to_publish": 46.3,
-    "pageviews": null
+    "published": false
   },
   {
     "brief_date": "2026-11-23",
@@ -797,7 +692,12 @@
     "urgency": "evergreen",
     "format": "news",
     "score": 62,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/apple-red-collection-the-total-apple-stopped-sharing/",
+    "article_title": "Apple (RED) Collection 2026: The Total Apple Stopped Sharing",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 145.3,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -1377,6 +1277,111 @@
     "urgency": "today",
     "format": "news",
     "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 1,
+    "working_title": "iPhone Duo outsold Samsung's Galaxy Z Fold8 duo by 37% in week three",
+    "category": "phone",
+    "urgency": "today",
+    "format": "comparison",
+    "score": 83,
+    "published": true,
+    "article_url": "https://memeburn.com/the-iphone-duo-beat-samsungs-fold8-pair-by-37-in-week-three/",
+    "article_title": "The iPhone Duo Beat Samsung’s Fold8 Pair by 37% in Week Three",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 21.4,
+    "pageviews": null
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 2,
+    "working_title": "OpenAI cuts its funding target to $20B as investors balk at its valuation and losses",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 77,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 3,
+    "working_title": "Amazon releases Ergo, its first open-weight AI model",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 4,
+    "working_title": "Samsung Galaxy S27 and S27+ color options leak",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 5,
+    "working_title": "Meta spotted testing IRL, a new local-events app",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 6,
+    "working_title": "How accurate are Fitbit, Apple Watch and other sleep trackers?",
+    "category": "tech",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 7,
+    "working_title": "Apple loses bid to appeal class certification in the Apple Pay antitrust case",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 57,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 8,
+    "working_title": "Waze vs Google Maps: reliability depends on where you are",
+    "category": "tech",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 9,
+    "working_title": "iPhone 18e dummy unit shows an updated front design",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 55,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-02",
+    "rank": 10,
+    "working_title": "Trump Media borrows $450 million against its bitcoin to pay off debt",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "news",
+    "score": 55,
     "published": false
   }
 ]

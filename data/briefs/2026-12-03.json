@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-03",
+  "language": "en",
+  "summary": "AI/chips dominate the news cycle today (Jensen Huang's Congress testimony, OpenAI's Dots rollout), but phone news is thin — no flagship launches or real comparisons cleared the bar, so phone sits at ~56% instead of the usual ~70% rather than padding with weak filler. Reddit's crawl (403, blocked) failed; every other source returned fine.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c04"],
+      "working_title": "Nvidia's Jensen Huang Admits AI Chips Reached China in Closed-Door Congress Testimony",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Huang testified before Congress Dec 1-2 in a 12-hour closed-door hearing and admitted Nvidia AI chips were diverted to China — covered within hours by TechCrunch, Engadget and Techmeme (citing Bloomberg/CNBC), 5 sources total. Memeburn previewed the hearing on 2026-11-30 but hasn't covered the actual testimony or the China-chip admission, a materially new development with real US policy stakes (export controls, national security).",
+      "angle": "Skip the Capitol Hill back-and-forth between Reps. Mast and Meeks — focus on what Huang actually admitted (chips reaching China despite export rules), what it means for Nvidia's stock and future export licenses, and why US buyers and investors should care.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "Jensen Huang Admits Nvidia AI Chips Reached China After 12-Hour Congress Hearing",
+        "Nvidia's Jensen Huang Under Fire: What He Told Congress About China Chip Diversion",
+        "Did Nvidia Break Export Rules? What Jensen Huang's Testimony Actually Says"
+      ],
+      "seo_keywords": ["jensen huang congress testimony", "nvidia chips china", "nvidia export controls 2026", "jensen huang hearing"],
+      "sources": [
+        {"title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes", "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"},
+        {"title": "Jensen Huang admits NVIDIA AI chips were shipped to China", "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"},
+        {"title": "Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony \"absolutely\" contradicted what House committee leaders heard from Jensen Huang a day earlier", "url": "https://www.techmeme.com/261202/p45#a261202p45"}
+      ],
+      "notes_for_writer": "Testimony was closed-door — base facts on what members of Congress (Meeks, Mast) have since said publicly plus Bloomberg/CNBC reporting via Techmeme; don't claim direct access to the transcript. Follow up with Nvidia's official statement if one drops."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c01"],
+      "working_title": "ChatGPT's Dots AI Agent Is Now Free for All $20/Month Plus Users",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "OpenAI dropped Dots from its $100/month tier to the $20/month Plus tier worldwide, alongside a redesigned mobile app — 5 outlets (TechCrunch, Engadget, GSMArena, Android Authority, 9to5Mac) covered the Dec 2 rollout within hours. Memeburn hasn't written about Dots yet.",
+      "angle": "A straightforward 'what is it, how do I turn it on' explainer for the large pool of existing $20 ChatGPT Plus subscribers now getting a previously $100-tier feature for free, plus what Dots actually does (proactive email/calendar monitoring) that's different from a normal chatbot.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "What Is ChatGPT Dots? OpenAI's Proactive AI Agent, Explained",
+        "OpenAI Just Made Its $100 AI Agent Free for $20 ChatGPT Plus Users",
+        "ChatGPT Dots Is Now on Plus: How to Turn It On and What It Actually Does"
+      ],
+      "seo_keywords": ["chatgpt dots", "what is chatgpt dots", "chatgpt plus dots", "chatgpt dots free"],
+      "sources": [
+        {"title": "OpenAI rolls out Dots agent to ChatGPT Plus", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"},
+        {"title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier", "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/"},
+        {"title": "OpenAI just made ChatGPT Dots way more affordable while vastly expanding availability", "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"}
+      ],
+      "notes_for_writer": "Confirm current regional availability before stating 'worldwide' outright — one source notes a separate, later EU rollout timeline for the same feature."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c13"],
+      "working_title": "Apple Stores Are Running Out of Replacement Screens for the iPhone Duo",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Bloomberg's Mark Gurman (via Techmeme) reports Apple Stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in, confirmed independently by TechCrunch and 9to5Mac on Dec 2. This is a new, more specific development than Memeburn's earlier iPhone Duo repair-policy and Fold8-sales-comparison coverage.",
+      "angle": "A practical piece for iPhone Duo owners with a cracked screen right now: what the shortage means for repair wait times and cost, and whether Apple's internal memo changes what customers get charged in the meantime.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "iPhone Duo Owners Face Longer Repair Waits as Apple Runs Short on Screens",
+        "Cracked Your iPhone Duo? Apple Stores Are Out of Replacement Screens",
+        "Apple's iPhone Duo Repair Problem: Screen Shortages Hit Retail Stores"
+      ],
+      "seo_keywords": ["iphone duo screen repair", "iphone duo cracked screen", "iphone duo repair cost", "iphone duo replacement screen shortage"],
+      "sources": [
+        {"title": "Sources: Apple stores face shortages of iPhone Duo screens and other repair parts as cracked units keep coming in", "url": "https://www.techmeme.com/261202/p36#a261202p36"},
+        {"title": "Apple's rocky iPhone Duo rollout continues with screen shortage at retail stores", "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/"},
+        {"title": "iPhone Duo repairs slowed by supply shortages of displays and more, per report", "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/"}
+      ],
+      "notes_for_writer": "Link back to Memeburn's existing iPhone Duo repair-policy and Fold8-sales pieces as related coverage. Confirm whether 'supply of new units has improved' (per Gurman) is still accurate at publish time."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c12"],
+      "working_title": "Instagram Will Penalize Accounts That Don't Label Realistic AI Content",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Meta announced Instagram/Facebook will reduce reach for creators who don't disclose realistic AI-generated content, confirmed by both TechCrunch and Engadget on Dec 2 — a policy change with an immediate, practical 'what do I need to do' hook for anyone posting AI images or video.",
+      "angle": "A practical compliance explainer: what counts as 'realistic,' how to add the AI label yourself before Meta dings your reach, and how this differs from Meta's existing AI-content policy.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Instagram Is Cracking Down on Unlabeled AI Content: Here's What Counts",
+        "Meta Will Penalize Your Reach If You Don't Label AI Photos and Videos",
+        "Posting AI Content on Instagram? Here's How to Avoid the New Reach Penalty"
+      ],
+      "seo_keywords": ["instagram ai label", "meta ai content policy", "instagram ai disclosure", "facebook ai labeling rules"],
+      "sources": [
+        {"title": "Instagram cracks down on undisclosed realistic AI-generated content", "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"},
+        {"title": "Meta will start penalizing accounts that don't label 'realistic' AI content", "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/"}
+      ],
+      "notes_for_writer": "Link to Meta's official newsroom post for the exact disclosure mechanics if available — TechCrunch/Engadget summarize but don't quote the full policy text."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c26"],
+      "working_title": "ApeCoin Drops 18% After Exploiter Turns 1 APE Into $9.9 Million",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Cointelegraph reported Dec 2 that an exploiter minted $9.9M in APE from a single token, pushing circulating supply past its fixed cap and the price down 18% — a live, quantifiable hack story with a clear 'why is this coin down' search hook.",
+      "angle": "Explain the mechanics in plain terms (what the exploit actually broke, not just the price move), what Yuga Labs has said, and what it means for anyone holding APE.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "ApeCoin Crashes 18% After Exploiter Turns $1 Into $9.9 Million",
+        "Why Is ApeCoin Down? A Supply Exploit Pushed APE Past Its Fixed Cap",
+        "ApeCoin's Fixed Supply Just Got Broken by a $9.9M Exploit"
+      ],
+      "seo_keywords": ["apecoin exploit", "why is apecoin down", "apecoin hack", "ape token price crash"],
+      "sources": [
+        {"title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M", "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Single-sourced so far — check Yuga Labs' official X/Discord for CEO Michael Figge's full statement and whether a fix or freeze is planned before publishing."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c50"],
+      "working_title": "iOS 27.2's New Age Verification Feature Uses a Selfie — Here's How It Works",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "9to5Mac detailed iOS 27.2's selfie-based age verification, rolled out this fall — a feature touching App Store age ratings and parental controls that privacy-conscious US users are actively searching for details on.",
+      "angle": "A clear explainer: what triggers the selfie check, where the photo is processed, and how to opt out if you don't want to use it — the privacy angle competitors haven't dug into.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "iOS 27.2 Wants a Selfie to Verify Your Age: How It Works and How to Opt Out",
+        "Apple's New Age Verification Uses Your Face. Here's What That Means for Privacy",
+        "What Is iOS 27.2's Selfie Age Verification? A Privacy Explainer"
+      ],
+      "seo_keywords": ["ios 27.2 age verification", "iphone selfie age verification", "ios age verification privacy", "turn off ios age verification"],
+      "sources": [
+        {"title": "iOS 27.2 adds new age verification feature using selfie", "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/"}
+      ],
+      "notes_for_writer": "Single-sourced — verify against Apple's own support page on age verification before publishing, especially the on-device-vs-server processing claim."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c55"],
+      "working_title": "OtterBox's Cyber Week Sale Makes Your Second iPhone Case Free",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "9to5Mac flagged OtterBox's buy-one-get-one iPhone case deal running Nov 30-Dec 4 — deal-roundup content tied to Cyber Week/Black Friday is Memeburn's best-validated seasonal format per the last outcome review, and the window closes Dec 4.",
+      "angle": "A quick, time-boxed deal post: which case models qualify, how the BOGO applies at checkout, and 1-2 other still-live Cyber Week phone-accessory deals to round it out.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "OtterBox's Cyber Week BOGO Deal Ends Soon: Here's How to Get a Free iPhone Case",
+        "Buy One iPhone Case, Get One Free: OtterBox's Cyber Week Sale, Explained",
+        "Last Chance: OtterBox's BOGO iPhone Case Deal Ends December 4"
+      ],
+      "seo_keywords": ["otterbox cyber week deal", "otterbox bogo sale", "iphone case deal december 2026", "otterbox buy one get one"],
+      "sources": [
+        {"title": "Your second iPhone case is free during OtterBox's Cyber Week BOGO sale", "url": "https://9to5mac.com/2026/12/02/your-second-phone-case-is-free-during-otterboxs-cyber-week-bogo-sale/"}
+      ],
+      "notes_for_writer": "Deal expires Dec 4 — if this isn't written same-day or next, cut it or swap in whatever Cyber Week phone-accessory deal is still live when picked up."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c59"],
+      "working_title": "Google's December Pixel Update Fixes Wireless Charging and Camera Bugs",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 55,
+      "why_now": "Android Authority reports Google rolled out the December Pixel feature drop on Dec 2 with fixes targeting wireless charging, camera operation, and a new Quick Settings lock — a recurring monthly search moment ('which Pixel phones get the update').",
+      "angle": "A straightforward 'what's fixed, which Pixels get it, should you install it now' piece for anyone who's hit the wireless-charging or camera bugs Google is patching.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Google's December Pixel Update Is Here: What's Fixed and Who Gets It",
+        "Pixel's December Update Adds a Quick Settings Lock and Fixes Camera Bugs",
+        "Should You Install Google's December Pixel Update? Here's What Changed"
+      ],
+      "seo_keywords": ["pixel december update", "pixel update wireless charging fix", "pixel quick settings lock", "which pixels get december update"],
+      "sources": [
+        {"title": "Google rolls out December Pixel update with new fixes and Quick Settings lock", "url": "https://www.androidauthority.com/december-2026-pixel-update-3742332/"}
+      ],
+      "notes_for_writer": "Single-sourced — cross-check the specific Pixel models covered against Google's own Pixel release-notes page before publishing."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c37"],
+      "working_title": "iPhone and Services Revenue Just Hit a Record High, Counterpoint Says",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "Counterpoint Research's Q3 data (via GSMArena) shows iPhone and Services revenue set a September-quarter record — a recurring evergreen search ('iphone sales record 2026') with no Memeburn coverage yet this quarter.",
+      "angle": "Put the record in context: how much is iPhone Duo's launch quarter vs. Services growth, and how it squares with the smartphone-shipment slowdown Memeburn already covered in November.",
+      "format": "explainer",
+      "est_words": 1000,
+      "headline_options": [
+        "iPhone and Services Revenue Set a Record Last Quarter. Here's Why",
+        "Apple's September Quarter Was a Revenue Record — Despite a Shrinking Phone Market",
+        "iPhone Sales Hit a Record High: What Counterpoint's Data Actually Shows"
+      ],
+      "seo_keywords": ["iphone revenue record 2026", "counterpoint iphone sales", "apple services revenue q3", "iphone duo sales impact"],
+      "sources": [
+        {"title": "Counterpoint: iPhones and Services set September quarter revenue records", "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUVlHUlRnTWpNLTRaVUJKWEZXbmtOUGFfZGpoLUc0V0xXaTVVV0lxcHRpVVNzd3hsa3YtSnVlbEtjQmpVeGJzdlhEbWlZTTlack9fS1RuM2UtLVl4cklUNlp4ZUZwUnNuT21OZC1ZblZqdGwtTXpNRmMta3ZrTDlTUGpWRFlGY1cwazBEWGo2eC1LUnFiX05Fb2UwTU80QmlrV3JhRmVPMGpzOEwy0gGsAUFVX3lxTE9RWUdSVGdNak0tNFpVQkpYRldua05QYV9kamgtRzRXTFdpNVVXSXFwdGlVU3N3eGxrdi1KdWVsS2NCalV4YnN2WERtaVlNOVpyT19LVG4zZS0tWXhySVQ2WnhlRnBSc25PbU5kLVluVmp0bC1Nek1GYy1rdmtMOVNQalZEWUZjVzBrMERYajZ4LUtScWJfTkVvZTBNTzRCaWtXcmFGZU8wanM4TDI?oc=5"}
+      ],
+      "notes_for_writer": "Thin single source with no real summary text — find and link Counterpoint Research's original report directly rather than relying on the GSMArena rehash."
+    }
+  ],
+  "watchlist": [
+    "California sues Kalshi over illegal sports betting — developing multi-state legal story, watch for a ruling or a 15th state joining",
+    "Google's Gemini 4 Live launch and reports of Chinese labs distilling Gemini/GPT models — sourcing on the distillation angle is thin (The Information, paywalled); revisit once it firms up",
+    "Spot bitcoin ETF outflow streak hits 10 days — watch if it breaks the recent outflow record",
+    "Jeff Dean's new startup Discovery Loop raised a $1.2B seed — a huge number worth a dedicated piece once more product details surface",
+    "Databricks reportedly in talks for a $232B valuation round — watch for confirmation beyond 'sources say'"
+  ]
+}
