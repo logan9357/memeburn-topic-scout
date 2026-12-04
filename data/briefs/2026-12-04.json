@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-04",
+  "language": "en",
+  "summary": "Nvidia's Jensen Huang saga keeps escalating (new today: a nuclear security clearance reveal, Trump backing a congressional probe) and is the clear #1; otherwise it's a thin news day so the brief leans on solid phone service/deal pieces plus one AI breach and one seasonal tech explainer. Crypto is skipped today — the quantum-encryption story has been thoroughly covered four times by Memeburn since Nov 28 and no fresh crypto angle cleared the bar (best option, hardware wallet implants, is single-sourced).",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c02", "c04", "c25", "c38"],
+      "working_title": "Jensen Huang's security clearance reveal and the congressional fallout",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 85,
+      "why_now": "New today, not yesterday's story: Engadget reports Jensen Huang held a high-level US security clearance giving him access to nuclear secrets; Trump publicly backed a congressional investigation (TechCrunch); Sen. Warren called for a DOJ referral (TechCrunch); Axios (via Techmeme) reports some Republicans now fear the saga could cost Trump politically. This builds on Memeburn's Dec 3 piece on Nvidia chips at Alice Huang-linked firms with substantially new facts.",
+      "angle": "Don't re-litigate the affair Memeburn already covered — lead with the security-clearance revelation and what it means for US chip-export enforcement and Nvidia's standing in Washington, matching the business/policy framing of Memeburn's existing Nvidia coverage.",
+      "format": "news",
+      "est_words": 1400,
+      "headline_options": [
+        "Jensen Huang Had a US Nuclear Security Clearance. Congress Wants to Know Why",
+        "Trump Backs a Congressional Probe Into Nvidia's Jensen Huang: What's at Stake",
+        "Is Jensen Huang's Job Safe? Inside the Senate Fallout Worrying His Own Allies"
+      ],
+      "seo_keywords": ["jensen huang security clearance", "nvidia congress investigation", "jensen huang senate hearing", "nvidia china chip smuggling"],
+      "sources": [
+        {"title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance", "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/"},
+        {"title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang", "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"},
+        {"title": "Jensen Huang lied to Congress and should be prosecuted, Warren says", "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"},
+        {"title": "As some Republicans turn on the president over Nvidia and China... (Axios)", "url": "https://www.techmeme.com/261204/p11#a261204p11"}
+      ],
+      "notes_for_writer": "Link back to Memeburn's Dec 3 'Restricted Nvidia Chips Turned Up at Alice Huang-Linked Firms' as prior coverage. Keep the framing business/policy, not relationship gossip, per house style. Verify the security-clearance claim against a primary/official source before publishing since Engadget's own report hedges with 'reportedly.'"
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c18", "c50"],
+      "working_title": "DoorDash confirms AI-enabled data breach exposed US, Canada, Australia, NZ user data",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "medium",
+      "score": 73,
+      "why_now": "DoorDash confirmed Dec 4 that hackers used AI tools to access physical addresses and contact info for users across the US, Canada, Australia and New Zealand — no payment card data or passwords taken (Bloomberg via Techmeme; Android Authority; Engadget). Not yet covered by Memeburn.",
+      "angle": "Practical 'am I affected, what do I do' piece — phishing risk from exposed addresses/contact info, what DoorDash says it's doing, and how an AI-enabled intrusion differs from a typical breach.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "DoorDash Confirms AI-Enabled Hack Exposed Your Address. Here's What Wasn't Taken",
+        "DoorDash Data Breach: What Hackers Got, and Why They Used AI to Get It"
+      ],
+      "seo_keywords": ["doordash data breach", "doordash hack 2026", "doordash hackers AI", "is my doordash data safe"],
+      "sources": [
+        {"title": "DoorDash says hackers used AI tools to access users' data in the US, Canada, Australia, and New Zealand (Bloomberg)", "url": "https://www.techmeme.com/261203/p69#a261203p69"},
+        {"title": "DoorDash says hackers used AI to break into its systems", "url": "https://www.androidauthority.com/doordash-hack-ai-customer-data-breach-3742837/"},
+        {"title": "DoorDash confirms user data was lost in AI-enabled data breach", "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"}
+      ],
+      "notes_for_writer": "Confirm no payment/password data was taken per DoorDash's own statement; advise readers to watch for phishing referencing their delivery address."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c15"],
+      "working_title": "Spotify Wrapped's Audio Twin isn't matching people the way they expected",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Spotify Wrapped 2026 shipped an 'Audio Twin' matching feature; TechCrunch and Android Authority (Dec 3-4) report fan-made sites have sprung up to actually connect people with their match since Spotify itself doesn't do that — riding this week's Wrapped search spike.",
+      "angle": "Explain what Audio Twin actually does vs. what people assumed, and round up the fan-made tools filling the gap — a trending-search explainer timed to Wrapped week.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Your Spotify Wrapped Audio Twin Isn't Who You Think. Here's Why",
+        "Spotify Won't Connect You to Your Audio Twin — These Fan Sites Will"
+      ],
+      "seo_keywords": ["spotify wrapped audio twin", "spotify audio twin meaning", "find my spotify audio twin"],
+      "sources": [
+        {"title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin's twin", "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"},
+        {"title": "Spotify won't introduce you to your Wrapped Audio Twin, so fans are doing it themselves", "url": "https://www.androidauthority.com/spotify-wrapped-2026-audio-twin-find-match-fan-sites-3742856/"}
+      ],
+      "notes_for_writer": "Verify the fan-made matching sites are still live and not a phishing risk before linking out to any of them."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c60"],
+      "working_title": "Pixel 11 buyers are getting empty boxes this holiday season",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Android Authority (Dec 4) reports Pixel 11 buyers receiving empty boxes and struggling to get refunds during the holiday shopping rush — single source so far, but a real consumer-protection angle with clear search intent.",
+      "angle": "What to do if your Pixel 11 arrived empty: how to document it, who to contact (Google vs. retailer), and realistic refund/replacement timelines — practical holiday-shopping service piece.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Pixel 11 Box Arrived Empty? Here's How to Actually Get Your Money Back",
+        "Some Pixel 11 Buyers Are Getting Empty Boxes. Google's Refund Process, Explained"
+      ],
+      "seo_keywords": ["pixel 11 empty box", "pixel 11 refund", "google pixel 11 delivery problem"],
+      "sources": [
+        {"title": "Pixel 11 buyers are receiving empty boxes and struggling to get refunds", "url": "https://www.androidauthority.com/google-pixel-11-empty-box-delivery-issues-3742885/"}
+      ],
+      "notes_for_writer": "Single-sourced so far — try to get a Google statement or find more affected buyers (Reddit/X) before publishing, per the sourcing SOP's two-source rule."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c20"],
+      "working_title": "Verizon cuts Prepaid Unlimited to $50/month, adds a new $45 plan",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "GSMArena and Android Authority (Dec 3) report Verizon cut its Prepaid Unlimited plan to $50/month and added a new $45 tier, while raising the added-line fee to $30/month across all prepaid plans.",
+      "angle": "Break down the new prepaid tiers against Verizon's old pricing and rival prepaid plans (T-Mobile/AT&T), so budget shoppers know whether switching makes sense.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Verizon Prepaid Just Got Cheaper: $50 Unlimited and a New $45 Plan, Explained",
+        "Verizon Cuts Prepaid Prices — Is It Finally Worth Switching From T-Mobile?"
+      ],
+      "seo_keywords": ["verizon prepaid plans 2026", "verizon unlimited $50", "verizon prepaid price cut"],
+      "sources": [
+        {"title": "Verizon Prepaid cuts Unlimited to $50 per month and adds a new $45 plan", "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTduLWpZWlZCR3dCVTUzdEVXTlM5SFFMcjJqOXlvRnZwUS1FaHh0YTI0aF9FWktpTzM3eThIa21OU2lPRVhsdzRDV3dNLTlXWjVPQ3hVY0YtaXdLZU9pVTRKNzhoa1hmdnNlcDJVX1VOMGZkaVN5U2VHcl8yV2VrXzIyNVByNlZhN19Za194aWJLVHV1YWUyRWVJSHNTSXYwTm1vSzItUDVaZWvSAacBQVVfeXFMT1hRYzZjelJXazZHNmFUUXY5dHBPSkpWNm53cFd0bTRxS1JpYUJxdmlFendDd0pTckQwVElwQlNNUUFmVFFOLVhWX1FEWDcxUGtMeGhWcXREcTEwUUdzRHJmTkxPNmpVVDc0eFd3M3pxTWN3dS05aklOMHZVSUM1NGduTDRxcTktejdnMGxPZ2NqOEw1Z0FTZ3dnUWhqckVsR3VNWU00TW8?oc=5"},
+        {"title": "Verizon cuts prepaid plan prices and introduces new $45 unlimited plan", "url": "https://www.androidauthority.com/verizon-new-unlimited-value-prepaid-plan-3742774/"}
+      ],
+      "notes_for_writer": "Confirm exact plan terms (data caps, throttling thresholds) directly on Verizon's own prepaid page before publishing."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c28"],
+      "working_title": "AirPods 5 with ANC drop to $99, an all-time low",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "9to5Mac (Dec 4) reports AirPods 5 with ANC dropped to $99 on Amazon — the first time under $100 — during the post-Cyber Monday deal window.",
+      "angle": "Deal-alert piece: price-history context, how AirPods 5 (with ANC) stacks up against AirPods Pro 3, and how long this deal is likely to last.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "AirPods 5 With ANC Just Hit $99 — Their Lowest Price Ever",
+        "Should You Buy AirPods 5 or Save for AirPods Pro 3? This $99 Deal Changes the Math"
+      ],
+      "seo_keywords": ["airpods 5 deal", "airpods 5 price drop", "airpods 5 vs airpods pro 3"],
+      "sources": [
+        {"title": "AirPods 5 with ANC just dropped to under $100 for the first time", "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/"}
+      ],
+      "notes_for_writer": "Verify the deal is still live at publish time and link the actual Amazon listing."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c07"],
+      "working_title": "Motorola Signature 27 review: hardware rivals won't match until next year",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Engadget published a hands-on review (Dec 3) calling the Motorola Signature 27 'crammed full of next-gen hardware its rivals won't get until next year'; GSMArena has it in for review too.",
+      "angle": "Summarize what Engadget found standout about the hardware and frame it as a buying question: worth it now, or wait for rivals to catch up next year.",
+      "format": "review-roundup",
+      "est_words": 1500,
+      "headline_options": [
+        "Motorola Signature 27 Review Roundup: Hardware Rivals Won't Match Until 2027",
+        "Is the Motorola Signature 27 Worth Buying Before Its Rivals Catch Up?"
+      ],
+      "seo_keywords": ["motorola signature 27 review", "motorola signature 27 price", "motorola signature 27 specs"],
+      "sources": [
+        {"title": "Motorola Signature 27 review: Technical superiority", "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/"},
+        {"title": "Motorola Signature 27 in for review", "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS1ZBZVB5OWEtS19PRHdZVW0wemFQYU1uRkI1RGVoWDdnYTZkUHN2eGR3YjdMckc2ZlNZNW0xNDNwTjVXSVVxX0I1aUhhSFRaRlUwNjFqcTg3UThnQjlqdElFWXZNY3hRcjVlOFdyQlBvcVBIMzFJOXBySGdmWjF1SdIBfEFVX3lxTE5YZDNpTjVhak1xWFF2R3JoYUg0S21QRFgzRGU1Q0RQZmc2QWlOYnlGYlZUMXc5RHA5c0ltaGMyQVJTVkRhbmVEb2M1RGVTUXNIaWFwSHBsdXJmLVoxLXFBazNJV2cyU2QtVzBaZGtCTU5FU0psV1lFME5iZVA?oc=5"}
+      ],
+      "notes_for_writer": "This is a roundup of Engadget's review, not a Memeburn hands-on — say so explicitly per the no-false-hands-on rule. Pull price/availability from Motorola's own page, not the review."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c46"],
+      "working_title": "How to use Google Maps' new AI road trip planner",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 61,
+      "why_now": "Android Authority (Dec 4) published a guide to Google Maps' 'Ask Maps' AI road-trip planner, timed to December holiday travel season.",
+      "angle": "An explainer that doubles as evergreen search bait for 'how to plan a road trip with Google Maps AI' right as holiday travel searches peak.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Google Maps Has an AI Road Trip Planner. Here's How to Actually Use It",
+        "Planning a Holiday Road Trip? Google Maps' AI Tool Can Do the Work for You"
+      ],
+      "seo_keywords": ["google maps ai road trip planner", "ask maps google", "google maps trip planning ai"],
+      "sources": [
+        {"title": "Google Maps has an AI road trip planner — here's how to use it", "url": "https://www.androidauthority.com/google-maps-ask-maps-ai-road-trip-planner-guide-3741364/"}
+      ],
+      "notes_for_writer": "Confirm the feature's current availability (US, which Maps app version) directly before publishing."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c57"],
+      "working_title": "Fitbit Air reportedly outsold WHOOP to top the screenless band market",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "Android Authority (Dec 4) reports Google's Fitbit Air has reportedly outsold WHOOP to become the top-selling screenless fitness band — single source so far.",
+      "angle": "Frame as a mini-comparison: why buyers are reportedly choosing Fitbit Air over WHOOP (price, no required subscription vs. WHOOP's model) — the comparison-shaped angle Memeburn's readers respond to best.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Fitbit Air Reportedly Beats WHOOP in Sales. Here's the Subscription Math Why",
+        "Fitbit Air vs. WHOOP: Why Google's Band Is Reportedly Winning"
+      ],
+      "seo_keywords": ["fitbit air vs whoop", "fitbit air sales", "screenless fitness tracker 2026"],
+      "sources": [
+        {"title": "Google's Fitbit Air reportedly outsold WHOOP to become the top-selling screenless band", "url": "https://www.androidauthority.com/google-fitbit-air-outsold-whoop-report-3742880/"}
+      ],
+      "notes_for_writer": "Single-sourced sales claim — look for a second source or a Google/WHOOP comment before publishing; don't present the sales ranking as confirmed fact without one."
+    }
+  ],
+  "watchlist": [
+    "OpenAI's annualized revenue stalled at $50B, ~20% below its internal forecast, ahead of a potential IPO (WSJ) — contrasts with Anthropic's reported $81B IPO raise; worth a business explainer once the numbers firm up.",
+    "Coinbase's 'code red' post-quantum push and Chrome's March 2027 certificate-deprecation deadline are new wrinkles in the encryption/AI scare Memeburn has already covered four times since Nov 28 — only worth a new piece if a genuinely fresh angle emerges.",
+    "Hardware wallet implant devices reportedly share a common source (per Mark Karpelès) — crypto security story, currently single-sourced, worth tracking for more reporting.",
+    "Alibaba's Qwen4-35B-A3B open-weight model is topping Hacker News on cost claims (6x cheaper than its predecessor) — watch for mainstream pickup.",
+    "MakerDAO co-founder Rune Christensen abruptly left Sky's board days after saying he'd stay — developing governance story."
+  ]
+}
