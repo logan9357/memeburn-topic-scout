@@ -1,0 +1,2923 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:25:00.815911+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Bitcoin (BTC) trending on CoinGecko (-13.7% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "solana"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (-13.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-05T06:24:56.088409+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": -13.673251805862002,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Solana (SOL) trending on CoinGecko (-14.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/solana",
+          "published": "2026-12-05T06:24:56.088437+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": -13.969947919838305,
+            "market_cap_rank": 7
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Starknet (STRK) trending on CoinGecko (+24.6% 24h)",
+          "url": "https://www.coingecko.com/en/coins/starknet",
+          "published": "2026-12-05T06:24:56.088450+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": 24.594282927963086,
+            "market_cap_rank": 116
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Lighter (LIT) trending on CoinGecko (-11.3% 24h)",
+          "url": "https://www.coingecko.com/en/coins/lighter",
+          "published": "2026-12-05T06:24:56.088458+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": -11.323143980065026,
+            "market_cap_rank": 87
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "NEAR Protocol (NEAR) trending on CoinGecko (-13.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/near",
+          "published": "2026-12-05T06:24:56.088465+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": -13.786850946301538,
+            "market_cap_rank": 22
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Algorand (ALGO) trending on CoinGecko (+8.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/algorand",
+          "published": "2026-12-05T06:24:56.088472+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": 8.739326260603479,
+            "market_cap_rank": 63
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Zcash (ZEC) trending on CoinGecko (-7.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/zcash",
+          "published": "2026-12-05T06:24:56.088478+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": -7.353446756271465,
+            "market_cap_rank": 10
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Quantus (QTC) trending on CoinGecko (+11.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/quantus",
+          "published": "2026-12-05T06:24:56.088484+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 11.407263639376328,
+            "market_cap_rank": 708
+          }
+        }
+      ],
+      "id": "c01"
+    },
+    {
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "category": "crypto",
+      "prescore": 42.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "crypto": [
+          "bitcoin",
+          "crypto"
+        ],
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+          "published": "2026-12-05T02:11:09+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+          "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+          "published": "2026-12-04T11:00:12+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+          "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T20:15:03+00:00",
+          "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears.",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+          "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T10:54:21+00:00",
+          "summary": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+          "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-03T18:49:01+00:00",
+          "summary": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+          "signal": {}
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)",
+      "category": "phone",
+      "prescore": 42.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android",
+          "pixel"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)",
+          "url": "https://www.techmeme.com/261204/p47#a261204p47",
+          "published": "2026-12-05T02:06:04+00:00",
+          "summary": "Abner Li / 9to5Google : Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 — With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here’s what’s new",
+          "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
+          "published": "2026-12-04T20:43:46+00:00",
+          "summary": "Who bet on this one showing up before the end of the year?",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google releases Android 17 QPR2 source code, unlocking months of updates for custom ROMs",
+          "url": "https://www.androidauthority.com/android-17-qpr2-aosp-source-code-3742851/",
+          "published": "2026-12-04T05:21:23+00:00",
+          "summary": "The next major source code drop isn't expected until mid-2027.",
+          "signal": {}
+        }
+      ],
+      "id": "c03"
+    },
+    {
+      "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus - GSMArena.com",
+      "category": "phone",
+      "prescore": 42.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "xiaomi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1kTC1LeWRjR1Q1eTFBZTNnR1JLTkdvMzBKRVdIZjAwSTlFZE5DQkFMYUtlLXVrYXVtNmI5ckh4NE5VNFVPVmVXQ3BMWjM5a0xLT2dkZ1ZrSGpJX2c4azROc3h4LTZIREdkdS1HUy1jRU5KOTNLbnBIQ1htdEljYzlCZ0xQak9nc0F1SFJnTzVzTDFCYXo0ZDZhNFpfaThldDNEbEpadmgzcXBwVEo0?oc=5",
+          "published": "2026-12-05T00:31:02+00:00",
+          "summary": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUxsYk0wVWRicmRqM2NfakpEVUg0a0ZYSHphQTU2bkVxdG1IMFpkZDZNVDRjMTVXS2VucWNVam5HWjN1X3F5WlVSc1ZQTkc5RjVxdTczTWlBNjFCWFlUVEtFZEgxNVAxQ3h1RWItcl95OE43Y2NlZm9YUEpjS2dmT3ZsVV9Bak1VVDZraXA0bU5wVjJaN28yMHBoVll5bDVTcmoxZGtYREc1Q25IblhLb0gtZ9IBrwFBVV95cUxPZXpxa2h6eTZqNjk0ZDIzWEp0TlFEaFY4Wm13VE91SUhjTDBrajE3TGpyOXVvUksyRmFTWmwyOHBBRXAtdkJvVWR3ZWtwN1p4UjJRR1REcUoyTzdsdlc0OE54bVlIM2trMDgxRGNseVhqVXJaSFNKajdZVVktRE5Vd0hvUnl1Si1zdXhPVEU4eVM1cDRITGdQdDNiSDBMRzNZeWt6WElFcnBQRE9SWF9J?oc=5",
+          "published": "2026-12-04T19:21:02+00:00",
+          "summary": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy S27 Ultra - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZbFlIU1dpV0ZBSkhlVk5VU3QyRmVOWExzSXc2MmtkbEdmYXAtQWd2TzQxeVlEdWE5VDNPb0VfR3g3Sm02YVE2WFd0NmJRZkNETUg0U0xkSUk2R193UVNwSk5xNTRWeEZ2WWhNcDNndw?oc=5",
+          "published": "2026-12-04T14:18:51+00:00",
+          "summary": "Samsung Galaxy S27 Ultra - Full phone specifications GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi Poco M6 Pro 4G vs. Samsung Galaxy S27 Ultra - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5obGhJR1NNNWRvVDZwVWk0ckNGeHRMdjlWYnh0UmNhSThENlFVRGEzbVo5UW1kak9CVTZPdlNUMW84YlJ3TEpWNGdJUURnVDF3WE9Da3Mwazg1TGVRSktFSjJMYk55SkktTzhseWpIX2hOVW4xeUE?oc=5",
+          "published": "2026-12-04T09:43:59+00:00",
+          "summary": "Compare Xiaomi Poco M6 Pro 4G vs. Samsung Galaxy S27 Ultra GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy Z Fold5 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aQ2ZlX1lxemNjaW9vd1FIWU8zTldHNDJ0RlI5NjFMMzRWendLbkJ4Y1RKWmQtcVZERGJkSnYwMTVva1NnOWM2YmFiWmkxNUNjZjlpVWk0ZVB1MlFlR2ZXR0dhTlF0bVAtcmwzODYxbFZfQzljNWc?oc=5",
+          "published": "2026-12-04T09:43:04+00:00",
+          "summary": "Samsung Galaxy Z Fold5 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Galaxy S27 prices may have leaked, and the Pro looks dangerously close to Ultra territory",
+          "url": "https://www.androidauthority.com/galaxy-s27-prices-leak-3742923/",
+          "published": "2026-12-04T08:21:13+00:00",
+          "summary": "Prepare your wallets.",
+          "signal": {}
+        }
+      ],
+      "id": "c04"
+    },
+    {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "category": "tech",
+      "prescore": 41.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+          "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+          "published": "2026-12-04T22:57:28+00:00",
+          "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+          "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
+          "published": "2026-12-04T21:50:32+00:00",
+          "summary": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program . Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c05"
+    },
+    {
+      "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 40.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android",
+          "samsung",
+          "snapdragon"
+        ],
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "amazon",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDVmazVsS3hoYnBpb1h1UDlkX000Y1I1N1pGdU4wUlN4aUVWTVZyaHdpWFZJQXEyclFlNkg4dGl2eF9HUk9xdWlDMFAyZ3hWdE00U085SUxBUF9kTDd1eEw1b0ZiNEgtZ1JIWnBWTDBmbHZwazJJSktYMFNmaWx1cnNtSXJEcmVwd283b2xSMExCZl9RcFI4eTdXaTIwM2NZUWlURDN5bGNycjdvOEdvN0JRWjAwcEdneVBXOVdXNnFaeFo1V2fSAcIBQVVfeXFMUE5JdkJDUnFkX2NSQVQzeGFCUFF2TzB0Y2RJMHM0cFd3ZVVuQk5QSkt5Ym05V2lpLWd2NWt5UndYcXpEXzYtYTNJOC1ub05vUm03emptRzdoVHVwRWxKaXVSOTBQVjJMR21YQWc5emw2VWpiMUhqUXp3dThKckRhMkNkU3dlSHMxNGZKMEh0QS1nd0ZEaGxPaUwzTXBBNUtzN2xORVI4Z2tZUTBoSVlrcjU0N3VELXRjX3gzeUJxWjAxT1E?oc=5",
+          "published": "2026-12-04T16:33:02+00:00",
+          "summary": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVndnUDdGTVhNZjVjam5OSDZNX0d6aUllbGJXWVJuVDNiOTdtTXRnSE9TbVdQanVBc0ZxVnl3MDJKNDJ1bHc0cG5NejZRV1FZWGFHU3FDcUdZTEh3M0o1ODhvVFdXTFhwaGtIVzU2ekFpTFdxVGpGNlRPdWcxUjAxLUtvckFDTzAxMDhCSEE2YkJ2amtGdHFPYzRBanh1a3ZtclNlbTV4MGtSd9IBpgFBVV95cUxNX0x0NlZEMXdqNE1Nd1JqdTZRSldsT0Izc0lPVGtmb0tuSTFTQkZPVkx0WUVBUktBLWdTenpsNkI1azUzMnBWTHRUcEU3VEtMVW9KUzF2WXdsTHhUR3JmR1BRRnhieTJ3UFViOXo4Z0lSYXh2RFMxV2otOG1iU2hJTFRlTEVTRVVldHFsay16Q2xCNUtIRGFDOVdxS2xfZzdaQVNCRGRR?oc=5",
+          "published": "2026-12-04T20:53:02+00:00",
+          "summary": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost",
+          "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/",
+          "published": "2026-12-04T06:38:44+00:00",
+          "summary": "The latest Snapdragon chip has tons of AI power, but this coprocessor could bring desktop levels of AI performance.",
+          "signal": {}
+        }
+      ],
+      "id": "c06"
+    },
+    {
+      "title": "Compare Xiaomi Mi 11 Ultra vs. Oppo Find X10 Pro Max - GSMArena.com",
+      "category": "phone",
+      "prescore": 39.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "pixel",
+          "xiaomi",
+          "oppo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi Mi 11 Ultra vs. Oppo Find X10 Pro Max - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12NF83QXdCZjFRZm43N2t1d3NkUWZma2lja054bEJXRW94MlAySm1jOW8tZmNqZXN3NzZrbEE2UHZiMlNqRkFmRXZKQTY4X3QyX0Rjek1za1N4Q1JjaGg5OUVvbGtwLWVVblFrSXRsUVFSRFctZmc?oc=5",
+          "published": "2026-12-04T18:59:28+00:00",
+          "summary": "Compare Xiaomi Mi 11 Ultra vs. Oppo Find X10 Pro Max GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?",
+          "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/",
+          "published": "2026-12-04T11:00:33+00:00",
+          "summary": "Let's find out which of the big US brands has the best camera phone this year.",
+          "signal": {}
+        }
+      ],
+      "id": "c07"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "category": "ai",
+      "prescore": 39.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 7.0,
+        "crypto_trending": 0,
+        "freshness": 12.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 423,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "published": "2026-12-05T00:32:42+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 423,
+            "hn_comments": 175
+          }
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "category": "crypto",
+      "prescore": 38.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+          "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+          "published": "2026-12-04T17:11:04+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "CFTC sets out public-interest test for prediction markets",
+          "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T17:48:49+00:00",
+          "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
+          "signal": {}
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "category": "crypto",
+      "prescore": 38.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+          "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+          "published": "2026-12-04T13:32:32+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+          "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T17:18:57+00:00",
+          "summary": "The US economy lost 6,000 jobs in November, but traders still expect the Federal Reserve to raise interest rates next week as inflation remains high.",
+          "signal": {}
+        }
+      ],
+      "id": "c10"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "ai",
+      "prescore": 37.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 7.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 848,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "published": "2026-12-04T16:00:11+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 848,
+            "hn_comments": 586
+          }
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "category": "phone",
+      "prescore": 37.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "ios"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Sonos adds iPhone home screen widgets to its iOS app",
+          "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+          "published": "2026-12-04T16:00:12+00:00",
+          "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos […]",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
+          "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
+          "published": "2026-12-04T15:10:23+00:00",
+          "summary": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work",
+          "url": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
+          "published": "2026-12-03T16:35:59+00:00",
+          "summary": "Sonos is finally bringing Home Screen widgets to its iPhone app, making it easier to control playback and access your favorite music. The new feature offers a more convenient way to interact with your Sonos system directly from your Home Screen. Here’s how the new Sonos widgets work and what you need to know. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "category": "phone",
+      "prescore": 35.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 7.9,
+        "crypto_trending": 0,
+        "freshness": 7.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 473,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv",
+          "published": "2026-12-04T15:44:29+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 473,
+            "hn_comments": 167
+          }
+        }
+      ],
+      "id": "c13"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "category": "ai",
+      "prescore": 35.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.5,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 150,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "published": "2026-12-05T01:56:13+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 150,
+            "hn_comments": 83
+          }
+        }
+      ],
+      "id": "c14"
+    },
+    {
+      "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+      "category": "crypto",
+      "prescore": 35.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 19.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+          "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+          "published": "2026-12-04T10:45:01+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+          "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-03T14:19:39+00:00",
+          "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds.",
+          "signal": {}
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Pipedream Cybersecurity Incident",
+      "category": "tech",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.1,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 5,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Pipedream Cybersecurity Incident",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "published": "2026-12-05T05:43:42+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 5,
+            "hn_comments": 0
+          }
+        }
+      ],
+      "id": "c16"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "category": "ai",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 5.7,
+        "crypto_trending": 0,
+        "freshness": 8.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 340,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "published": "2026-12-04T18:03:19+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 340,
+            "hn_comments": 192
+          }
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "category": "crypto",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 3.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 22.5
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+          "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+          "published": "2026-12-04T04:16:22+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+          "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T07:52:32+00:00",
+          "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
+          "signal": {}
+        }
+      ],
+      "id": "c18"
+    },
+    {
+      "title": "Huawei's wide Pura flagship said to feature dual periscope cameras - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Huawei's wide Pura flagship said to feature dual periscope cameras - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUhKOHBpc1JEUWNwck12eHNMTTBWQmxzQzFBeHFPMExGaWJibWVVaFJaU250MmQwNGJ5V3hfRW5tb0JVb05SWXdiQ2VpU2k0NWhybGdvOTdoa1N0X3pSWUtHd1ZOYm5GU3puVzJUbW1JYkQ5NFFsUGNsTlhqU05ORGNKblVLa3JxUHFQNGxnLTFVWGg4WUgtX0JTQnJZb1hJTjFRQnNhQnfSAaQBQVVfeXFMUDZqcU1KRkdDU3BndEVrQnhJMVVMR3FtNkk1QkdvMmt3cmxtYU11OGQ2YU9SczdZVjFoOURfWnVlUlh0bzh6czlKRGxlYkJPOGhLZ0d1QnpVaEcyaVR2bEpSTWJqczI2QVU3NElmeVZvbGhzbV9oeVF0b0JQdkNTMHdNRlVEWXRBdEZGb0p4VXhQR0xTYkZ1d1lzaEt6ZmlQUzNBTEE?oc=5",
+          "published": "2026-12-05T03:01:02+00:00",
+          "summary": "Huawei's wide Pura flagship said to feature dual periscope cameras - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c19"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "category": "ai",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.4,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 142,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "published": "2026-12-04T22:01:24+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 142,
+            "hn_comments": 19
+          }
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
+      "category": "tech",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
+          "url": "https://www.techmeme.com/261204/p49#a261204p49",
+          "published": "2026-12-05T02:40:00+00:00",
+          "summary": "Zack Whittaker / TechCrunch : Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process — When you apply for a U.S. bank account, you might expect to have to share your Social Security number (SSN) for background checks.",
+          "signal": {}
+        }
+      ],
+      "id": "c21"
+    },
+    {
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "category": "crypto",
+      "prescore": 32.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+          "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+          "published": "2026-12-05T01:33:03+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "category": "ai",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 9.0,
+        "crypto_trending": 0,
+        "freshness": 3.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 540,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 23.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "published": "2026-12-04T07:24:44+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 540,
+            "hn_comments": 371
+          }
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "category": "ai",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "published": "2026-12-05T01:29:08+00:00",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+          "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+          "published": "2026-12-05T01:29:02+00:00",
+          "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “ Margo’s Got Money Troubles ,” “ Shrinking ,” and “ Widow’s Bay ” accounting for 10 of its 15 nods. Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c25"
+    },
+    {
+      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "apple",
+          "spotify"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+          "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+          "published": "2026-12-05T01:26:27+00:00",
+          "summary": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade . This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay and Spotify Wrapped results, and look at Apple’s new Product RED lineup. Plus: the upcoming LG Apple Home collection, smart lock backup-power",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "ai",
+      "prescore": 31.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "published": "2026-12-05T00:14:47+00:00",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "vivo iQOO 16s 5G - related articles - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "vivo"
+        ],
+        "tech": [
+          "5g"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "vivo iQOO 16s 5G - related articles - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjU1RObDRVdXczWnBkb1dpZHFGUXdfV01BbElBckplSG41Zmt3Qm9Ba01MT0FZdWFBdkZidlE3QUVPamxaR1lTT3FaaWlxR0dEckNUeVF6dloycXBaU24ySkZR?oc=5",
+          "published": "2026-12-05T00:05:21+00:00",
+          "summary": "vivo iQOO 16s 5G - related articles GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Photo zoom - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTQ0aWJ2N3ZtN3hSOWN3ekFxQkNtd3o2ZVRYSlhYX0JtUDR0eEpxdnZlbDZhYjduTTdkNFhpN2VFSU9mR2Y2cVh6UzRCLTZIaUREV0VwWDM0STZuZ0ZjeERkdUE3TVhiVWR4Y3RwTFVKR2d3S1ZNNEJGWjBwVkc0em5OdEdNemtJcHVfTjNjNTFpck5Qa1UzQ3h6TS15M3VCWnl2dmk1U2l3TXdHOTFSaDRR?oc=5",
+          "published": "2026-12-04T17:02:56+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTA5c2l2S2VsaENXd3FodGd1T0g3VnpLZDBobVBFXzlDQjZkbjEyY2trZWotSEV2dnhNOHNhRDI4dUhtajZSeC11RUZaclJUTnVDbmRxWUJfRWh5OUtMNU9OZHVqNUJGQTBpMmUteUxzV1NSbmpyZW5FRklaQkk3a2lIV0lqOF9hWExQVS1ac28teERQNDRCRXA3RVBGWGZYLUk5VHQwSWxWTVIzVV9UMVdR?oc=5",
+          "published": "2026-12-04T17:01:19+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjFldWlJaHBNbFlHLU45U1JvZTVQeUYtRlRTNlVyaVVCcnZFb2xtU19QMXItdG90M19STFEtdDNPVWVHbE5YeUJ0ckJWdDE0MEl1OGM3eXlDdWxTZFpGVkQ4T0xPclUwNWFxd1A4VTRIbDZhY2FSTnM5Nng5X1BLT19qUFJBX3dZVU9VS09uUzlINTlreERJVnhzSmpoQXo0b2lqM1I1VkZteGU4MlFWa1pn?oc=5",
+          "published": "2026-12-04T23:55:36+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "category": "crypto",
+      "prescore": 31.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.4
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+          "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+          "published": "2026-12-04T23:59:34+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+      "category": "ai",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights (Financial Times)",
+          "url": "https://www.techmeme.com/261204/p41#a261204p41",
+          "published": "2026-12-04T23:55:00+00:00",
+          "summary": "Financial Times : Security reviews find Anthropic and OpenAI models remain vulnerable to nation-state hackers, lacking sufficient protection against attacks to steal weights — Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+          "signal": {}
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "category": "ai",
+      "prescore": 31.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "published": "2026-12-04T23:32:35+00:00",
+          "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "category": "ai",
+      "prescore": 31.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "youtube"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "YouTube is cutting off AI music from subscription revenue",
+          "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+          "published": "2026-12-04T23:38:51+00:00",
+          "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
+      "category": "phone",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B (Bloomberg)",
+          "url": "https://www.techmeme.com/261204/p40#a261204p40",
+          "published": "2026-12-04T23:25:02+00:00",
+          "summary": "Bloomberg : Sources: Samsung is in advanced talks to buy Modexus, a US maker of cooling systems for data centers that changed its name last month from Modine, for ~$15B — Samsung Electronics Co. is in advanced talks to acquire cooling-systems maker Modexus Solutions Inc. for approximately $15 billion …",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "category": "crypto",
+      "prescore": 31.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.3
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+          "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+          "published": "2026-12-04T23:08:22+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "OnePlus 7T - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "OnePlus 7T - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VWGhaamw1SjFVYy1qbWFqWVk3Q25CQXh2dm93UFZpcnNZVGV4bFNmemVDOVdPQThIcVpyNDhCNGg4X1hmS0pGZlJ1SkF2UVdQR281RjVhbVNmNUN4UXBudUoyazRyT01YRlh2RDVDcWg3WnlJ?oc=5",
+          "published": "2026-12-04T23:02:51+00:00",
+          "summary": "OnePlus 7T GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "category": "tech",
+      "prescore": 31.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+          "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
+          "published": "2026-12-04T22:54:59+00:00",
+          "summary": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "category": "crypto",
+      "prescore": 31.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+          "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T22:46:06+00:00",
+          "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share.",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+          "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/",
+          "published": "2026-12-04T22:40:20+00:00",
+          "summary": "Google appears to have quietly reduced Gemini usage limits for AI Ultra subscribers.",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
+      "category": "ai",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal)",
+          "url": "https://www.techmeme.com/261204/p38#a261204p38",
+          "published": "2026-12-04T22:20:57+00:00",
+          "summary": "Anissa Gardizy / Wall Street Journal : Nvidia didn't file 10-Q after identifying “material weaknesses in its internal control over financial reporting”; it is investigating Ajay Puri's relationship — AI chip maker had promised in investors on Nov. 17 that the filing to the Securities and Exchange Commission would be sent in the coming weeks",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "Here's why iPhone 18 production keeps getting delayed - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "oppo",
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Here's why iPhone 18 production keeps getting delayed - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVk5ZbGsta21GR01OdXNWaEpwY1RXUFZzSUNKeWdZcWltRE1WZTZ3WnZPYWxRMzZ0MXZtR1FUaUVReEtvVU83aTNDX3gzWThIUnJkUzQ2ZTFoMXV5aC1nWmlaTGNzSnQ5U3g1SkxfZm05QmU4M3NFOTVQX19mUHNVck9QQzJlXzJON3hhallkRktiVnVxVFQ00gGTAUFVX3lxTFBrNHJVaTVQNkFhNC1PQTdielQ5VEJ6VnBvcjVYejRrODNOellCcFdNYkNZV3g1RG1Tc0RYT3BmdG10dXZXRFVNeWxrVnBTZER4QnQzcjI3TVFVWkdlY0R5RXZxZE1oYUkyT2Q0RUZTb2lsWEVENHlLMmRvb2c0OGFfcEZaakdnRllYdE9kbkVQZXF1MA?oc=5",
+          "published": "2026-12-04T22:28:02+00:00",
+          "summary": "Here's why iPhone 18 production keeps getting delayed - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "News - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yanFwZ2N2bERQc2FfM2plQkJYYkF4cUY2REt4ZFp6U3dxTTAzX1lnX3VwdmhVWUUxTXFZWjFaXzBHVnRsSlRqXzhJNzRacWV6cmhfQ0pvWFU?oc=5",
+          "published": "2026-12-04T08:12:41+00:00",
+          "summary": "News GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWlsWUluOUZzUEZhX0dfUzNkZUwxdENaNnQ2SDY2UzVta2VWek5LbEUzRzhsZjI2LTN5bGgxd2JKWU9PeXpPNXdMRzJ5aVprcTdUVFRCTUtyNDhkaVdsTUo5bl93V0o0aTVBNXdBV0V1LUlZeVU5VFdOeWRmTExTenNWYmVsTDFmcVZ5S2JvVW5oSEtmYUFlSjlSWUkwdF9BcmdEbWZvTnptam1XandyN3d0MHLSAbABQVVfeXFMUGV5Y3YxemJDMktJYUU3SHlLOVhPSkdYSkhMZi0zMWRxZHByUzR6dXhlQXg1WkdXRFF1UXAxSXZ2LXc1Y2RVY2xEMGx6eXphY196eDVGNFRpNkxvSmF3TTJObDY0cTlZdUlCcFRybVR0dGdHMlVxN3lueno3NmkzQUg5ZHdhV2JZT0FpbmNMa2xsaWdpazJJM0dBaWJwWXRxdnA2cmN5Yi0yekJMX0tLVTc?oc=5",
+          "published": "2026-12-04T15:09:02+00:00",
+          "summary": "Here's the ColorOS 17 December rollout schedule for Oppo, OnePlus, and Realme - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "category": "crypto",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "crypto",
+          "blockchain",
+          "defi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T22:28:34+00:00",
+          "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "category": "tech",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "published": "2026-12-04T22:07:35+00:00",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+      "category": "tech",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.1
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "data breach"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+          "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+          "published": "2026-12-04T22:16:37+00:00",
+          "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "category": "crypto",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+          "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T21:48:33+00:00",
+          "summary": "The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged.",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Three new Apple Home Collection accessories now available to order",
+      "category": "tech",
+      "prescore": 30.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Three new Apple Home Collection accessories now available to order",
+          "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
+          "published": "2026-12-04T21:37:31+00:00",
+          "summary": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, and now three more are available for the first time. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "T-Mobile Pixel users are getting their November and December updates at once",
+      "category": "phone",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "T-Mobile Pixel users are getting their November and December updates at once",
+          "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
+          "published": "2026-12-04T21:21:28+00:00",
+          "summary": "Better late than never.",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
+      "category": "tech",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
+          "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
+          "published": "2026-12-04T21:10:39+00:00",
+          "summary": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+      "category": "crypto",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "crypto": [
+          "binance"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+          "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T21:18:52+00:00",
+          "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems.",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "ai",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "published": "2026-12-04T21:02:42+00:00",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "category": "tech",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+          "published": "2026-12-04T20:51:06+00:00",
+          "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "category": "ai",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "ai": [
+          "ai",
+          "grok",
+          "agents"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Grok Bot adding Apple Health integration in latest update",
+          "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+          "published": "2026-12-04T20:47:51+00:00",
+          "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "category": "crypto",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "solana",
+          "memecoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+          "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T20:39:45+00:00",
+          "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+      "category": "tech",
+      "prescore": 30.0,
+      "score_breakdown": {
+        "source_diversity": 50,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": -30,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [
+        {
+          "title": "Restricted Nvidia Chips Turned Up at Alice Huang-Linked Firms. The Clue Was in Their Loan Paperwork",
+          "url": "https://memeburn.com/alice-huang-nvidia-chips-appeared-in-shanghai/",
+          "date": "2026-12-03T16:24:46+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-03",
+          "title": "Nvidia's Jensen Huang Admits AI Chips Reached China in Closed-Door Congress Testimony"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Jensen Huang's security clearance reveal and the congressional fallout"
+        }
+      ],
+      "source_count": 5,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+          "url": "https://www.techmeme.com/261205/p2#a261205p2",
+          "published": "2026-12-05T06:20:02+00:00",
+          "summary": "Lynn Doan / Bloomberg : Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 — The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang …",
+          "signal": {}
+        },
+        {
+          "source": "Techmeme",
+          "title": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+          "url": "https://www.techmeme.com/261205/p1#a261205p1",
+          "published": "2026-12-05T06:10:01+00:00",
+          "summary": "Nick Wingfield / The Information : Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% — President Donald Trump initially asked for a 50% share of Nvidia's chip sales in China, and Jensen Huang initiated …",
+          "signal": {}
+        },
+        {
+          "source": "Techmeme",
+          "title": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)",
+          "url": "https://www.techmeme.com/261204/p48#a261204p48",
+          "published": "2026-12-05T02:30:01+00:00",
+          "summary": "Alicia Diaz / Bloomberg : Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president — Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnick was his primary contact …",
+          "signal": {}
+        },
+        {
+          "source": "Techmeme",
+          "title": "Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump (Bloomberg)",
+          "url": "https://www.techmeme.com/261204/p45#a261204p45",
+          "published": "2026-12-05T01:36:04+00:00",
+          "summary": "Bloomberg : Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump — Nvidia Corp. Chief Executive Officer Jensen Huang claimed to lack knowledge about a key corporate client and said “I don't know” …",
+          "signal": {}
+        },
+        {
+          "source": "Techmeme",
+          "title": "The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony (Reuters)",
+          "url": "https://www.techmeme.com/261204/p42#a261204p42",
+          "published": "2026-12-05T00:16:34+00:00",
+          "summary": "Reuters : The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang's closed-door testimony — US lawmakers on Friday released a transcript of Nvidia (NVDA.O) CEO Jensen Huang's testimony earlier in the week to two House of Representatives committees over his relationship …",
+          "signal": {}
+        },
+        {
+          "source": "Techmeme",
+          "title": "The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10 (CNBC)",
+          "url": "https://www.techmeme.com/261204/p39#a261204p39",
+          "published": "2026-12-04T22:25:01+00:00",
+          "summary": "CNBC : The US House Intelligence Committee says Jensen Huang will testify at a closed-door hearing on December 10",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "published": "2026-12-04T18:45:03+00:00",
+          "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Jensen Huang’s testimony does not compute",
+          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+          "published": "2026-12-04T15:03:43+00:00",
+          "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Meta won't rule out a phone-like device for Muse AI",
+      "category": "ai",
+      "prescore": 30.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 35.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agent"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Meta won't rule out a phone-like device for Muse AI",
+          "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+          "published": "2026-12-03T18:40:11+00:00",
+          "summary": "The company increasingly sees Muse as the center of a constellation of devices.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Meta says Muse could expand to watches, home devices, and a phone-like device",
+          "url": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
+          "published": "2026-12-03T18:44:33+00:00",
+          "summary": "The new Muse Charm gives the AI agent a small screen, but Meta's CTO is open to a larger device.",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "CarPlay gains a new app in an uncommon category",
+      "category": "phone",
+      "prescore": 30.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "CarPlay gains a new app in an uncommon category",
+          "url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
+          "published": "2026-12-04T20:26:07+00:00",
+          "summary": "While music, maps, and messaging are familiar uses for CarPlay, checking in at a pharmacy is a more unexpected addition. However, CVS now has an app for your car’s display. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+      "category": "phone",
+      "prescore": 29.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "ios"
+        ],
+        "tech": [
+          "whatsapp"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+          "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
+          "published": "2026-12-04T20:15:29+00:00",
+          "summary": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their iPhones. Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing",
+      "category": "tech",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google Chrome’s three-dot menu revamp is here, but the best change is still missing",
+          "url": "https://www.androidauthority.com/google-chrome-three-dot-menu-redesign-rollout-3743099/",
+          "published": "2026-12-04T19:50:36+00:00",
+          "summary": "Not a fan? You can still switch back, at least for now.",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "category": "crypto",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "crypto": [
+          "crypto",
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Token Terminal to acquire Artemis’ crypto data business",
+          "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T19:52:10+00:00",
+          "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "Official YouTube app begins rolling out on Android Auto",
+      "category": "phone",
+      "prescore": 29.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "youtube"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Official YouTube app begins rolling out on Android Auto",
+          "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
+          "published": "2026-12-04T19:09:28+00:00",
+          "summary": "The background audio feature is missing, at least for now.",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}

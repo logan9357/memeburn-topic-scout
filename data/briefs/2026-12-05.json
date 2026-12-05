@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-05",
+  "language": "en",
+  "summary": "Bitcoin's quantum-security panic crash is today's biggest story — a real NSA quantum-cryptography warning plus a false AI rumor triggered roughly $8.3B in liquidations in 24 hours. Phone fills most of the rest of the brief (two comparisons lead), with one AI pick (Gemini Ultra's quiet 40% usage cut) and one tech pick (banks sharing SSNs with advertisers). Reddit's API blocked today's crawl (403) but every other source came through, so coverage is otherwise complete.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c02", "c22", "c18"],
+      "working_title": "Bitcoin Crashes Below $42K as Quantum-Security Fears Spark $8.3B in Liquidations",
+      "category": "crypto",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 85,
+      "why_now": "BTC swung from roughly $50K to about $41,700 before recovering to ~$44,600 (CoinDesk, Dec 4) — a 13.7-16.5% 24h move per CoinGecko and Cointelegraph — triggering about $8.3B in futures liquidations since Thursday. Two outlets (CoinDesk, Cointelegraph) are covering it live; Memeburn has nothing yet.",
+      "angle": "This isn't a routine dip — it's fear of quantum computing breaking Bitcoin's cryptography, amplified by a false rumor (denied by OpenAI) that AI had cracked the math behind wallet security. Explain the real quantum-threat timeline, who's getting margin-called (Trump Media, Metaplanet), and why the Nasdaq/chip-stock selloff makes this a crypto-meets-AI story, not just a price dip.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "Bitcoin Crashes Below $42K as Quantum-Security Fears Spark $8.3B in Liquidations",
+        "Why Is Bitcoin Crashing? A Fake AI Rumor and Real Quantum Fears Collided This Week",
+        "Bitcoin's Quantum Panic: What's Real, What's a Rumor, and Who's Getting Margin-Called"
+      ],
+      "seo_keywords": ["why is bitcoin crashing", "bitcoin price today", "bitcoin quantum computing threat", "bitcoin margin calls", "is bitcoin safe from quantum computers"],
+      "sources": [
+        {"title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed", "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"},
+        {"title": "Bitcoin exchange inflows reach highest level since FTX collapse", "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says", "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"}
+      ],
+      "notes_for_writer": "Verify the P=BQP rumor denial directly — OpenAI scientist Dan Roberts denied it per CoinDesk; find the original statement rather than relying on it secondhand. Confirm the live BTC price at time of writing since it's moving fast. Never state a price prediction — report what happened, not what's next."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c07"],
+      "working_title": "Pixel 11 Pro XL vs iPhone 18 Pro Max: Which Flagship Takes the Better Photo?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 79,
+      "why_now": "Android Authority published a hands-on camera shootout (Dec 4) comparing this year's two flagship cameras — a 'Pixel vs iPhone' matchup Memeburn hasn't covered yet, and the comparison format Memeburn's own data shows outperforms every other shape (~1,900 avg pageviews, 60% pickup).",
+      "angle": "Mirror the house verdict-first style: Pixel wins zoom and HDR consistency, iPhone wins ultrawide, low light, and selfies. Resolve it with a clear 'buy this if...' conditional rather than leaving it open, matching Memeburn's strongest-performing headline pattern.",
+      "format": "comparison",
+      "est_words": 1900,
+      "headline_options": [
+        "Pixel 11 Pro XL vs iPhone 18 Pro Max: Which Camera Wins Depends on the Shot",
+        "Pixel Nails Zoom, iPhone Wins the Dark: The 2026 Flagship Camera Verdict",
+        "Should You Buy the Pixel 11 Pro XL or iPhone 18 Pro Max for the Camera Alone?"
+      ],
+      "seo_keywords": ["pixel 11 pro xl vs iphone 18 pro max", "pixel 11 pro xl camera review", "iphone 18 pro max camera test", "best camera phone 2026"],
+      "sources": [
+        {"title": "Pixel 11 Pro XL vs iPhone 18 Pro Max camera shootout: Which is the best pocket camera?", "url": "https://www.androidauthority.com/pixel-11-pro-xl-vs-iphone-18-pro-max-camera-3741698/"}
+      ],
+      "notes_for_writer": "This is Android Authority's own hands-on test — credit them for the testing since Memeburn hasn't independently tested these phones; never claim 'we tested' without it being true. Pull current US pricing for both phones from apple.com and store.google.com for the buying-decision framing."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c04"],
+      "working_title": "Galaxy S26 FE vs Galaxy S26 Plus: Is the Price Gap Worth It?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "GSMArena published a spec-comparison page (Dec 5) for these two current Samsung flagships, alongside a report the S26 FE just got a price cut — both signal active buyer interest in this exact matchup right now.",
+      "angle": "Comparison is Memeburn's best-performing format but this specific matchup hasn't been written up. Frame it as a budget-vs-premium Samsung decision: what buyers give up stepping down to the FE, and whether the Plus's premium is worth it.",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": [
+        "Galaxy S26 FE vs Galaxy S26 Plus: Is the Price Gap Worth It?",
+        "Samsung Galaxy S26 FE vs S26 Plus: The Differences That Actually Matter",
+        "Galaxy S26 FE or S26 Plus? Here's Who Should Buy Which"
+      ],
+      "seo_keywords": ["galaxy s26 fe vs galaxy s26 plus", "galaxy s26 fe price", "galaxy s26 plus review", "should i buy galaxy s26 fe"],
+      "sources": [
+        {"title": "Samsung Galaxy S26 FE vs. Galaxy S26 Plus", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeU1kTC1LeWRjR1Q1eTFBZTNnR1JLTkdvMzBKRVdIZjAwSTlFZE5DQkFMYUtlLXVrYXVtNmI5ckh4NE5VNFVPVmVXQ3BMWjM5a0xLT2dkZ1ZrSGpJX2c4azROc3h4LTZIREdkdS1HUy1jRU5KOTNLbnBIQ1htdEljYzlCZ0xQak9nc0F1SFJnTzVzTDFCYXo0ZDZhNFpfaThldDNEbEpadmgzcXBwVEo0?oc=5"},
+        {"title": "Deal: the Galaxy S26 FE is £240 off and Samsung UK is offering £150 cashback", "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUxsYk0wVWRicmRqM2NfakpEVUg0a0ZYSHphQTU2bkVxdG1IMFpkZDZNVDRjMTVXS2VucWNVam5HWjN1X3F5WlVSc1ZQTkc5RjVxdTczTWlBNjFCWFlUVEtFZEgxNVAxQ3h1RWItcl95OE43Y2NlZm9YUEpjS2dmT3ZsVV9Bak1VVDZraXA0bU5wVjJaN28yMHBoVll5bDVTcmoxZGtYREc1Q25IblhLb0gtZ9IBrwFBVV95cUxPZXpxa2h6eTZqNjk0ZDIzWEp0TlFEaFY4Wm13VE91SUhjTDBrajE3TGpyOXVvUksyRmFTWmwyOHBBRXAtdkJvVWR3ZWtwN1p4UjJRR1REcUoyTzdsdlc0OE54bVlIM2trMDgxRGNseVhqVXJaSFNKajdZVVktRE5Vd0hvUnl1Si1zdXhPVEU4eVM1cDRITGdQdDNiSDBMRzNZeWt6WElFcnBQRE9SWF9J?oc=5"}
+      ],
+      "notes_for_writer": "IMPORTANT: the GSMArena deal mentioned is a UK-only offer in GBP — don't use that pricing for this US-audience piece; pull official US pricing from samsung.com/us instead. Also pull the actual spec deltas (chip, display, camera, battery) from GSMArena's comparison tool directly — today's research pass couldn't retrieve the full spec table."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c39"],
+      "working_title": "Google Quietly Cuts Gemini AI Ultra Usage Limits by 40%",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 71,
+      "why_now": "Android Authority reported (Dec 4) that Google cut AI Ultra weekly usage units roughly in half (20x tier: ~2,200 → ~1,300 units; 5x tier: ~325 units) with no official announcement — paying subscribers are finding out via Reddit complaints.",
+      "angle": "A rare AI story with a direct, personal consumer stake: people paying $200+/month for unlimited-feeling AI access just got quietly throttled. Explain exactly what changed (models removed, the 5-hour cap no longer a hard limit, Gemini 4 Carbon now forced) and what Ultra subscribers should check in their own usage dashboard.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Google Quietly Cuts Gemini AI Ultra Usage Limits by 40%",
+        "Gemini AI Ultra Users Are Getting Way Less for Their Money — Here's What Changed",
+        "Did Your Gemini AI Ultra Limit Just Get Cut? Here's What Google Changed"
+      ],
+      "seo_keywords": ["gemini ai ultra usage limit", "gemini ai ultra cut", "google ai ultra price", "gemini 4 carbon"],
+      "sources": [
+        {"title": "Google AI Ultra users cry foul over 40% cut to usage limits", "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"}
+      ],
+      "notes_for_writer": "Confirm the current AI Ultra subscription price from Google's official plans page — the source article didn't state it. Per the editorial profile, AI stories get picked up readily but drive below-average traffic outside major news — keep this tight and practical, not padded with speculation."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c49"],
+      "working_title": "Update Chrome Now: A Patched Flaw Let Hackers Steal Android Users' Saved Passwords",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Binance issued a user warning (Cointelegraph, Dec 4) about CVE-2026-3910, a Chrome vulnerability — already patched in Chrome 146 — that let attackers run code via a malicious webpage and access saved passwords; Google confirmed active exploitation in the wild.",
+      "angle": "A fast, practical 'is this safe / what to do' piece: confirm it's patched, walk through updating Chrome plus Android System WebView, and recommend changing any passwords saved in Chrome before the patch — relevant to any Android user, not just Binance customers.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Update Chrome Now: A Patched Flaw Let Hackers Steal Android Users' Saved Passwords",
+        "CVE-2026-3910: What the Chrome Flaw Binance Warned About Actually Did",
+        "Is Your Android Chrome Password Safe? Here's What to Check After CVE-2026-3910"
+      ],
+      "seo_keywords": ["chrome flaw android passwords", "cve-2026-3910", "update chrome android", "chrome 146 security update"],
+      "sources": [
+        {"title": "Binance warns Chrome flaw could expose Android users' saved passwords", "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "This is a Chrome/Android story — Binance is just the messenger, not the cause. Confirm patch details against Google's own Chrome security bulletin directly, since accuracy matters most on a security-advisory piece."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c21"],
+      "working_title": "Eight US Banks Were Sharing Applicants' Social Security Numbers With Advertisers",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Techmeme flagged a TechCrunch investigation (Zack Whittaker, Dec 5) citing network-traffic analysis firm Melurna, which found eight US banks shared applicants' SSNs with third-party advertisers including Reddit and X during account sign-up.",
+      "angle": "Strong consumer-anxiety hook: readers who've opened a US bank account recently want to know if they were affected and what to do (credit freeze, monitoring). Name the eight banks and give a clear action checklist, not just 'this happened.'",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Eight US Banks Were Sharing Applicants' Social Security Numbers With Advertisers",
+        "Did Your Bank Share Your SSN With Reddit or X? Here's How to Check",
+        "US Banks Caught Sharing SSNs With Advertisers: What to Do If You're Affected"
+      ],
+      "seo_keywords": ["banks sharing social security numbers", "bank data sharing advertisers", "is my ssn safe bank application", "credit freeze after data leak"],
+      "sources": [
+        {"title": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers", "url": "https://www.techmeme.com/261204/p49#a261204p49"}
+      ],
+      "notes_for_writer": "Techmeme is just an aggregator — read the full original TechCrunch piece by Zack Whittaker for the bank names and Melurna's methodology before writing. Don't publish without naming the specific banks and confirming Melurna is a credible, named research outfit."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c06"],
+      "working_title": "Qualcomm Is Building a Dedicated AI Chip for Phones and Tablets",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "GSMArena (Dec 4) and Android Authority both reported Qualcomm is developing a separate AI co-processor for Android phones, with Android Authority citing plans for an MWC announcement — two independent outlets within hours of each other.",
+      "angle": "Explain what a dedicated AI co-processor adds over today's Snapdragon NPUs (desktop-level on-device AI, per Android Authority), which phones might get it first, and why this is Qualcomm racing Apple and Google's on-device AI push rather than a cloud-AI story.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "Qualcomm Is Building a Dedicated AI Chip for Phones and Tablets",
+        "Qualcomm's Next Snapdragon Move: A Separate AI Co-Processor for Android",
+        "Why Qualcomm Wants a Dedicated AI Chip in Your Next Android Phone"
+      ],
+      "seo_keywords": ["qualcomm ai chip phones", "snapdragon ai coprocessor", "qualcomm mwc ai chip", "on-device ai phone chip"],
+      "sources": [
+        {"title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming", "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDVmazVsS3hoYnBpb1h1UDlkX000Y1I1N1pGdU4wUlN4aUVWTVZyaHdpWFZJQXEyclFlNkg4dGl2eF9HUk9xdWlDMFAyZ3hWdE00U085SUxBUF9kTDd1eEw1b0ZiNEgtZ1JIWnBWTDBmbHZwazJJSktYMFNmaWx1cnNtSXJEcmVwd283b2xSMExCZl9RcFI4eTdXaTIwM2NZUWlURDN5bGNycjdvOEdvN0JRWjAwcEdneVBXOVdXNnFaeFo1V2fSAcIBQVVfeXFMUE5JdkJDUnFkX2NSQVQzeGFCUFF2TzB0Y2RJMHM0cFd3ZVVuQk5QSkt5Ym05V2lpLWd2NWt5UndYcXpEXzYtYTNJOC1ub05vUm03emptRzdoVHVwRWxKaXVSOTBQVjJMR21YQWc5emw2VWpiMUhqUXp3dThKckRhMkNkU3dlSHMxNGZKMEh0QS1nd0ZEaGxPaUwzTXBBNUtzN2xORVI4Z2tZUTBoSVlrcjU0N3VELXRjX3gzeUJxWjAxT1E?oc=5"},
+        {"title": "Qualcomm will announce AI companion chip for Android phones at MWC, bringing huge AI boost", "url": "https://www.androidauthority.com/qualcomm-ai-coprocessor-2027-3742869/"}
+      ],
+      "notes_for_writer": "Don't state a firm release date or price — both sources describe this as in-development with an MWC announcement expected, not confirmed specs. Keep the MWC reference general ('expected at next year's Mobile World Congress') unless Qualcomm or GSMArena states an exact date."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c57"],
+      "working_title": "WhatsApp Is Telling iPhone Users to Update iOS Right Now — Here's Why",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "9to5Mac reported (Dec 4) that WhatsApp is urging users to update to the latest iOS, days after Telegram's Pavel Durov issued a similar warning to iPhone users — two messaging apps flagging the same concern in the same week.",
+      "angle": "Readers want to know if this is a specific exploit or general caution. Check Apple's own security release notes for what was actually patched, name the CVE if one exists, and give the direct Settings path to update — don't just repeat the vague warning.",
+      "format": "explainer",
+      "est_words": 1150,
+      "headline_options": [
+        "WhatsApp Is Telling iPhone Users to Update iOS Right Now — Here's Why",
+        "Why WhatsApp and Telegram Both Want iPhone Users to Update iOS This Week",
+        "Is Your iPhone at Risk? What WhatsApp's iOS Update Warning Actually Means"
+      ],
+      "seo_keywords": ["whatsapp update ios warning", "iphone security update december 2026", "ios 27.3 security", "why is whatsapp asking me to update ios"],
+      "sources": [
+        {"title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats", "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/"}
+      ],
+      "notes_for_writer": "The source doesn't name a specific CVE — check Apple's security content page for the iOS version in question before publishing, and don't state a vulnerability exists unless Apple or WhatsApp confirms one; otherwise frame this as general update hygiene advice."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c03"],
+      "working_title": "Android 18 Beta 1 Is Out Early — Here's What's New and Who Gets It",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Google released Android 18 Beta 1 on Pixel earlier than expected (Techmeme/9to5Google and Android Authority, Dec 4-5), moving to a biweekly update cadence instead of monthly — a format change worth explaining on its own.",
+      "angle": "Classic 'how to get it' piece: which Pixel models qualify, how to enroll in the beta, what's actually new on day one, and what the switch to biweekly updates means for how often Pixel owners should expect changes going forward.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Android 18 Beta 1 Is Out Early — Here's What's New and Who Gets It",
+        "Google Just Changed How Often Android Updates: What Android 18 Beta 1 Brings",
+        "How to Install Android 18 Beta 1 on Your Pixel Right Now"
+      ],
+      "seo_keywords": ["android 18 beta 1", "android 18 beta download", "which pixels get android 18 beta", "android biweekly updates"],
+      "sources": [
+        {"title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new", "url": "https://www.androidauthority.com/android-18-beta-1-3743142/"},
+        {"title": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases", "url": "https://www.techmeme.com/261204/p47#a261204p47"}
+      ],
+      "notes_for_writer": "Confirm the exact list of eligible Pixel models and enrollment steps from Google's own Android Beta site before publishing a how-to-install section — don't infer eligibility from news coverage alone."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c41"],
+      "working_title": "Here's Why iPhone 18 Production Keeps Getting Delayed",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "GSMArena reported (Dec 4) on continuing iPhone 18 production delays, in the same week as a related ColorOS rollout-schedule story — a recurring theme worth explaining plainly for buyers tracking the launch.",
+      "angle": "Readers searching this want a straight answer: what's actually causing the delay per the source, and whether it affects the public launch timeline or just early stock availability.",
+      "format": "explainer",
+      "est_words": 1150,
+      "headline_options": [
+        "Here's Why iPhone 18 Production Keeps Getting Delayed",
+        "iPhone 18 Delays, Explained: What's Actually Holding Up Production",
+        "Should You Wait for the iPhone 18? What the Production Delays Mean for Buyers"
+      ],
+      "seo_keywords": ["iphone 18 production delay", "iphone 18 release date", "why is iphone 18 delayed", "iphone 18 availability"],
+      "sources": [
+        {"title": "Here's why iPhone 18 production keeps getting delayed", "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVk5ZbGsta21GR01OdXNWaEpwY1RXUFZzSUNKeWdZcWltRE1WZTZ3WnZPYWxRMzZ0MXZtR1FUaUVReEtvVU83aTNDX3gzWThIUnJkUzQ2ZTFoMXV5aC1nWmlaTGNzSnQ5U3g1SkxfZm05QmU4M3NFOTVQX19mUHNVck9QQzJlXzJON3hhallkRktiVnVxVFQ00gGTAUFVX3lxTFBrNHJVaTVQNkFhNC1PQTdielQ5VEJ6VnBvcjVYejRrODNOellCcFdNYkNZV3g1RG1Tc0RYT3BmdG10dXZXRFVNeWxrVnBTZER4QnQzcjI3TVFVWkdlY0R5RXZxZE1oYUkyT2Q0RUZTb2lsWEVENHlLMmRvb2c0OGFfcEZaakdnRllYdE9kbkVQZXF1MA?oc=5"}
+      ],
+      "notes_for_writer": "The candidate summary doesn't give the specific cause — read the full GSMArena piece for the actual supplier or component reason before writing; don't speculate on the cause without a named source."
+    }
+  ],
+  "watchlist": [
+    "Jensen Huang's closed-door congressional testimony transcript was just released (Techmeme, Bloomberg/The Information) with new specifics on a Trump-negotiated 25% cut on China chip sales and devices left unattended in Shanghai — still political/governance-heavy; revisit only if a clear consumer-tech angle emerges.",
+    "Samsung is reportedly in advanced talks to buy cooling-systems maker Modexus (formerly Modine) for ~$15B (Bloomberg/Techmeme) — a data-center infrastructure play, watch for confirmation.",
+    "Meta won't rule out a phone-like device for its Muse AI (Engadget, Android Authority) — still speculative CTO comments, no real product yet.",
+    "TSMC broke ground on a 5th Arizona chip plant with Trump, Tim Cook, and other CEOs present, adding $100B in investment (The Verge, 9to5Mac, TechCrunch) — solid story held back from ranked picks only for space; good tech pick for a thinner phone day."
+  ]
+}
