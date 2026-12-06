@@ -1,105 +1,5 @@
 [
   {
-    "brief_date": "2026-11-21",
-    "rank": 1,
-    "working_title": "Anthropic mathematician claims Claude helped crack the Riemann Hypothesis",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 87,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 2,
-    "working_title": "Best Black Friday phone and gadget deals already live: Galaxy Buds, Watch 8, Ray-Ban Meta",
-    "category": "phone",
-    "urgency": "today",
-    "format": "listicle",
-    "score": 85,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 3,
-    "working_title": "Bitcoin falls to $57,000, its lowest price in over two years",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 4,
-    "working_title": "Nvidia stock down 44% in seven weeks as Nasdaq posts its worst week in six years",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 76,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 5,
-    "working_title": "Google is killing the Nest app and Google Assistant on smart speakers",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 71,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 6,
-    "working_title": "Apple is reportedly building its own AI agent to run your Mac",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 7,
-    "working_title": "How to stream GTA 6 on your iPhone, iPad, or Mac",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 69,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 8,
-    "working_title": "iOS 27 lets two iPhones share the same phone number",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 9,
-    "working_title": "iPhone Duo shipping times are finally getting shorter",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 65,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-21",
-    "rank": 10,
-    "working_title": "The fastest phone chips right now, ranked by benchmark score",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 61,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-22",
     "rank": 1,
     "working_title": "California AG subpoenas Nvidia as Jensen Huang scandal widens into an investor-fraud probe",
@@ -1442,6 +1342,106 @@
     "urgency": "today",
     "format": "news",
     "score": 57,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 1,
+    "working_title": "Bitcoin Crashes Below $42K as Quantum-Security Fears Spark $8.3B in Liquidations",
+    "category": "crypto",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 85,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 2,
+    "working_title": "Pixel 11 Pro XL vs iPhone 18 Pro Max: Which Flagship Takes the Better Photo?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 79,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 3,
+    "working_title": "Galaxy S26 FE vs Galaxy S26 Plus: Is the Price Gap Worth It?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 72,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 4,
+    "working_title": "Google Quietly Cuts Gemini AI Ultra Usage Limits by 40%",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 71,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 5,
+    "working_title": "Update Chrome Now: A Patched Flaw Let Hackers Steal Android Users' Saved Passwords",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 6,
+    "working_title": "Eight US Banks Were Sharing Applicants' Social Security Numbers With Advertisers",
+    "category": "tech",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 7,
+    "working_title": "Qualcomm Is Building a Dedicated AI Chip for Phones and Tablets",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 8,
+    "working_title": "WhatsApp Is Telling iPhone Users to Update iOS Right Now — Here's Why",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 9,
+    "working_title": "Android 18 Beta 1 Is Out Early — Here's What's New and Who Gets It",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-05",
+    "rank": 10,
+    "working_title": "Here's Why iPhone 18 Production Keeps Getting Delayed",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 56,
     "published": false
   }
 ]

@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-06",
+  "language": "en",
+  "summary": "The AI/crypto cryptography story dominates: Anthropic and OpenAI jointly disclosed real weaknesses in internet encryption (HN #1, 1,032 points), with Bitcoin and Binance both reacting within hours. Phone news was unusually thin today — most \"phone\" items in the crawl were GSMArena's auto-generated spec-comparison pages (obscure Honor/itel/Cubot models with no real article behind them), so phone lands at 4/10 instead of the usual ~70% rather than padding with that noise. Reddit's API was blocked (403) again; every other source came through.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01", "c35"],
+      "working_title": "OpenAI and Anthropic Found Cryptography Weaknesses Threatening the Internet — Here's What That Means",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 87,
+      "why_now": "Hacker News front page #1 with 1,032 points and 709 comments; The Verge, TechCrunch and The Decoder all covered the joint Anthropic/OpenAI statement within about 3 hours of publication (Dec 5); Memeburn has nothing on this yet.",
+      "angle": "Anthropic and OpenAI say their own unreleased models separately found weaknesses in cryptography underlying internet security, disclosed it to the US government, and are targeting mid-2027 to move to NIST post-quantum standards (per The Decoder) — this is real and government-confirmed, but it's not an active exploit. Explicitly distinguish it from the social-media \"AI broke encryption\" panic version of the story so readers get the calibrated version first.",
+      "format": "news",
+      "est_words": 1400,
+      "headline_options": [
+        "OpenAI and Anthropic Found Cryptography Weaknesses Threatening the Internet — Here's What That Means",
+        "Why OpenAI and Anthropic Just Warned About 'Weaknesses' in Internet Encryption",
+        "Is Internet Encryption Actually Broken? What OpenAI and Anthropic Really Said"
+      ],
+      "seo_keywords": ["openai anthropic cryptography vulnerability", "is internet encryption broken", "post-quantum cryptography 2027", "openai anthropic joint statement"],
+      "sources": [
+        {"title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography", "url": "https://www.anthropic.com/news/joint-statement-cryptography"},
+        {"title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography", "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"},
+        {"title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"}
+      ],
+      "notes_for_writer": "Which specific algorithms are affected remains undisclosed per The Decoder — don't guess. Verify details against Anthropic's own post before writing specifics; it's the primary source."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c34", "c60"],
+      "working_title": "Bitcoin Rebounds to $44,600 as Binance Announces a Quantum-Safety Overhaul",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 79,
+      "why_now": "CoinDesk reported Bitcoin rebounding to $44,600 (Dec 5) directly citing OpenAI and Anthropic downplaying the encryption-weakness story (rank #1 pick); separately Cointelegraph reported Binance announcing a post-quantum blockchain security upgrade, including a cold-wallet migration and over $10M committed (Dec 5) — two sourced, concrete reactions to the same news cycle.",
+      "angle": "Give crypto-curious readers the follow-through on today's bigger AI story: is Bitcoin actually at risk from the cryptography-weakness disclosure, what Binance is concretely doing about it, and what 'quantum-safe' requires versus marketing language. Never state a price prediction.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Is Your Bitcoin Safe From Quantum Computers? What Binance's New Upgrade Actually Does",
+        "Bitcoin Rebounds to $44,600 as Binance Announces Quantum-Safety Overhaul"
+      ],
+      "seo_keywords": ["is bitcoin safe from quantum computers", "binance quantum upgrade", "bitcoin price today", "post-quantum blockchain security"],
+      "sources": [
+        {"title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat", "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"},
+        {"title": "Binance announces post-quantum upgrade for blockchain security", "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Price is moving fast — confirm the live BTC price at time of writing rather than repeating $44,600 verbatim. Link to the rank #1 AI piece for readers who want the full cryptography story."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c23"],
+      "working_title": "Why iPhones Hold Their Value Better Than Android Phones — By How Much, Exactly",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 77,
+      "why_now": "Engadget published an analysis (Dec 5) on why iPhones hold resale value better than most Android phones — an always-on search query, and comparison-shaped phone content is Memeburn's single best-performing format (~1,900 avg pageviews, 60% pickup per the editorial profile).",
+      "angle": "Pull in concrete resale/trade-in figures rather than just restating the premise, and resolve it with a clear 'buy this if resale matters to you' verdict in the house verdict-first style.",
+      "format": "comparison",
+      "est_words": 1700,
+      "headline_options": [
+        "Why iPhones Hold Their Value Better Than Android Phones — By How Much, Exactly",
+        "iPhone vs Android Resale Value: The Gap Is Bigger Than You Think"
+      ],
+      "seo_keywords": ["iphone resale value vs android", "best resale value phone 2026", "iphone trade-in value", "android resale value"],
+      "sources": [
+        {"title": "Why iPhones hold their value better than most Android phones", "url": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/"}
+      ],
+      "notes_for_writer": "Pull current trade-in quotes (Apple, Samsung, SellCell or similar) directly rather than relying only on Engadget's framing, since the house style leads with a quantified verdict."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c18"],
+      "working_title": "Samsung Galaxy Z Fold8 Is Up to $450 Off Right Now",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "GSMArena flagged (Dec 5) the Galaxy Z Fold8 discounted up to $450 — a concrete, sourced deal Memeburn hasn't covered; deal/buying-guide content is a validated high-traffic format per the profile (Black Friday deal roundups this quarter all pulled real views).",
+      "angle": "Straight deal post: confirm the actual discounted price and which retailer/carrier variant it applies to, and give a quick buy-now-or-wait verdict against the next Fold cycle.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Samsung Galaxy Z Fold8 Is Up to $450 Off Right Now",
+        "Should You Buy the Galaxy Z Fold8 at $450 Off, or Wait for the Next One?"
+      ],
+      "seo_keywords": ["galaxy z fold8 deal", "galaxy z fold8 price", "best foldable phone deal"],
+      "sources": [
+        {"title": "Deal: the Samsung Galaxy Z Fold8 is up to $450 off - GSMArena.com news - GSMArena.com", "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzNIdXZlMWxWRTA1NkZqRXh5cDFZbkE0TTdHTVgzY1ZtUUNXU01kY2hqU2R6ZzhBQWNHU1VkeWFEXzdvNVNEazNzZW9fbDgzMlNQb3Rjc1I0RjlxdUZSWHRjQ0QyVVJnZTJFWHFpa3NRaTFUbGFhUmtmTk4zSldpVWt2clBQc3ZRRXFXQ3dmaGREd9IBjgFBVV95cUxQaHhqdHFKZlZ4eWpFVzB2V20wODVYdWJpR1h5N2xhY3hpR2o4TUVoRVNIbWNwbkQ1YXZMZG9sdEhZTTM0TmpFbEllZnBlUEdpSXljejZRSVZZbDhiZHVzMVdZLTRPUGxfLUhsbl93N09sOFhoeGowMWE0eXFuZFpTeTBiYXFuZzE2UXljYmxn?oc=5"}
+      ],
+      "notes_for_writer": "GSMArena's item bundles several unrelated Samsung spec pages — the deal itself only states '$450 off,' not a final price; confirm the actual sale price and US retailer (Samsung.com, Amazon, Best Buy) before publishing."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c45"],
+      "working_title": "Pebble's $75 Index 01 Ring Puts an AI Agent on Your Finger",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 67,
+      "why_now": "TechCrunch covered the launch (Dec 5) of Pebble's $75 Index 01 ring, a wearable that acts as an AI-agent note-taker — a real, priced, single-outlet product launch Memeburn hasn't touched.",
+      "angle": "Classic 'what is it, is it available, is it worth it' consumer-gadget format: explain what it does with AI on vs off, how $75 compares to other AI wearables, and who it's actually for.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Pebble's $75 Index 01 Ring Puts an AI Agent on Your Finger",
+        "This $75 Ring Is an AI Note-Taker You Wear — Here's How It Works"
+      ],
+      "seo_keywords": ["pebble index 01 ring", "ai ring wearable", "pebble ai ring price"],
+      "sources": [
+        {"title": "Pebble's $75 ring puts AI agents at your fingertips", "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"}
+      ],
+      "notes_for_writer": "Only one source so far — confirm shipping date/availability for US buyers directly from Pebble before stating it's purchasable now."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c07"],
+      "working_title": "Fortnite's Drake Concert Just Set the Record for Largest Digital Concert Ever",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 67,
+      "why_now": "Techmeme/Variety reported (Dec 6) Epic's 'Out of Time' event, featuring a one-time Drake concert, drew 19M+ players — a new record for the largest digital concert globally, a fresh and specific verifiable number.",
+      "angle": "Cover it as the record-breaking numbers story it is: what made this concert different, how it compares to past Fortnite concerts (Travis Scott, Ariana Grande), and why Epic keeps proving live in-game events outdraw traditional premieres.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Fortnite's Drake Concert Just Set the Record for Largest Digital Concert Ever",
+        "19 Million Players Watched Drake's Fortnite Concert — Here's Why It's a Record"
+      ],
+      "seo_keywords": ["fortnite drake concert", "fortnite out of time event", "largest digital concert record"],
+      "sources": [
+        {"title": "Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)", "url": "https://www.techmeme.com/261206/p1#a261206p1"}
+      ],
+      "notes_for_writer": "Techmeme is an aggregator pointing to Variety's reporting — pull the original Variety piece for full concert details (setlist, in-game cosmetics, viewer-count methodology) before writing."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c16"],
+      "working_title": "Clear Cache vs. Clear Storage on Android: What's the Difference?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Engadget published this explainer (Dec 5) on an always-searched Android question; explainer format runs 45% pickup / ~413 avg pageviews per the profile, a solid evergreen-search-tail pick.",
+      "angle": "Plain, practical walkthrough: what each option actually deletes, when to use which, and what you risk losing (saved logins, app data) if you pick the wrong one.",
+      "format": "explainer",
+      "est_words": 1000,
+      "headline_options": [
+        "Clear Cache vs. Clear Storage on Android: What's the Difference?",
+        "Clearing Cache vs. Clearing Storage on Android — Which One Actually Fixes a Slow Phone?"
+      ],
+      "seo_keywords": ["clear cache vs clear storage android", "how to clear android cache", "android storage full fix"],
+      "sources": [
+        {"title": "Clear cache vs. clear storage on Android: What's the difference?", "url": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/"}
+      ],
+      "notes_for_writer": "Include exact menu paths for stock Android and Samsung's One UI, since they differ slightly — verify both before publishing."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c03"],
+      "working_title": "YouTube Is Cutting 'Fully AI' Songs From Music Subscription Payouts",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "TechCrunch and The Decoder both reported (Dec 5) YouTube is excluding fully AI-generated tracks from Music subscription payouts and adding voice-mimicry detection — two independent outlets on a real policy change.",
+      "angle": "Explain precisely which content is excluded (fully AI-generated vs AI-assisted), what the new voice-mimicry detection catches, and what it means for artists worried about AI clones of their voice.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "YouTube Is Cutting 'Fully AI' Songs From Music Subscription Payouts",
+        "YouTube's New AI Music Rules: What Gets Paid and What Doesn't"
+      ],
+      "seo_keywords": ["youtube ai music payouts", "youtube voice mimicry detection", "ai generated music youtube rules"],
+      "sources": [
+        {"title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts", "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"},
+        {"title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists", "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"}
+      ],
+      "notes_for_writer": "Confirm how YouTube defines 'fully AI' versus AI-assisted directly from YouTube's own policy post before drawing the line for readers."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c38"],
+      "working_title": "Data Brokers Are Selling Your Family's Details to Scammers — Here's How to Stop It",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "9to5Mac covered (Dec 5) how data brokers resell family details to scammers — an evergreen, high-anxiety search topic ('how to remove my info from data brokers') with real consumer stakes.",
+      "angle": "Give a concrete, actionable set of US opt-out steps rather than just promoting one tool — readers want a checklist, not just 'this is a problem.'",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Data Brokers Are Selling Your Family's Details to Scammers — Here's How to Stop It",
+        "How to Get Your Family's Info Off Data Broker Sites Before Scammers Find It"
+      ],
+      "seo_keywords": ["remove info from data brokers", "data broker opt out", "how scammers get your family's information"],
+      "sources": [
+        {"title": "Data brokers are selling your family's details to scammers. Here's how to stop it", "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/"}
+      ],
+      "notes_for_writer": "The source piece centers on one paid tool (Incogni) — balance it with at least one free/manual opt-out method so this doesn't read as an ad."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c04"],
+      "working_title": "FinCEN Delays Its US Transfer Ban on Crypto Exchange MEXC to January 9",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "CoinDesk and Cointelegraph both reported (Dec 4-5) FinCEN pushed its US transfer ban on MEXC back 30 days, to January 9, 2027, over money-laundering concerns — a concrete new deadline from two independent sources.",
+      "angle": "Practical 'am I affected' piece for US MEXC users: what FinCEN's concern actually is, whether this is a full ban or a transfer restriction, and what to do with funds before January 9.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "FinCEN Delays Its US Transfer Ban on Crypto Exchange MEXC to January 9",
+        "What the FinCEN-MEXC Transfer Ban Delay Actually Means for US Users"
+      ],
+      "seo_keywords": ["fincen mexc ban", "is mexc banned in the us", "mexc transfer ban january 2027"],
+      "sources": [
+        {"title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns", "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"},
+        {"title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution", "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Don't call this a full ban if the sources describe it as a transfer restriction — check FinCEN's own order language for the precise scope."
+    }
+  ],
+  "watchlist": [
+    "Starknet (+54% 24h) and Quantum Resistant Ledger (+6.9% 24h) are both trending on CoinGecko with no clear news driver behind either move — treat as possible pumps, not a story yet.",
+    "Jensen Huang's closed-door Nvidia congressional testimony ('I do not recall' 138 times) is drawing investor-lawsuit interest per Bloomberg/Techmeme — still political/legal-heavy, revisit if a clear consumer-tech angle emerges.",
+    "Iran is restricting bank withdrawals at 8 crypto exchanges as the rial weakens (CoinDesk, single source) — geopolitical, watch for wider pickup before writing.",
+    "Mistral released 'Vibe,' a coding agent for large codebases (HN 367 points) — developer-tool audience for now, watch for consumer-facing coverage."
+  ]
+}
