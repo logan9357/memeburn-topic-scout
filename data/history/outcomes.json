@@ -1,110 +1,5 @@
 [
   {
-    "brief_date": "2026-11-22",
-    "rank": 1,
-    "working_title": "California AG subpoenas Nvidia as Jensen Huang scandal widens into an investor-fraud probe",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 84,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 2,
-    "working_title": "Black Friday phone deals update: Oppo Find X10 cut deeper, Galaxy S26 FE and Z Fold8 Ultra join in",
-    "category": "phone",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 3,
-    "working_title": "Xiaomi 18 Pro's dual-screen gimmick isn't worth it — unless you need a mirror",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 4,
-    "working_title": "Amazon reportedly nearing $7.5B deal for AI startup Decart to challenge Nvidia on compute",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 5,
-    "working_title": "Samsung is testing Dynamic Island-style Live Notifications for One UI 9.5",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 64,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 6,
-    "working_title": "Why you still can't get a real Chrome or Firefox on iPhone in the US",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 7,
-    "working_title": "Phone leak roundup: Nokia's PureView branding may return, Honor teases a 13,500mAh battery",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 58,
-    "published": true,
-    "article_url": "https://memeburn.com/honor-power3-battery-leak/",
-    "article_title": "Honor Power3 Battery: 5 Leaks Since May, and the 13,300mAh Number That’s Actually on File",
-    "author": "Vincee Cole",
-    "hours_to_publish": 266.4,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 8,
-    "working_title": "Bitcoin bounces back above $60,000 after a $1.8 billion liquidation wave",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 56,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 9,
-    "working_title": "AirPods Max at $549: are Apple's over-ear headphones still worth it?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 55,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-22",
-    "rank": 10,
-    "working_title": "Researchers planted fake credentials to test AI routers like OpenRouter — and watched them leak",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 55,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-23",
     "rank": 1,
     "working_title": "Riemann Hypothesis Proof Confirmed Correct, But a Rival All-Human Stanford Proof Just Dropped Too",
@@ -697,7 +592,12 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/iphone-18-vs-iphone-18e-a20-ram/",
+    "article_title": "The iPhone 18 and 18e May Share a Chip and 9GB of RAM. Here’s What Apple’s $200 Gap Would Still Buy",
+    "author": "Vincee Cole",
+    "hours_to_publish": 198.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-28",
@@ -857,7 +757,12 @@
     "urgency": "today",
     "format": "news",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/jensen-huang-testimony-nvidia/",
+    "article_title": "Jensen Huang’s Testimony Is Over. Nvidia’s Paper Trail Problem Is Just Starting",
+    "author": "Vincee Cole",
+    "hours_to_publish": 169.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-30",
@@ -1172,7 +1077,12 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/jensen-huang-testimony-nvidia/",
+    "article_title": "Jensen Huang’s Testimony Is Over. Nvidia’s Paper Trail Problem Is Just Starting",
+    "author": "Vincee Cole",
+    "hours_to_publish": 97.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-03",
@@ -1442,6 +1352,111 @@
     "urgency": "today",
     "format": "explainer",
     "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 1,
+    "working_title": "OpenAI and Anthropic Found Cryptography Weaknesses Threatening the Internet — Here's What That Means",
+    "category": "ai",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 87,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 2,
+    "working_title": "Bitcoin Rebounds to $44,600 as Binance Announces a Quantum-Safety Overhaul",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 79,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 3,
+    "working_title": "Why iPhones Hold Their Value Better Than Android Phones — By How Much, Exactly",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 77,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 4,
+    "working_title": "Samsung Galaxy Z Fold8 Is Up to $450 Off Right Now",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 70,
+    "published": true,
+    "article_url": "https://memeburn.com/razr-flex-27-renders-show-a-wide-foldable-thats-smaller-than-the-galaxy-z-fold8/",
+    "article_title": "Razr Flex 27 Renders Show a Wide Foldable That’s Smaller Than the Galaxy Z Fold8, Just Not Slimmer",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 9.8,
+    "pageviews": null
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 5,
+    "working_title": "Pebble's $75 Index 01 Ring Puts an AI Agent on Your Finger",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 67,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 6,
+    "working_title": "Fortnite's Drake Concert Just Set the Record for Largest Digital Concert Ever",
+    "category": "tech",
+    "urgency": "today",
+    "format": "news",
+    "score": 67,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 7,
+    "working_title": "Clear Cache vs. Clear Storage on Android: What's the Difference?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 8,
+    "working_title": "YouTube Is Cutting 'Fully AI' Songs From Music Subscription Payouts",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 9,
+    "working_title": "Data Brokers Are Selling Your Family's Details to Scammers — Here's How to Stop It",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 63,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-06",
+    "rank": 10,
+    "working_title": "FinCEN Delays Its US Transfer Ban on Crypto Exchange MEXC to January 9",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
     "published": false
   }
 ]

@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-07",
+  "language": "en",
+  "summary": "The NSA's push to rein in AI-driven cryptography research (Google, OpenAI and Anthropic already paused work at its request) and Bitcoin's volatile reaction to that same quantum/AI security scare are today's two biggest non-phone stories. Phone carries the day as usual, with three strong comparison pieces (Pixel Tag vs Galaxy SmartTag, Apple Watch SE 3 vs Series 12, iOS vs Android security) plus a Galaxy S27 Ultra leak and an Android Auto redesign roundup.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01", "c39"],
+      "working_title": "NSA pushes to restrict AI-powered cryptography research after Google, OpenAI, Anthropic freeze",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 88,
+      "why_now": "Confirmed: Anthropic paused AI-driven cryptography-breaking research since October 2026, Google since November 2026, OpenAI by November 30 2026, all at the NSA's request; the agency is now weighing mandatory clearances for AI staff and first-notice rules on code-breaking discoveries. Broke across Reuters/CoinDesk within hours, HN front page at 261 points. Memeburn has covered downstream effects (Ripple's 2027 quantum deadline, Binance's post-quantum fund, PQC adoption stats) but not this NSA-restriction angle directly, so there's a real gap.",
+      "angle": "Separate what's confirmed (which company paused what, and when) from what's still proposed (clearances, disclosure rules) and explain in plain terms what it means for anyone using an AI chatbot or holding crypto, rather than re-running the 'AI found a flaw' story Memeburn already touched on this week.",
+      "format": "news",
+      "est_words": 1400,
+      "headline_options": [
+        "NSA Wants OpenAI and Anthropic's AI to Stop Hunting for Encryption Flaws",
+        "Google, OpenAI and Anthropic Already Froze This Research — Here's Why"
+      ],
+      "seo_keywords": ["NSA AI cryptography restrictions", "OpenAI Anthropic encryption research paused", "post-quantum cryptography NSA"],
+      "sources": [
+        {"title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request", "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"},
+        {"title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"},
+        {"title": "NSA weighing restrictions on AI-powered cryptography work", "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"},
+        {"title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography", "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"}
+      ],
+      "notes_for_writer": "Lead with the confirmed pause dates before the still-proposed NSA restrictions — Reuters itself couldn't confirm whether the proposals become binding, so say that rather than implying they're final. Link to (don't re-report) Memeburn's existing Ripple and Binance post-quantum pieces as related coverage."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c23", "c02", "c22", "c55"],
+      "working_title": "Bitcoin swings wildly as Saylor says lost coins should stay frozen, Strategy stock drops 20%",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Bitcoin fell in its steepest weekly slide since Three Arrows' collapse, then rebounded +9.4% (CoinGecko) and another +2% today; Strategy's stock is down ~20% this week with unrealized BTC losses near $23B, prompting Michael Saylor to say lost coins should stay out of circulation if a practical quantum/AI threat emerges. This is the market/price reaction to the same quantum scare — distinct from Memeburn's existing Binance-fund and Ripple-deadline pieces, which covered the defensive response, not the price action.",
+      "angle": "Explain the price whiplash in dollar terms for US readers using today's actual CoinGecko data, and separate what Saylor is actually proposing about 'lost coins' from any real protocol change — no price predictions.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "Bitcoin Swings Wildly as Saylor Says Lost Coins Should Stay Frozen",
+        "Strategy's Stock Is Down 20% — Here's What's Actually Spooking Bitcoin"
+      ],
+      "seo_keywords": ["bitcoin price today", "michael saylor lost bitcoin", "strategy stock bitcoin losses"],
+      "sources": [
+        {"title": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation", "url": "https://www.techmeme.com/261207/p1#a261207p1"},
+        {"title": "Bitcoin (BTC) trending on CoinGecko (+9.4% 24h)", "url": "https://www.coingecko.com/en/coins/bitcoin"},
+        {"title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse", "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"},
+        {"title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse", "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"}
+      ],
+      "notes_for_writer": "No price predictions or investment advice per house rules — frame as 'why it moved,' not 'where it's going.' Disclose that Saylor/Strategy holds a large BTC position when citing his comments."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c34"],
+      "working_title": "Google Pixel Tag vs. Galaxy SmartTag: which tracker actually wins?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Comparison-format phone pieces are Memeburn's single best traffic driver (~1,900 avg pageviews, 60% pickup per the 14-day outcome review) and this exact match-up — Google's Pixel Tag vs Samsung's Galaxy SmartTag — hasn't been covered. Engadget published a fresh breakdown today.",
+      "angle": "A buyer's comparison for anyone choosing a tracker: battery life, alert range, and ecosystem lock-in (Find My Device vs SmartThings Find), resolved with a clear 'buy X if...' verdict in the house style.",
+      "format": "comparison",
+      "est_words": 2000,
+      "headline_options": [
+        "Google Pixel Tag vs. Galaxy SmartTag: Which Tracker Actually Wins?",
+        "Pixel Tag or Galaxy SmartTag? Battery Life and Price Settle It"
+      ],
+      "seo_keywords": ["pixel tag vs galaxy smarttag", "google pixel tag price", "best bluetooth tracker 2026"],
+      "sources": [
+        {"title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?", "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/"}
+      ],
+      "notes_for_writer": "Single-sourced from Engadget — verify both trackers' current US list prices directly on the Google Store/Samsung.com before publishing."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c57"],
+      "working_title": "Apple Watch SE 3 vs Series 12: which should you buy this holiday season?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 79,
+      "why_now": "Holiday shopping is peak search time for 'which Apple Watch should I buy,' comparison is Memeburn's top-performing format, and this match-up with live holiday pricing (SE 3 from $199, Series 12 from $299 per 9to5Mac) hasn't run yet.",
+      "angle": "Resolve it with a concrete 'worth it if' verdict — who should save with the SE 3 versus who needs Series 12's always-on display and extra sensors — tied to the specific holiday sale pricing in the source.",
+      "format": "comparison",
+      "est_words": 1900,
+      "headline_options": [
+        "Apple Watch SE 3 vs Series 12: Only One Is Worth $100 More This Holiday",
+        "Apple Watch SE 3 or Series 12 — Which Should You Buy This Season?"
+      ],
+      "seo_keywords": ["apple watch se 3 vs series 12", "apple watch se 3 price", "best apple watch holiday deal"],
+      "sources": [
+        {"title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?", "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/"}
+      ],
+      "notes_for_writer": "Confirm the sale prices are still live before publishing — holiday deal pricing moves fast."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c41"],
+      "working_title": "iOS vs. Android security in 2026: which phone actually protects you better?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Ongoing, high-search-volume comparison topic with a fresh Engadget explainer as the hook; fits the profile's highest-performing format even without a single breaking trigger.",
+      "angle": "Go beyond the generic 'walled garden vs open' take — name specific current protections (update-support windows, app review, permission models) and give a plain verdict on which is safer for an average US buyer today.",
+      "format": "comparison",
+      "est_words": 1700,
+      "headline_options": [
+        "iOS vs. Android Security in 2026: Which Phone Actually Protects You Better?",
+        "Is iPhone or Android More Secure? Here's What Actually Matters"
+      ],
+      "seo_keywords": ["ios vs android security", "is iphone more secure than android", "android security 2026"],
+      "sources": [
+        {"title": "iOS vs. Android: How their security approaches differ", "url": "https://www.engadget.com/2335031/ios-vs-android-security-differences/"}
+      ],
+      "notes_for_writer": "Single-sourced from Engadget — cross-check specific claims (update windows, permission models) against Apple's and Google's own security pages before publishing."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c16"],
+      "working_title": "Galaxy S27 Ultra leak points to a big brightness upgrade",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Fresh leak published today on a widely-anticipated flagship from Android Authority, which has a strong track record on Samsung leaks; early rumor-roundup content ahead of Galaxy Unpacked carries a long search tail.",
+      "angle": "Frame it as part of the emerging S27 Ultra picture — what a brightness jump would mean in daily outdoor use versus the S25 Ultra — labeled clearly as a leak, not a confirmed spec.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Galaxy S27 Ultra Leak Points to a Big Brightness Upgrade",
+        "Samsung's Galaxy S27 Ultra Could Finally Fix This Screen Problem"
+      ],
+      "seo_keywords": ["galaxy s27 ultra leak", "galaxy s27 ultra brightness", "galaxy s27 ultra release date"],
+      "sources": [
+        {"title": "New Galaxy S27 Ultra leak points to welcome brightness upgrade", "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-screen-brightness-leak-3743323/"}
+      ],
+      "notes_for_writer": "Single source — label clearly as a leak/rumor, not a confirmed spec, per house rules."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c15", "c27"],
+      "working_title": "Android Auto's redesign is almost here: new UI, widgets, and more",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Two independent Android Authority posts today — a first look at the new light-theme/Quick Settings UI, plus hands-on with upcoming car widgets — give enough signal to combine into one solid 'what's changing in Android Auto soon' piece.",
+      "angle": "Combine both leaks into a single, practical 'here's what's coming and when you might get it' piece with hands-on detail on the widgets and the new visuals.",
+      "format": "news",
+      "est_words": 1300,
+      "headline_options": [
+        "Android Auto's Redesign Is Almost Here: New UI, Widgets, and More",
+        "Android Auto Finally Gets Widgets — Here's How They'll Work"
+      ],
+      "seo_keywords": ["android auto new ui", "android auto widgets", "android auto update 2026"],
+      "sources": [
+        {"title": "Here's your first look at the new Android Auto UI with a light theme and Quick Settings", "url": "https://www.androidauthority.com/android-auto-redesign-ui-first-look-apk-teardown-3743306/"},
+        {"title": "Exclusive: Android Auto's long-awaited widgets are almost ready, and here's how they work", "url": "https://www.androidauthority.com/android-auto-car-widgets-hands-on-setup-3743284/"}
+      ],
+      "notes_for_writer": "Both pieces are APK-teardown/hands-on based, not an official Google announcement — say so and don't imply a confirmed rollout date."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c44"],
+      "working_title": "Samsung's One UI 9 update slowed your phone down? Here's the fix",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "A concrete, widely-reported bug (post-update slowdown) with a practical fix — exactly the kind of how-to that performs, tied to a real complaint rather than a routine feature walkthrough.",
+      "angle": "Straight service piece: is your Galaxy phone laggy after One UI 9, and what actually fixes it — practical steps a reader can act on today.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "Samsung's One UI 9 Update Slowed Your Phone Down? Here's the Fix",
+        "Galaxy Phone Laggy After One UI 9? Try This First"
+      ],
+      "seo_keywords": ["one ui 9 slow phone fix", "samsung one ui 9 lag", "galaxy phone slow after update"],
+      "sources": [
+        {"title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix", "url": "https://www.engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix/"}
+      ],
+      "notes_for_writer": "Verify the fix steps actually work on at least one affected device before publishing, per the hands-on-claims rule."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c05"],
+      "working_title": "8 iPhone Duo apps that finally use that foldable screen right",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "iPhone Duo (Apple's foldable) keeps generating 'best apps for the hinge/inner screen' content across outlets — TechCrunch and Engadget both posted roundups this week — and listicle is a strong-performing format.",
+      "angle": "A Memeburn-flavored pick of foldable-specific apps prioritizing US availability, differentiated from TechCrunch's and Engadget's lists by featuring at least two apps neither of them covered.",
+      "format": "listicle",
+      "est_words": 1900,
+      "headline_options": [
+        "8 iPhone Duo Apps That Finally Use That Foldable Screen Right",
+        "The Best Apps for Your iPhone Duo's Inner Screen"
+      ],
+      "seo_keywords": ["iphone duo apps", "best apps for iphone duo", "iphone duo foldable screen apps"],
+      "sources": [
+        {"title": "8 more iPhone Duo apps that put its foldable screen to good use", "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"},
+        {"title": "5 cool apps you should try out on your iPhone Duo", "url": "https://www.engadget.com/2334619/iphone-duo-cool-apps-to-try/"}
+      ],
+      "notes_for_writer": "TechCrunch and Engadget just ran similar roundups — pick at least 2 apps neither featured to clear the 'new angle' bar."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c52"],
+      "working_title": "Apple could be building an App Store just for AI agents",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 61,
+      "why_now": "Credible Bloomberg (Mark Gurman) report via The Verge that Apple may bundle third-party AI-agent extensions into a dedicated App Store section, building on known plans to make Siri more agentic — Gurman has a strong Apple-reporting track record.",
+      "angle": "Explain what 'an App Store for AI agents' would actually mean for an iPhone owner, not just the corporate strategy — clearly flagged as reporting, not an Apple confirmation.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Apple Could Be Building an App Store Just for AI Agents",
+        "Siri's AI Agents Might Get Their Own App Store Section"
+      ],
+      "seo_keywords": ["apple ai agent app store", "siri ai agents", "apple siri 2027"],
+      "sources": [
+        {"title": "Apple could build an App Store for AI agents", "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"}
+      ],
+      "notes_for_writer": "Single-sourced report (Gurman via The Verge) — label clearly as a report/rumor and don't state a launch timing the source doesn't give."
+    }
+  ],
+  "watchlist": [
+    "Nvidia's DC political drama widens (Lutnick-FBI referral, DOJ probing Alice Huang under FARA) — Memeburn covered the Jensen Huang testimony fallout this morning; watch for new facts before running a standalone follow-up.",
+    "OpenAI's claimed proof of the smooth 4D Poincaré conjecture (Anthropic's Levent Alpöge reportedly reaching similar results) — still an early claim; a verified write-up would make a stronger AI-capability story.",
+    "SoftBank's credit risk hits its highest level since 2009 on OpenAI revenue concerns — part of the growing 'AI bubble' narrative, worth a business explainer if it escalates.",
+    "Vibe-coding startup Anything shutting down its AI app builder a year after a $100M valuation — watch for a pattern if more AI-startup wind-downs follow."
+  ]
+}
