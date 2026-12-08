@@ -11,13 +11,78 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import math
+import re
 
 from common import (
-    DATA, SETTINGS, keyword_hits, load_yaml, now_utc, parse_date, read_json, similar, today_str, tokens, write_json,
+    DATA, SETTINGS, keyword_hits, load_yaml, now_utc, parse_date, read_json, session, similar, today_str, tokens,
+    write_json,
 )
 
 TOPICS = load_yaml("topics.yaml")
 CATEGORIES: dict[str, list[str]] = TOPICS["categories"]
+
+INFO_KEYWORD_CATEGORIES = {"phone", "tech", "ai", "crypto"}
+INFO_KEYWORD_TOP_N = 5  # per category, cheapest-first so a slow/broken endpoint can't blow up the run
+SUGGEST_URL = "https://suggestqueries.google.com/complete/search"
+
+
+def extract_keyword(title: str, cat_hits: list[str]) -> str | None:
+    """Pull a short product/subject phrase out of a headline to seed keyword-suggestion lookups.
+
+    Only anchors on a category keyword (from topics.yaml) that literally appears in *this* headline --
+    a keyword matched elsewhere in the cluster (a different outlet's summary) or a hint-only
+    classification can point at the wrong device/topic, so this returns None (skip) rather than guess.
+    Tries longest keywords first so a specific brand ("samsung") wins over a generic one also present
+    ("galaxy"), then extends with adjacent model/number words ("samsung" -> "Samsung Galaxy A18") so the
+    suggestion query is specific, not generic enough to collide with an unrelated word (e.g. "snapdragon"
+    the chip vs. the flower).
+    """
+    for anchor in sorted(cat_hits, key=len, reverse=True):
+        m = re.search(re.escape(anchor), title, re.IGNORECASE)
+        if m:
+            start, end = m.span()
+            tail_words = []
+            for w in title[end:].split()[:3]:
+                w = w.strip(".,:;-'\"")
+                if w and (w[0].isupper() or any(ch.isdigit() for ch in w)):
+                    tail_words.append(w)
+                else:
+                    break  # stop at the first ordinary word (e.g. "models", "are") -- keep the phrase tight
+            return " ".join([title[start:end]] + tail_words).strip()
+    return None
+
+
+def suggest_queries(q: str, http, limit: int = 6) -> list[str]:
+    try:
+        r = http.get(SUGGEST_URL, params={"client": "firefox", "q": q}, timeout=5)
+        r.raise_for_status()
+        return [s for s in r.json()[1][:limit] if s.lower() != q.lower()]
+    except Exception:
+        return []
+
+
+def enrich_informational_keywords(candidates: list[dict]) -> None:
+    """Evergreen "how to X" / "what is X" search-suggest signal for top candidates in the four beats.
+
+    Real reader-interest signal (Google's own autocomplete ranking), not a guess -- lets Claude back an
+    evergreen explainer/how-to angle with the same kind of evidence a breaking-news pick gets from
+    Trends/outlet-count, per the "Patterns that reliably pull traffic" section of the topic-scout skill.
+    """
+    http = session()
+    picked: list[dict] = []
+    for cat in INFO_KEYWORD_CATEGORIES:
+        eligible = [c for c in candidates if c["category"] == cat and c["category_keyword_hits"].get(cat)]
+        picked += eligible[:INFO_KEYWORD_TOP_N]
+    for c in picked:
+        kw = extract_keyword(c["title"], c["category_keyword_hits"].get(c["category"], []))
+        if not kw:
+            continue
+        info = {
+            "how_to": suggest_queries(f"{kw} how to", http),
+            "what_is": suggest_queries(f"what is {kw}", http),
+        }
+        if info["how_to"] or info["what_is"]:
+            c["informational_keywords"] = info
 
 
 def classify(text: str, hint: str | None) -> tuple[str, dict]:
@@ -154,6 +219,7 @@ def main():
     candidates = candidates[: SETTINGS.get("max_candidates", 60)]
     for n, c in enumerate(candidates, start=1):
         c["id"] = f"c{n:02d}"
+    enrich_informational_keywords(candidates)
 
     out = DATA / "candidates" / f"{args.date}.json"
     write_json(out, {

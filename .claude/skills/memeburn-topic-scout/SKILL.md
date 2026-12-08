@@ -114,6 +114,23 @@ Alongside reactive news, actively watch for candidates tied to recurring industr
 - **notes_for_writer**: what to verify, embargoes, image sourcing, related Memeburn pieces to link.
 - Suggested `format` and `est_words` should match the profile's typical article shapes.
 
+## Evergreen informational keywords (added 2026-12-08, confirmed by Logan)
+Some candidates in today's file carry an `informational_keywords` field: `{"how_to": [...], "what_is":
+[...]}`, built automatically by `build_candidates.py` from real Google autocomplete suggestions for that
+candidate's core product/subject (phone, tech, ai, or crypto only — not generated for every candidate,
+only ones with a clear category keyword match in the headline). This is a genuine reader-interest signal
+(what people actually type), not a guess, and it exists specifically to surface evergreen explainer/how-to
+angles the reactive-news scoring (Demand/Shelf life) would otherwise undervalue.
+- When a candidate has this field with real, on-topic suggestions, treat it as added evidence for `why_now`
+  on an **explainer** or **how-to** pick about that subject (e.g. "what is X" / "how to Y" searches shown
+  in today's candidates) — cite the actual suggestion strings, don't paraphrase them into something vaguer.
+- Pull the most specific, on-topic suggestions straight into `seo_keywords` — they're closer to real search
+  phrasing than a hand-written guess.
+- Use judgment on relevance: some suggestions will be generic or off-topic (homonyms, unrelated branded
+  terms) — only use ones that actually fit the candidate's real subject, same as with any other signal.
+- This doesn't bypass the "no invented facts" hard rule — an informational angle still needs a real
+  candidate/source behind it; the keyword data justifies the *angle*, not the facts in the piece.
+
 ## Mix for the brief
 **Phone should be ~70% of the brief** (confirmed by Logan, 2026-11-04 — see `knowledge/process/beats.md`), with comparison-style phone pieces (X vs Y, buying guides, deal comparisons) especially favored — they're showing the strongest traffic signal right now. AI/crypto/tech split the remaining ~30%, still capped by AI/crypto's weekly published-article limit. On a thin phone-news day, widen the net (deals, software how-tos, spec leaks) before giving the slot to another beat — but still don't force weak filler just to hit the ratio.
 Put the single best pick at rank 1. Add 2–5 developing stories to `watchlist`.
