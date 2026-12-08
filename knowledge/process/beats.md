@@ -48,3 +48,12 @@ the skill's "Patterns that reliably pull traffic" section for how to turn a stan
 sources into a comparison pick. `gsmarena.com` is already Memeburn's own biggest primary outbound source
 (`knowledge/editorial_profile.md` "Article shape") — PhoneArena/GizmoChina extend that same coverage into
 the crawl's candidate-spotting side, not just outbound citations.
+
+**Extended same day with Logan's own competitor list**, two groups:
+- General tech competitors for Gap analysis: **TechRadar**, **PCMag** (added alongside the existing
+  Verge/TechCrunch/Engadget/Android Authority set — PCMag has no public RSS so it's proxied through a
+  Google News `site:pcmag.com` search, same technique already used for GSMArena).
+- AI agent/automation tools to watch for the AI beat specifically: **Gumloop**, **Simular**, **Lindy** —
+  none publish an RSS feed, so these are Google News name-searches instead. Coverage is thin most days
+  (small startups) — that's expected, not a broken source; a real launch/funding/feature story about one
+  of them is still a legitimate AI-beat pick when it shows up.

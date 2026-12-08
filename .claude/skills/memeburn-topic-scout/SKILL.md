@@ -19,7 +19,7 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
 |---|---|---|
 | Demand | 0–30 | Google Trends US traffic, many outlets on it within hours, HN/Reddit velocity, CoinGecko trending. |
 | US relevance | 0–20 | Pricing/availability/impact for US readers, US carriers/retailers/regulators (FTC, FCC, SEC) where relevant. A global story with a credible US hook beats a bigger global story without one. |
-| Gap | 0–15 | Memeburn hasn't covered it; competitors (The Verge, TechCrunch, Engadget, Android Authority, and — for budget/mid-range phones specifically — PhoneArena, GizmoChina, GSMArena) are thin or slow; we can be first or clearer. **Exception for phone comparisons (confirmed 2026-12-08):** if PhoneArena/GizmoChina/GSMArena already ran an "X vs Y" on a budget/mid-range pairing, that's a *demand-confirming* signal, not a reason to skip it — being a little later than a specialty outlet still beats not covering the highest-traffic format on the site at all. Don't let "they already did it" zero out Gap here; weigh it against the proven traffic the format pulls instead. |
+| Gap | 0–15 | Memeburn hasn't covered it; competitors (The Verge, TechCrunch, Engadget, Android Authority, TechRadar, PCMag, and — for budget/mid-range phones specifically — PhoneArena, GizmoChina, GSMArena) are thin or slow; we can be first or clearer. **Exception for phone comparisons (confirmed 2026-12-08):** if PhoneArena/GizmoChina/GSMArena already ran an "X vs Y" on a budget/mid-range pairing, that's a *demand-confirming* signal, not a reason to skip it — being a little later than a specialty outlet still beats not covering the highest-traffic format on the site at all. Don't let "they already did it" zero out Gap here; weigh it against the proven traffic the format pulls instead. |
 | Shelf life & search | 0–15 | Will people Google this for days ("how to", "price", "is X safe", "X vs Y")? Evergreen search tails are worth a lot. |
 | Beat fit & track record | 0–10 | Matches what performs per `outcomes_summary.json` and the profile's "What wins". |
 | Effort/feasibility | 0–10 | Shippable by one writer in the urgency window with the sources at hand. |
@@ -36,6 +36,10 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
 - Software updates → "how to get it", "which phones get it", "features worth turning on".
 - Outages/breaches → "is X down", "what to do if you're affected" (fast, factual, practical).
 - AI launches → "what it is / how to use it free / is it available yet", plus business/jobs impact.
+  Includes AI agent/automation-builder tools (the crawl tracks Gumloop, Simular, Lindy specifically,
+  added 2026-12-08) — a notable funding round, feature launch, or "replaces X job function" story about
+  one of these is real news even though they're small; coverage is thin most days, so don't force a pick
+  when there's nothing there.
 - Crypto moves → "why is X up/down", USD price context, Coinbase/Kraken availability, SEC/regulatory angle. Never price predictions or investment advice.
 - Phone comparisons are the current priority format — extra resourcing goes here (best traffic driver per `knowledge/process/beats.md`).
 

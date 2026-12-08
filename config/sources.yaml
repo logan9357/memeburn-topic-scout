@@ -48,6 +48,16 @@ sources:
     url: https://www.gizmochina.com/feed/
     category_hint: phone
 
+  # --- General tech competitors (added 2026-12-08, Logan's list)
+  - name: TechRadar
+    type: rss
+    url: https://www.techradar.com/rss
+    category_hint: tech
+  - name: PCMag
+    type: rss
+    url: https://news.google.com/rss/search?q=site:pcmag.com+when:1d&hl=en-US&gl=US&ceid=US:en
+    category_hint: tech
+
   # --- AI
   - name: Hacker News front page
     type: hn
@@ -55,6 +65,22 @@ sources:
   - name: The Decoder
     type: rss
     url: https://the-decoder.com/feed/
+    category_hint: ai
+
+  # --- AI agent/automation tools to watch (added 2026-12-08, Logan's list). Gumloop, Simular and Lindy
+  # don't publish their own RSS feeds, so these proxy through Google News search instead -- coverage is
+  # thin some days (small startups), which is fine: an empty day isn't an error, just no signal that day.
+  - name: Gumloop
+    type: rss
+    url: https://news.google.com/rss/search?q=%22Gumloop%22+AI+when:7d&hl=en-US&gl=US&ceid=US:en
+    category_hint: ai
+  - name: Simular
+    type: rss
+    url: https://news.google.com/rss/search?q=%22Simular+AI%22+when:7d&hl=en-US&gl=US&ceid=US:en
+    category_hint: ai
+  - name: Lindy
+    type: rss
+    url: https://news.google.com/rss/search?q=%22Lindy%22+AI+agent+when:7d&hl=en-US&gl=US&ceid=US:en
     category_hint: ai
 
   # --- Crypto
