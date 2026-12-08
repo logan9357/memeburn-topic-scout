@@ -36,6 +36,18 @@ sources:
     url: https://9to5mac.com/feed/
     category_hint: phone
 
+  # --- Competitor coverage of budget/mid-range phones (added 2026-12-08: this segment -- Honor, POCO,
+  # Redmi, Realme, Moto G/Edge, Galaxy A-series -- is where the highest-traffic "X vs Y" comparisons are
+  # coming from, and mainstream US tech press barely touches it; these two cover it heavily)
+  - name: PhoneArena
+    type: rss
+    url: https://www.phonearena.com/feed
+    category_hint: phone
+  - name: GizmoChina
+    type: rss
+    url: https://www.gizmochina.com/feed/
+    category_hint: phone
+
   # --- AI
   - name: Hacker News front page
     type: hn

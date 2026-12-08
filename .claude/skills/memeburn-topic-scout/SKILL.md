@@ -19,7 +19,7 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
 |---|---|---|
 | Demand | 0–30 | Google Trends US traffic, many outlets on it within hours, HN/Reddit velocity, CoinGecko trending. |
 | US relevance | 0–20 | Pricing/availability/impact for US readers, US carriers/retailers/regulators (FTC, FCC, SEC) where relevant. A global story with a credible US hook beats a bigger global story without one. |
-| Gap | 0–15 | Memeburn hasn't covered it; competitors (The Verge, TechCrunch, Engadget) are thin or slow; we can be first or clearer. |
+| Gap | 0–15 | Memeburn hasn't covered it; competitors (The Verge, TechCrunch, Engadget, Android Authority, and — for budget/mid-range phones specifically — PhoneArena, GizmoChina, GSMArena) are thin or slow; we can be first or clearer. **Exception for phone comparisons (confirmed 2026-12-08):** if PhoneArena/GizmoChina/GSMArena already ran an "X vs Y" on a budget/mid-range pairing, that's a *demand-confirming* signal, not a reason to skip it — being a little later than a specialty outlet still beats not covering the highest-traffic format on the site at all. Don't let "they already did it" zero out Gap here; weigh it against the proven traffic the format pulls instead. |
 | Shelf life & search | 0–15 | Will people Google this for days ("how to", "price", "is X safe", "X vs Y")? Evergreen search tails are worth a lot. |
 | Beat fit & track record | 0–10 | Matches what performs per `outcomes_summary.json` and the profile's "What wins". |
 | Effort/feasibility | 0–10 | Shippable by one writer in the urgency window with the sources at hand. |
@@ -52,6 +52,43 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
   feature walkthrough.
 - Tech has the lowest pickup rate (23%) despite being suggested almost as often as AI — prefer fewer,
   sharper tech picks over padding the brief with tech news writers are unlikely to choose.
+
+**Confirmed 2026-12-08, traffic-decline investigation (see `knowledge/editorial_profile.md` "What wins"
+for the full writeup):** the biggest traffic winners on Memeburn right now are **budget/mid-range phone
+"X vs Y" comparisons** (Honor 600/700 series, Galaxy A-series, Moto G/Edge series, POCO, Redmi, Realme,
+Vivo V/Y-series) — several pulled 11,000-65,000 views each, far above flagship comparisons or any other
+content. Critically, **these are not reactive/breaking news** — they're an evergreen format Memeburn's
+writers construct themselves by pairing two currently-relevant phones, independent of any trending-news
+trigger. This is a real gap in how this skill has worked so far:
+- **Actively construct comparison pairings instead of only using pre-packaged "vs" candidates.** When the
+  crawl surfaces a standalone phone leak/launch/review candidate (GSMArena is the main source for these),
+  check whether it pairs naturally against another phone already in today's candidates, or against a
+  well-known reference device, and propose that as a comparison pick — don't wait for the crawl to hand
+  you an already-paired "X vs Y" item. This doesn't need a breaking-news trigger; `urgency: evergreen` is
+  the right bucket, and a real GSMArena/spec-leak candidate_id for at least one side of the pairing is
+  still required (never invent a phone or spec that isn't in today's candidates).
+  - Confirmed example of the gap: Honor 700 series, Motorola Edge 70 Neo, and Vivo V80 FE all appeared as
+    individual GSMArena candidates in the Nov 23 - Dec 3 window and were never turned into a comparison
+    pick, while writers independently paired them into comparisons that became some of the site's
+    top-traffic articles that same period.
+  - Two more candidate sources were added 2026-12-08 specifically for this gap: **PhoneArena** and
+    **GizmoChina** both cover budget/mid-range and Chinese-market phones far more than mainstream US tech
+    press, so they'll surface standalone budget-phone items (and sometimes direct "X vs Y" comparison
+    pieces — e.g. a GizmoChina "Tensor G6 vs MediaTek Dimensity 9500" chip comparison) that GSMArena alone
+    might miss. Scan these two specifically each day for pairing opportunities.
+- **US-relevance override for phone comparisons (confirmed by Logan, 2026-12-08):** a phone candidate's
+  lack of US retail availability no longer caps its `score`/`traffic_potential` when it's one side of a
+  comparison pick — the 20-point "US relevance" factor is **waived for the comparison format specifically**
+  given the proven traffic evidence above. This is a deliberate exception, not a blanket policy change:
+  every other format and every non-comparison phone pick still follows the US-audience target in
+  `knowledge/process/beats.md` as before. When writing `why_now`/`angle` for a non-US-availability
+  comparison, don't claim US pricing/carrier availability that doesn't exist — frame it around the spec/
+  value comparison itself (which is what readers are actually searching), and note in `notes_for_writer` if
+  one or both devices aren't sold in the US so the writer can set reader expectations in the piece.
+- **Re-check `knowledge/performance/` outcome numbers often.** They moved a lot in under a month (phone's
+  avg pageviews per published pick went from 1,310 to 226, comparison from 1,922 to 384, between the
+  2026-11-20 and 2026-12-08 reviews) — a chunk of that is a real post-Black-Friday site-wide traffic
+  trough (see the profile), but treat any single snapshot as perishable, not a settled baseline.
 
 ## Annual calendar hooks & upcoming launches
 (confirmed by Logan, 2026-11-11 — see `knowledge/process/beats.md` for the recurring-events list)

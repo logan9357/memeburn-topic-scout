@@ -1,105 +1,5 @@
 [
   {
-    "brief_date": "2026-11-23",
-    "rank": 1,
-    "working_title": "Riemann Hypothesis Proof Confirmed Correct, But a Rival All-Human Stanford Proof Just Dropped Too",
-    "category": "ai",
-    "urgency": "breaking",
-    "format": "explainer",
-    "score": 81,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 2,
-    "working_title": "Nintendo Switch 2 Black Friday Deals: $50 Off One Bundle, Games Discounted Through Dec. 5",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 75,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 3,
-    "working_title": "UGREEN's Liquid-Cooled 25W MagSafe Battery for iPhone Is 40% Off for Black Friday",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 73,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 4,
-    "working_title": "Signal Is Blocking Screenshots on Android and iOS to Fight AI Surveillance",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 72,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 5,
-    "working_title": "iOS 27's 'Connectivity Assist' Fixes the iPhone's Weak Wi-Fi Problem",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 6,
-    "working_title": "Can You Safely Use a 140W Charger on Your iPhone?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 69,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 7,
-    "working_title": "Tesla's FSD v15 Renders a Photorealistic View of Your Surroundings Using Real-Time AI Video",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 8,
-    "working_title": "Bitcoin Briefly Crashed to $17K on Kraken — Here's What Actually Happened",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 9,
-    "working_title": "Leak: Apple Tested a New 'Complication Column' for the iPhone Duo's Lock Screen",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-23",
-    "rank": 10,
-    "working_title": "PlainApp Connects Your Android Phone to Windows PC for Free, No Setup Hassle",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "how-to",
-    "score": 62,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-24",
     "rank": 1,
     "working_title": "Jensen Huang is Nvidia's CEO again — what changed in 48 hours",
@@ -117,7 +17,12 @@
     "urgency": "today",
     "format": "news",
     "score": 71,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/claude-ship-lets-ai-approve-ai-code/",
+    "article_title": "Claude Ship Lets AI Approve AI-Written Code. Who’s Still Accountable?",
+    "author": "Vincee Cole",
+    "hours_to_publish": 71.9,
+    "pageviews": 139.0
   },
   {
     "brief_date": "2026-11-24",
@@ -127,7 +32,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/iphone-18e-camera-island/",
+    "article_title": "iPhone 18e Camera Island Leak: Apple’s Cheapest iPhone Gets a Bigger Bump, but Still One Lens",
+    "author": "Vincee Cole",
+    "hours_to_publish": 57.8,
+    "pageviews": 264.0
   },
   {
     "brief_date": "2026-11-24",
@@ -187,7 +97,12 @@
     "urgency": "today",
     "format": "news",
     "score": 56,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/vivo-v80-fe-vs-motorola-edge-70-plus/",
+    "article_title": "Vivo V80 FE vs Motorola Edge 70 Plus: Vivo Packs the Bigger Battery and an Ultrawide, Motorola Brings 200MP and the Brighter Screen",
+    "author": "Vincee Cole",
+    "hours_to_publish": 317.8,
+    "pageviews": 154.0
   },
   {
     "brief_date": "2026-11-24",
@@ -257,7 +172,7 @@
     "article_title": "AI Shopping Agents Black Friday 2026: What Stripe’s Data Shows",
     "author": "Marko Nguyen",
     "hours_to_publish": 153.0,
-    "pageviews": null
+    "pageviews": 88.0
   },
   {
     "brief_date": "2026-11-25",
@@ -267,7 +182,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/bitcoin-pump-and-fell-back-after-ai-trade-recovery/",
+    "article_title": "Nvidia Won Back 80% of Its Losses. Bitcoin Won Back 25%. Why the AI Rebound Is Leaving Crypto Behind?",
+    "author": "Vincee Cole",
+    "hours_to_publish": 49.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-25",
@@ -307,7 +227,12 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": 71.0
   },
   {
     "brief_date": "2026-11-26",
@@ -327,7 +252,12 @@
     "urgency": "today",
     "format": "news",
     "score": 73,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": 71.0
   },
   {
     "brief_date": "2026-11-26",
@@ -347,7 +277,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 65,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/",
+    "article_title": "New York Bans AI Chatbot Toys for 5 Years, Starting February 22",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 24.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -362,7 +297,7 @@
     "article_title": "Apple (RED) Collection 2026: The Total Apple Stopped Sharing",
     "author": "Marko Nguyen",
     "hours_to_publish": 145.3,
-    "pageviews": null
+    "pageviews": 87.0
   },
   {
     "brief_date": "2026-11-26",
@@ -527,7 +462,7 @@
     "article_title": "Cyber Monday Phone Deals 2026: 28 Amazon Offers, From $209.99 to $1,849.99",
     "author": "Marko Nguyen",
     "hours_to_publish": 77.9,
-    "pageviews": null
+    "pageviews": 81.0
   },
   {
     "brief_date": "2026-11-28",
@@ -542,7 +477,7 @@
     "article_title": "Huawei Mate X8 vs Pixel 11 Pro Fold: Huawei Is Thinner and Lasts Longer, but Google Wins 3 of 6 Rounds",
     "author": "Vincee Cole",
     "hours_to_publish": 48.7,
-    "pageviews": null
+    "pageviews": 384.0
   },
   {
     "brief_date": "2026-11-28",
@@ -597,7 +532,7 @@
     "article_title": "The iPhone 18 and 18e May Share a Chip and 9GB of RAM. Here’s What Apple’s $200 Gap Would Still Buy",
     "author": "Vincee Cole",
     "hours_to_publish": 198.8,
-    "pageviews": null
+    "pageviews": 259.0
   },
   {
     "brief_date": "2026-11-28",
@@ -732,7 +667,7 @@
     "article_title": "Anthropic Cryptography Rumors Actually Say No, AI Hasn’t Broken Encryption (Yet)",
     "author": "Vincee Cole",
     "hours_to_publish": 17.7,
-    "pageviews": null
+    "pageviews": 310.0
   },
   {
     "brief_date": "2026-11-30",
@@ -747,7 +682,7 @@
     "article_title": "CZ Calls Netflix’s FTX Show “Outrageously False.” Here’s What He’s Disputing, Claim by Claim",
     "author": "Vincee Cole",
     "hours_to_publish": 21.7,
-    "pageviews": null
+    "pageviews": 183.0
   },
   {
     "brief_date": "2026-11-30",
@@ -817,7 +752,7 @@
     "article_title": "The Best Android Emulators in 2026",
     "author": "Marko Nguyen",
     "hours_to_publish": 25.0,
-    "pageviews": null
+    "pageviews": 353.0
   },
   {
     "brief_date": "2026-11-30",
@@ -832,7 +767,7 @@
     "article_title": "AI Shopping Agents Black Friday 2026: What Stripe’s Data Shows",
     "author": "Marko Nguyen",
     "hours_to_publish": 33.0,
-    "pageviews": null
+    "pageviews": 88.0
   },
   {
     "brief_date": "2026-11-30",
@@ -892,7 +827,7 @@
     "article_title": "Amazon’s AI Docs, Sheets and Slides Run on a Meter: What AWS Quick Actually Costs in 2026",
     "author": "Marko Nguyen",
     "hours_to_publish": 21.3,
-    "pageviews": null
+    "pageviews": 74.0
   },
   {
     "brief_date": "2026-12-01",
@@ -982,7 +917,7 @@
     "article_title": "Why OpenAI Can’t Close $20 Billion at a $1.25 Trillion Valuation",
     "author": "Marko Nguyen",
     "hours_to_publish": 58.3,
-    "pageviews": null
+    "pageviews": 98.0
   },
   {
     "brief_date": "2026-12-02",
@@ -1067,7 +1002,7 @@
     "article_title": "Trump Media Borrowed $200 Million Against Bitcoin on Monday. By Friday, the Lender Reportedly Wanted $25 Million More",
     "author": "Vincee Cole",
     "hours_to_publish": 72.6,
-    "pageviews": null
+    "pageviews": 172.0
   },
   {
     "brief_date": "2026-12-03",
@@ -1457,6 +1392,106 @@
     "urgency": "today",
     "format": "explainer",
     "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 1,
+    "working_title": "NSA pushes to restrict AI-powered cryptography research after Google, OpenAI, Anthropic freeze",
+    "category": "ai",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 88,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 2,
+    "working_title": "Bitcoin swings wildly as Saylor says lost coins should stay frozen, Strategy stock drops 20%",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "news",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 3,
+    "working_title": "Google Pixel Tag vs. Galaxy SmartTag: which tracker actually wins?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 4,
+    "working_title": "Apple Watch SE 3 vs Series 12: which should you buy this holiday season?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 79,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 5,
+    "working_title": "iOS vs. Android security in 2026: which phone actually protects you better?",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 6,
+    "working_title": "Galaxy S27 Ultra leak points to a big brightness upgrade",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 7,
+    "working_title": "Android Auto's redesign is almost here: new UI, widgets, and more",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 8,
+    "working_title": "Samsung's One UI 9 update slowed your phone down? Here's the fix",
+    "category": "phone",
+    "urgency": "today",
+    "format": "how-to",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 9,
+    "working_title": "8 iPhone Duo apps that finally use that foldable screen right",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "listicle",
+    "score": 57,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-07",
+    "rank": 10,
+    "working_title": "Apple could be building an App Store just for AI agents",
+    "category": "tech",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 61,
     "published": false
   }
 ]

@@ -88,6 +88,48 @@ numbers as solid, not just directional.
   comparison/listicle/review-roundup under 10 suggestions each) — keep refreshing this from
   `knowledge/performance/` (see its README for the live GA4 sheet) rather than treating these as final.
 
+### 2026-12-08: traffic-decline investigation
+Logan reported site traffic "declining a lot" and asked for analysis + possible mix changes. Pulled the
+site-wide daily overview (`Tổng quan theo ngày` tab) and a fresh 28-day article export
+(`knowledge/performance/ga4_28d_2026-11-09_to_2026-12-07.csv`, 486 articles). Two distinct findings:
+
+1. **Most of the decline is a real, largely seasonal trough, not an editorial failure.** Site-wide daily
+   pageviews: ~15,400/day average Nov 1-10 (baseline) → a huge viral/Black-Friday-prep spike of
+   38,000-52,700/day Nov 13-18 → a second elevated plateau of 27,000-28,600/day Nov 23-26 (Black Friday
+   run-up) → crashes to 9,000-17,000/day Nov 27-Dec 3 (Black Friday/Cyber Monday itself and the immediate
+   after-dip) → settles at just 6,900-10,900/day Dec 4-7, **below even the Nov 1-10 baseline**. Comparison
+   format and phone-category deal content drove the Nov peaks; once Black Friday/Cyber Monday season ends,
+   that demand genuinely evaporates — this pattern is normal for a deal-comparison-heavy site, not a sign
+   the brief's picks got worse.
+2. **A real, fixable gap: the site's actual #1 traffic driver right now is budget/mid-range phone "X vs Y"
+   comparisons, and the brief isn't generating them.** Top of the new 28-day list is almost entirely
+   comparisons involving Honor 600/700 series, Galaxy A-series, Moto G/Edge series, POCO, Redmi, Realme,
+   Vivo V/Y-series — e.g. Honor 600 Pro vs Pixel 11 Pro (65,181 views), Honor 700 vs Vivo V80 (41,293),
+   Galaxy A27 5G vs Motorola Edge 70 Neo (28,603), Xiaomi 18 Pro vs POCO F8 Pro (27,401), POCO C85 vs
+   Realme C100i (24,621). Rerunning `track_outcomes.py` on this window shows our own suggested-and-matched
+   phone picks topped out at **384 pageviews** (iPhone 18 Pro Max vs Pixel 11 Pro XL) — nowhere near those
+   numbers. Checked the raw candidates files for the exact winning phones: **Honor 700 series, Motorola
+   Edge 70 Neo, and Vivo V80 FE all appeared as standalone GSMArena candidates** in `data/candidates/`
+   during this window (Nov 23, 24, 30, Dec 3) but were never turned into a comparison pick — the crawl
+   surfaces these phones individually; nobody paired them. Meanwhile Memeburn's writers evidently construct
+   these pairings themselves, independent of any news trigger, which is exactly why they outperform
+   everything reactive-news-driven in the brief.
+   - This is now written into the skill rubric: actively construct comparison pairings from standalone
+     phone candidates each day rather than waiting for a pre-packaged "vs" candidate.
+   - **Open tension, needs Logan's call, not decided unilaterally here**: most of the winning devices
+     (Honor, POCO, Realme, mid/low-tier Redmi) aren't sold in the US. The current rubric's "US relevance"
+     scoring factor would push these down even though they're the proven top traffic driver. Either the
+     real audience for phone-comparison content is more global than the stated US-audience target assumes,
+     or there's a deliberate tradeoff to make. See Open Questions below.
+
+**By category/format, this same 14-day window (Nov 24-Dec 7, 137 suggested, 25 published)** — much lower
+than the 2026-11-20 pass, partly because topics suggested in the last few days haven't had time to be
+written yet (publish-lag bias), partly a real drop: phone 79 suggested/11 published/**14% pickup**/avg
+**226** pageviews (down hard from 42%/1,310 on 2026-11-20); ai 24/9/38%/132; crypto 14/3/21%/178; tech
+20/2/10%/72. By format: comparison 14/3/21%/384 (down from 1,922); news 62/15/24%/127; explainer 52/5/10%/
+221; listicle 6/2/33%/217. Treat the *pickup-rate* drop with caution (recency bias), but the *pageviews*
+drop for matched articles is real and consistent with the site-wide seasonal trough above.
+
 ## Angle playbook
 - Every sampled headline/opening is USD- and US-carrier-framed with zero rand/ZA framing anywhere in the
   90-day sample (e.g. "$899", "Android Auto", "US carriers", "T-Mobile's Un-Carrier Pledge") — strongly
@@ -156,6 +198,16 @@ numbers as solid, not just directional.
   in place and won't re-share a new link each week. See `knowledge/performance/README.md` for the
   URL and the refresh steps (pull "Bài viết – 7 ngày" tab → CSV → rerun `track_outcomes.py`).
 
+## Resolved 2026-12-08 (confirmed by Logan)
+- US-relevance scoring is waived for phone **comparison** picks specifically, given the proven traffic from
+  budget/mid-range pairings that often aren't sold in the US. Every other format/pick still follows the
+  US-audience target.
+- Added **PhoneArena** and **GizmoChina** to the daily crawl (`config/sources.yaml`) as a standing,
+  automatic step — not a one-off — specifically to surface more budget/mid-range phone candidates for
+  comparison pairing, run every day before the editorial pass like every other source.
+- Claude should actively construct comparison pairings from standalone phone candidates (see skill's
+  "Patterns that reliably pull traffic" section) rather than only using pre-packaged "vs" items.
+
 ## Open questions (still need Logan to confirm)
 1. Which byline is Huy and which is Duy, specifically — Vincee Cole or Marko Nguyen? (Low priority: no
    beat-specific tagging depends on it since both cover every beat equally.)
@@ -166,3 +218,7 @@ numbers as solid, not just directional.
 3. "News" is applied to 78% of all posts as what looks like a default/parent tag alongside a more specific
    category — does it carry any independent editorial meaning Claude should weight, or is it purely
    structural?
+4. ~~The proven #1 traffic driver right now is budget/mid-range phone comparisons... should phone
+   comparisons be allowed to score well on a device with no US availability?~~ **Resolved 2026-12-08:**
+   Logan confirmed yes — US-relevance is waived for the comparison format specifically, chasing the proven
+   traffic. See `knowledge/process/beats.md`'s "Audience note" exception and the skill's rubric update.

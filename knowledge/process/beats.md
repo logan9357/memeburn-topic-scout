@@ -29,3 +29,22 @@ This list is a lens for spotting good candidates early, not a source of facts �
 
 ## Audience note (overrides CLAUDE.md's SA framing)
 Logan confirmed the editorial target is primarily a **US audience**, not South African readers. No SA-localisation step (Rand pricing, SA carrier comparisons, local examples) is part of the current writing process. This conflicts with CLAUDE.md's "Hard rules" section (Rand pricing for SA audiences, SA angle in `why_now`) and the `memeburn-topic-scout` skill's rubric — flagged for Logan to reconcile; until resolved, this file's statement is the more recent ground truth per the `/learn-process` precedence rule.
+
+**Exception, confirmed by Logan 2026-12-08**: phone *comparison* picks are exempt from the US-relevance
+requirement. A 2026-12-08 traffic review found the site's highest-traffic content by far is budget/
+mid-range phone "X vs Y" comparisons (Honor, POCO, Redmi, Realme, Galaxy A-series, Moto G/Edge) — most of
+which aren't sold in the US at all. Logan chose to chase this traffic rather than stay US-only here, so
+US availability is no longer a scoring requirement for the comparison format specifically. Every other
+format, and every non-comparison phone pick, still follows the US-audience target above.
+
+## Competitor crawl (added 2026-12-08, confirmed by Logan)
+Alongside Memeburn's own recent posts (`data/memeburn/recent.json`), the daily crawl (`scripts/
+crawl_trends.py`, via `config/sources.yaml`) now also pulls **PhoneArena** and **GizmoChina** — both cover
+budget/mid-range and Chinese-market phones far more heavily than mainstream US tech press (The Verge,
+TechCrunch, Engadget), which is exactly the segment driving Memeburn's top traffic. This runs automatically
+every day as part of the existing crawl step, before Claude's editorial pass — not a one-off. Treat these
+(plus GSMArena, Android Authority) as the main source for spotting new budget-phone comparison pairings; see
+the skill's "Patterns that reliably pull traffic" section for how to turn a standalone candidate from these
+sources into a comparison pick. `gsmarena.com` is already Memeburn's own biggest primary outbound source
+(`knowledge/editorial_profile.md` "Article shape") — PhoneArena/GizmoChina extend that same coverage into
+the crawl's candidate-spotting side, not just outbound citations.
