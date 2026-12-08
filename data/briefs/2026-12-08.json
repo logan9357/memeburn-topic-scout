@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-08",
+  "language": "en",
+  "summary": "Tesla and SpaceX scrapping their merger overnight is the big breaking story, rattling both TSLA and crypto markets. Otherwise it's a Samsung-heavy phone day (Galaxy S27 FCC leak, A58 renders, Z Flip 9 rumors) carrying the ~70% phone mix, alongside a major unverified AI claim (Claude + the abc conjecture) and a Tornado Cash security warning for the crypto beat.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Tesla and SpaceX End Merger Talks After Failing to Agree on Price",
+      "category": "tech",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 83,
+      "why_now": "5 outlets within hours (FT, Engadget, PCMag, CoinDesk, Cointelegraph), HN front page at 354 points/580 comments; Tesla stock and bitcoin/TSLA perps both swinging on the news; Memeburn has nothing on this yet.",
+      "angle": "Tie together why the deal broke (a valuation disagreement — SpaceX's board reportedly needed a price above $475/share) with the market whiplash across both stocks and crypto derivatives, for readers who follow Musk's companies and crypto markets alike.",
+      "format": "news",
+      "est_words": 800,
+      "headline_options": [
+        "Tesla and SpaceX End Merger Talks After Failing to Agree on Price",
+        "Why the Tesla-SpaceX Merger Just Collapsed — and What It Means for TSLA and Bitcoin"
+      ],
+      "seo_keywords": ["tesla spacex merger", "why did tesla spacex merger fail", "tesla stock price today", "tesla spacex merger talks end"],
+      "sources": [
+        {"title": "SpaceX and Tesla have ended those merger talks", "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/"},
+        {"title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%", "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9"},
+        {"title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse", "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Confirm Tesla's exact stock move at time of writing — numbers are moving fast; the ~$475/share valuation threshold and ~10% stock drop are reported by sources above, cite them rather than restating from memory."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c03"],
+      "working_title": "Google Photos Recap 2026 Is Rolling Out Now — Here's How to Find Yours",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 74,
+      "why_now": "Three outlets (Android Authority, 9to5Google, PhoneArena) confirm the rollout started today across Android and iOS; this is the third annual edition of a Spotify-Wrapped-style feature that reliably drives 'how do I see my recap' searches for days.",
+      "angle": "Service-journalism angle: where to find it in the app, what's inside (personalized stats, curated stories), how it compares to Spotify Wrapped, and why some readers may not see it on day one since the rollout is staggered.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Google Photos Recap 2026: How to Find Your Year in Review",
+        "Google Photos Just Dropped Its Spotify Wrapped Rival — Here's How to See Yours"
+      ],
+      "seo_keywords": ["google photos recap 2026", "how to see google photos recap", "google photos year in review", "google photos recap not showing up"],
+      "sources": [
+        {"title": "Google Photos Recap drops today with your favorite memories from 2026", "url": "https://www.androidauthority.com/google-photos-recap-2026-3743572/"},
+        {"title": "Google Photos Recap 2026 rolling out on Android & iOS", "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026/"},
+        {"title": "Google Photos 2026 Recap takes on Spotify Wrapped with your year in photos", "url": "https://www.phonearena.com/news/google-photos-2026-recap-takes-on-spotify-wrapped-with-your-year-in-photos_id185402"}
+      ],
+      "notes_for_writer": "Flag that rollout is staggered — some readers won't see it immediately, worth a line to pre-empt 'where's mine' comments."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c33"],
+      "working_title": "Galaxy S27 Plus Reportedly Loses UWB in New FCC Filing",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "FCC filings for all four Galaxy S27 models surfaced today via Android Authority, confirming Wi-Fi 7 and an S Pen on the Ultra across the board, but revealing the Plus loses UWB support the S26 Plus had — a concrete downgrade ahead of a Q1 Unpacked.",
+      "angle": "Lead with the surprising downgrade (no UWB on the Plus) and then round up the rest of what the filing confirmed (Wi-Fi 7, S Pen on Ultra, Snapdragon-vs-Exynos split) as a buying-guide-ahead-of-launch piece.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Galaxy S27 Plus Loses UWB, FCC Filing Reveals",
+        "Samsung's Entire Galaxy S27 Lineup Just Leaked via FCC — What's New, What's Missing"
+      ],
+      "seo_keywords": ["galaxy s27 plus uwb", "galaxy s27 specs leak", "galaxy s27 fcc filing", "galaxy s27 release date"],
+      "sources": [
+        {"title": "The entire Galaxy S27 series just got listed online, revealing a key Plus downgrade", "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-fcc-3743812/"}
+      ],
+      "notes_for_writer": "Single-source story — no launch date was confirmed in the filing, don't speculate on one. Model numbers (SM-S952B etc.) only if citing directly from the source."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c04"],
+      "working_title": "Anthropic Researcher Claims He Used Claude to Prove the ABC Conjecture",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "HN front page at 276 points/175 comments, picked up same-morning by Techmeme; a claim this big about an AI model cracking century-old pure-math problems is a genuinely major AI story, and Memeburn has no coverage of it yet.",
+      "angle": "Explain in plain English what the abc conjecture and related problems are and why mathematicians care, while being explicit this is an unverified claim from one researcher's public thread — not a peer-reviewed paper. Ties into Memeburn's ongoing 'AI doing novel work' coverage.",
+      "format": "explainer",
+      "est_words": 1000,
+      "headline_options": [
+        "Anthropic Researcher Says He Used Claude to Prove the ABC Conjecture — Here's What That Claim Means",
+        "Did Claude Just Help Crack a Decades-Old Math Problem? What We Know So Far"
+      ],
+      "seo_keywords": ["claude abc conjecture", "anthropic claude math proof", "what is the abc conjecture", "claude ai math breakthrough"],
+      "sources": [
+        {"title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures", "url": "https://twitter.com/__alpoge__/status/2130080183470411888"},
+        {"title": "Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more", "url": "https://www.techmeme.com/261207/p65#a261207p65"}
+      ],
+      "notes_for_writer": "This is a claim from a single public thread by Levent Alpöge (Anthropic), not yet peer-reviewed — use 'claims'/'says' throughout, never state as settled fact. A math-literate pass or explainer sidebar on what abc/Mordell/Vojta actually are will help most readers."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c17", "c27"],
+      "working_title": "Best Post-Black-Friday Tech Deals Still Live This Week",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Multiple outlets (The Verge, Android Authority, PhoneArena) confirm several Black-Friday-level prices are back this week — Echo Dot Max at $49.99, AirPods Pro 3 at $100 off, and a 30%-off Nothing Ear (3a) deal — deal-roundup content is Memeburn's proven top-performing seasonal format.",
+      "angle": "Roll the strongest of these into one scannable holiday-shopping listicle rather than separate posts, prioritizing the ones sources explicitly call 'lowest ever' or a 'Black Friday price.'",
+      "format": "listicle",
+      "est_words": 700,
+      "headline_options": [
+        "4 Black Friday-Level Tech Deals Still Live Right Now",
+        "AirPods, Echo, and Nothing Ear: The Best Tech Deals Still Available This Week"
+      ],
+      "seo_keywords": ["airpods pro 3 deal", "echo dot max price", "nothing ear 3a deal", "best tech deals this week"],
+      "sources": [
+        {"title": "Amazon's Echo Time is back down to its Black Friday price", "url": "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"},
+        {"title": "Echo Dot Max drops back to its Black Friday low of $49.99", "url": "https://www.androidauthority.com/deal-echo-dot-max-3743561/"},
+        {"title": "AirPods Pro 3 are impossible to resist at $100 off", "url": "https://www.phonearena.com/news/airpods-pro-3-100-usd-off_id185391"},
+        {"title": "At 30 percent off, the Nothing Ear (3a) might be your perfect last-minute holiday steal", "url": "https://www.phonearena.com/news/nothing-ear-3a-buds-amazon-deal-big-discount-two-colors-perfect-holiday-steal_id185421"}
+      ],
+      "notes_for_writer": "Verify each price is still live at time of publishing — deal prices expire fast. Use Memeburn's usual affiliate link format."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c16"],
+      "working_title": "Next Year's iPhone Pro May Switch Back to Titanium, Leak Suggests",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Two independent outlets (9to5Mac, PhoneArena) report a leak claiming next year's 20th-anniversary iPhone Pro brings back titanium for durability, despite earlier reports of an all-glass design — strong long-tail search interest a year out from launch.",
+      "angle": "Treat as a leak, not fact — contrast it with the previously reported all-glass anniversary design and explain the durability trade-off titanium would bring.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Next-Gen iPhone Pro Rumored to Bring Back Titanium for Extra Durability",
+        "iPhone's 20th Anniversary Model May Be Tougher Than Expected, Leak Says"
+      ],
+      "seo_keywords": ["iphone pro titanium 2027", "iphone 20th anniversary design", "next iphone pro rumors", "iphone pro durability leak"],
+      "sources": [
+        {"title": "Next year's iPhone Pro adding titanium with two benefits, per leak", "url": "https://9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak/"},
+        {"title": "Apple will reportedly make the iPhone 20 Pro significantly more durable", "url": "https://www.phonearena.com/news/apple-will-reportedly-make-the-iphone-20-pro-significantly-more-durable_id185409"}
+      ],
+      "notes_for_writer": "Label as rumor/leak throughout per both sources — no official Apple comment exists."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c09"],
+      "working_title": "Ethereum Foundation Warns Tornado Cash's Cryptography Can No Longer Be Trusted",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "CoinDesk and Cointelegraph both report the Ethereum Foundation's warning that BN254, the cryptography underpinning Tornado Cash (and Railgun), may be breakable without quantum computers — roughly $400M remains in the protocol, with users told to withdraw 'calmly' in the coming weeks.",
+      "angle": "Clear, practical security piece: what's actually at risk (Tornado Cash/Railgun proofs, not ordinary ETH wallets), what to do, and that some cryptographers dispute the Foundation's assumptions — avoid hype language.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Ethereum Foundation Tells Tornado Cash Users to Withdraw Funds — Here's Why",
+        "Is Tornado Cash Still Safe? What the Ethereum Foundation's New Warning Means"
+      ],
+      "seo_keywords": ["tornado cash withdraw funds", "ethereum foundation tornado cash warning", "is tornado cash safe", "bn254 cryptography broken"],
+      "sources": [
+        {"title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains", "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains"},
+        {"title": "Cryptography behind Tornado Cash can 'no longer be trusted,' EF says", "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Note per Cointelegraph that some cryptographers dispute the Foundation's assumptions — don't present this as unanimous consensus. Does not affect regular Ethereum wallets."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c36"],
+      "working_title": "Google Just Ended Software Support for the Pixel 6 and Pixel 6 Pro",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Android Authority confirms Google has officially ended updates for the first Tensor-powered flagships after five years — a large installed base of 2021 buyers will be searching for what this means for security and whether to upgrade.",
+      "angle": "Practical service piece: explain what losing support actually means (no more security patches), realistic risk level, and frame the upgrade decision rather than just reporting the EOL date.",
+      "format": "explainer",
+      "est_words": 650,
+      "headline_options": [
+        "Pixel 6 and Pixel 6 Pro No Longer Get Software Updates — Should You Upgrade?",
+        "Google Pulls the Plug on Pixel 6 Support: What That Means for Your Phone"
+      ],
+      "seo_keywords": ["pixel 6 end of support", "pixel 6 pro software updates ended", "should i upgrade from pixel 6", "pixel 6 security updates"],
+      "sources": [
+        {"title": "Google officially ends software support for the Pixel 6 and Pixel 6 Pro", "url": "https://www.androidauthority.com/google-pixel-6-pro-end-of-software-support-3743885/"}
+      ],
+      "notes_for_writer": "Single-source story — check Google's own support-lifecycle page for the exact end date if time allows, rather than relying only on the Android Authority summary."
+    },
+    {
+      "rank": 9,
+      "candidate_ids": ["c10", "c57"],
+      "working_title": "Galaxy A58 Renders Show Samsung Dropping Its Key Island Design",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "GizmoChina and GSMArena both published matching renders today showing the A58 losing the raised 'Key Island' button cluster used on recent A-series models — a fresh, specific visual leak with real reader interest among A-series owners deciding whether to wait.",
+      "angle": "Short, visual-led news piece: show what's changing, note these are unofficial renders (not a confirmed design), and set expectations on timing since no launch date is confirmed yet.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Galaxy A58 Renders Leak, and the Key Island Design Is Gone",
+        "Samsung May Be Quietly Killing the Galaxy A-Series' Key Island Button"
+      ],
+      "seo_keywords": ["galaxy a58 design leak", "galaxy a58 render", "galaxy a58 release date", "samsung key island removed"],
+      "sources": [
+        {"title": "Samsung Galaxy A58 renders show the Key Island is gone", "url": "https://www.gizmochina.com/2026/12/08/samsung-galaxy-a58-renders-show-the-key-island-is-gone/"},
+        {"title": "Samsung Galaxy A58 renders leak - GSMArena.com news", "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aM2llRC15QTdDSm5tTTlhM1YzT3NNSUhZdUVSeHVobWNUYnBOX1dSdzAyQzFhOUZuNFp2V215NGwzbTZxZjRJY0dUVU5tNklDNnJ2WWNYandTSXRBMktISmtKaGg0cGN2TmhhNEZSVGFkQ2J2R0w1eUllSdIBd0FVX3lxTFBCN084SEtQbDBVR0FVTTZEYTliQTR3WFFXQ2ljaFBjdlJ2S3haV1ppcGh5cTJVcVg2Y1AzM0V3M2Ridi1jd3pMT2Y5VHdJMFNlNDktTXc5WlI0UDdUOVpnSGx5VnlaLTBrZmdjOXdlNWtrNS1tcHhJ?oc=5"}
+      ],
+      "notes_for_writer": "No launch date or price confirmed in either source — don't speculate. Renders only, not an official Samsung reveal."
+    },
+    {
+      "rank": 10,
+      "candidate_ids": ["c31"],
+      "working_title": "Galaxy Z Flip 9 Camera May Be a Rehash of the Flip 8, Leak Suggests",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "PhoneArena reports a leak suggesting the Z Flip 9's camera hardware may carry over from the Flip 8 with no meaningful image-quality jump — a good evergreen 'is the Z Flip 9 worth upgrading' search tail ahead of its expected launch.",
+      "angle": "Frame as a buying-guide-ahead-of-launch piece: what's rumored to change versus stay the same, and why camera parity might matter to Z Flip loyalists deciding whether to wait.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Galaxy Z Flip 9 Camera Rumored to Carry Over From the Flip 8",
+        "Don't Expect a Big Camera Upgrade on the Galaxy Z Flip 9, Leak Suggests"
+      ],
+      "seo_keywords": ["galaxy z flip 9 camera", "galaxy z flip 9 vs flip 8", "galaxy z flip 9 release date", "galaxy z flip 9 rumors"],
+      "sources": [
+        {"title": "Galaxy Z Flip 9 may be little more than a rehash of its predecessor, at least in this department", "url": "https://www.phonearena.com/news/galaxy-z-flip-9-to-stick-with-some-hardware_id185414"}
+      ],
+      "notes_for_writer": "Single unconfirmed leak — hedge language throughout ('rumored', 'leak suggests'), no official Samsung comment exists."
+    }
+  ],
+  "watchlist": [
+    "DoorDash data breach reportedly hit 273M+ people (TechCrunch, Engadget) — watch for a clearer scope/official response before a 'what to do if you're affected' piece.",
+    "Nvidia AI chip smuggling via UK/France/Germany/Denmark (Financial Times via Techmeme, Engadget) — watch for named companies or enforcement action as a follow-up.",
+    "PS5 back in stock direct from Sony at $599.99 after GTA 6-driven shortage (The Verge, TechRadar) — watch if stock holds past this week.",
+    "ZetaChain (ZETA) +135% on CoinGecko in 24h — micro-cap pump, skip unless it sustains or gets a real exchange-listing/news catalyst."
+  ]
+}

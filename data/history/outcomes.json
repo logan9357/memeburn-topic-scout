@@ -17,12 +17,7 @@
     "urgency": "today",
     "format": "news",
     "score": 71,
-    "published": true,
-    "article_url": "https://memeburn.com/claude-ship-lets-ai-approve-ai-code/",
-    "article_title": "Claude Ship Lets AI Approve AI-Written Code. Who’s Still Accountable?",
-    "author": "Vincee Cole",
-    "hours_to_publish": 71.9,
-    "pageviews": 139.0
+    "published": false
   },
   {
     "brief_date": "2026-11-24",
@@ -32,12 +27,7 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 70,
-    "published": true,
-    "article_url": "https://memeburn.com/iphone-18e-camera-island/",
-    "article_title": "iPhone 18e Camera Island Leak: Apple’s Cheapest iPhone Gets a Bigger Bump, but Still One Lens",
-    "author": "Vincee Cole",
-    "hours_to_publish": 57.8,
-    "pageviews": 264.0
+    "published": false
   },
   {
     "brief_date": "2026-11-24",
@@ -182,12 +172,7 @@
     "urgency": "today",
     "format": "explainer",
     "score": 64,
-    "published": true,
-    "article_url": "https://memeburn.com/bitcoin-pump-and-fell-back-after-ai-trade-recovery/",
-    "article_title": "Nvidia Won Back 80% of Its Losses. Bitcoin Won Back 25%. Why the AI Rebound Is Leaving Crypto Behind?",
-    "author": "Vincee Cole",
-    "hours_to_publish": 49.9,
-    "pageviews": null
+    "published": false
   },
   {
     "brief_date": "2026-11-25",
@@ -227,12 +212,7 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": true,
-    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
-    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 34.0,
-    "pageviews": 71.0
+    "published": false
   },
   {
     "brief_date": "2026-11-26",
@@ -252,12 +232,7 @@
     "urgency": "today",
     "format": "news",
     "score": 73,
-    "published": true,
-    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
-    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 34.0,
-    "pageviews": 71.0
+    "published": false
   },
   {
     "brief_date": "2026-11-26",
@@ -277,12 +252,7 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 65,
-    "published": true,
-    "article_url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/",
-    "article_title": "New York Bans AI Chatbot Toys for 5 Years, Starting February 22",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 24.0,
-    "pageviews": null
+    "published": false
   },
   {
     "brief_date": "2026-11-26",
@@ -473,11 +443,11 @@
     "format": "comparison",
     "score": 80,
     "published": true,
-    "article_url": "https://memeburn.com/huawei-mate-x8-vs-pixel-11-pro-fold/",
-    "article_title": "Huawei Mate X8 vs Pixel 11 Pro Fold: Huawei Is Thinner and Lasts Longer, but Google Wins 3 of 6 Rounds",
-    "author": "Vincee Cole",
-    "hours_to_publish": 48.7,
-    "pageviews": 384.0
+    "article_url": "https://memeburn.com/wi-fi-7-vs-wi-fi-6e-is-the-upgrade-worth-it/",
+    "article_title": "Wi-Fi 7 vs Wi-Fi 6E: Is the Upgrade Worth It in 2026?",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 237.7,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-28",
@@ -662,12 +632,7 @@
     "urgency": "today",
     "format": "explainer",
     "score": 76,
-    "published": true,
-    "article_url": "https://memeburn.com/anthropic-encryption-rumor/",
-    "article_title": "Anthropic Cryptography Rumors Actually Say No, AI Hasn’t Broken Encryption (Yet)",
-    "author": "Vincee Cole",
-    "hours_to_publish": 17.7,
-    "pageviews": 310.0
+    "published": false
   },
   {
     "brief_date": "2026-11-30",
@@ -677,12 +642,7 @@
     "urgency": "today",
     "format": "news",
     "score": 74,
-    "published": true,
-    "article_url": "https://memeburn.com/the-altruists-cz-6-disputes-with-netflix/",
-    "article_title": "CZ Calls Netflix’s FTX Show “Outrageously False.” Here’s What He’s Disputing, Claim by Claim",
-    "author": "Vincee Cole",
-    "hours_to_publish": 21.7,
-    "pageviews": 183.0
+    "published": false
   },
   {
     "brief_date": "2026-11-30",
@@ -747,12 +707,7 @@
     "urgency": "evergreen",
     "format": "listicle",
     "score": 58,
-    "published": true,
-    "article_url": "https://memeburn.com/the-best-android-emulators/",
-    "article_title": "The Best Android Emulators in 2026",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 25.0,
-    "pageviews": 353.0
+    "published": false
   },
   {
     "brief_date": "2026-11-30",
@@ -1277,7 +1232,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/android-18-beta-1-coming-soon/",
+    "article_title": "Android 18 Beta 1 Came 10 Weeks Early. If You Own a Pixel 6a, It Already Left You Behind",
+    "author": "Vincee Cole",
+    "hours_to_publish": 70.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-05",

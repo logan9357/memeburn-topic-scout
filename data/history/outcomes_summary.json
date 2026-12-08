@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-08T01:23:54.820308+00:00",
+  "generated_at": "2026-12-08T10:03:46.343874+00:00",
   "topics_suggested": 137,
-  "topics_published": 25,
+  "topics_published": 17,
   "by_category": {
     "tech": {
       "suggested": 20,
-      "published": 2,
-      "pickup_rate": 0.1,
-      "avg_pageviews": 72
+      "published": 1,
+      "pickup_rate": 0.05,
+      "avg_pageviews": 74
     },
     "ai": {
       "suggested": 24,
-      "published": 9,
-      "pickup_rate": 0.38,
-      "avg_pageviews": 132
+      "published": 5,
+      "pickup_rate": 0.21,
+      "avg_pageviews": 91
     },
     "phone": {
       "suggested": 79,
-      "published": 11,
-      "pickup_rate": 0.14,
-      "avg_pageviews": 226
+      "published": 10,
+      "pickup_rate": 0.13,
+      "avg_pageviews": 145
     },
     "crypto": {
       "suggested": 14,
-      "published": 3,
-      "pickup_rate": 0.21,
-      "avg_pageviews": 178
+      "published": 1,
+      "pickup_rate": 0.07,
+      "avg_pageviews": 172
     }
   },
   "by_format": {
     "news": {
       "suggested": 62,
-      "published": 15,
-      "pickup_rate": 0.24,
-      "avg_pageviews": 127
+      "published": 11,
+      "pickup_rate": 0.18,
+      "avg_pageviews": 133
     },
     "explainer": {
       "suggested": 52,
-      "published": 5,
-      "pickup_rate": 0.1,
-      "avg_pageviews": 221
+      "published": 2,
+      "pickup_rate": 0.04,
+      "avg_pageviews": 88
     },
     "comparison": {
       "suggested": 14,
       "published": 3,
       "pickup_rate": 0.21,
-      "avg_pageviews": 384
+      "avg_pageviews": null
     },
     "listicle": {
       "suggested": 6,
-      "published": 2,
-      "pickup_rate": 0.33,
-      "avg_pageviews": 217
+      "published": 1,
+      "pickup_rate": 0.17,
+      "avg_pageviews": 81
     },
     "review-roundup": {
       "suggested": 2,
