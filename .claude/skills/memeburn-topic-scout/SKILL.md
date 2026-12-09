@@ -137,11 +137,27 @@ Apply this when scoring and writing picks:
 - **Search-intent formats are the hedge**: comparisons, "how to", "what is", price/release-date pieces
   earn Search traffic that doesn't depend on Discover at all. When Discover is soft, lean further into
   these (the `informational_keywords` field exists for exactly this).
-- **Locality caveat for Logan**: the Feb 2026 Discover update favors "websites based in [the user's]
-  country" and Google acknowledged it "may reduce traffic for non-U.S. websites that publish news for a
-  U.S. audience." Memeburn is SA-based targeting US readers — a structural Discover disadvantage no
-  topic choice fixes. Don't start adding SA angles on your own (the US-audience rule stands); it's
-  flagged as a decision for Logan in the profile.
+- **Locality (decided by Logan, 2026-12-09): US Discover stays the target, no SA track.** The Feb 2026
+  update's preference for "websites based in [the user's] country" is a headwind Memeburn accepts — which
+  means originality and expertise have to carry *more* weight than for a US-based competitor, not less.
+  Never add SA angles on your own.
+- **Root cause confirmed (Logan, 2026-12-09): Discover clicks fell from Dec 4** — the "AI slop"
+  eligibility gate (Policy → Quality/EEAT → Safe & Trusted), not the November core update. So the lever
+  is the *shape* of what gets written: templated, scaled, commodity output is what's being filtered.
+  Concretely for the brief:
+  - **Favor "experience-able" picks.** The cheapest genuine E-E-A-T signal is first-hand Experience:
+    a software update the writer can install on a device the team owns, a setting/feature they can
+    actually try, an app they can run, a deal they can verify live. Put "test this on [device]" in
+    `notes_for_writer` whenever it's possible, and prefer those picks over ones that can only be
+    written from other outlets' reporting.
+  - **Rebalance formats toward natural originality.** Comparison (with a reasoned verdict, not a
+    spec table), hands-on how-to, data/statistics pieces and price/availability checks produce
+    non-templated output by nature. A `news` pick that would come out as "what we know so far" from
+    three outlets is the commodity shape — only suggest it when it's genuinely major and Memeburn can
+    add something the others don't have.
+  - **Don't suggest more picks than there are real angles.** The Dec 4 gate penalizes volume without
+    value; a brief that pushes writers to fill 5–8 slots each with thin pieces makes the problem
+    worse. 6–8 strong picks is the default now, 10 only when the day genuinely supports it.
 
 ## Writing each pick
 - **working_title**: plain, specific, accurate; what a reader would search.

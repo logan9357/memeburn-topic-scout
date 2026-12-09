@@ -30,6 +30,11 @@ This list is a lens for spotting good candidates early, not a source of facts �
 ## Audience note (overrides CLAUDE.md's SA framing)
 Logan confirmed the editorial target is primarily a **US audience**, not South African readers. No SA-localisation step (Rand pricing, SA carrier comparisons, local examples) is part of the current writing process. This conflicts with CLAUDE.md's "Hard rules" section (Rand pricing for SA audiences, SA angle in `why_now`) and the `memeburn-topic-scout` skill's rubric — flagged for Logan to reconcile; until resolved, this file's statement is the more recent ground truth per the `/learn-process` precedence rule.
 
+**Reconfirmed by Logan 2026-12-09 (Discover review)**: the target stays **US Discover** — no South
+African content track, even though Google's Feb 2026 Discover update favors sites based in the reader's
+country. The locality headwind is accepted; the brief compensates with originality and demonstrated
+expertise (see the skill's "Discover-safe picks").
+
 **Exception, confirmed by Logan 2026-12-08**: phone *comparison* picks are exempt from the US-relevance
 requirement. A 2026-12-08 traffic review found the site's highest-traffic content by far is budget/
 mid-range phone "X vs Y" comparisons (Honor, POCO, Redmi, Realme, Galaxy A-series, Moto G/Edge) — most of

@@ -180,12 +180,21 @@ off-beat picks and pure rewrites skipped; Discover headline policy (no curiosity
 depth over count; concentrate on phone where Memeburn's expertise reads; lean on Search-intent formats
 (comparisons, how-to/what-is from `informational_keywords`) as the Discover hedge.
 
-**Decisions only Logan can make (not changed here):**
-- Locality: Discover now structurally favors Memeburn for *South African* readers, not US. Options: (a)
-  accept the US-Discover loss and grow Search-intent traffic instead; (b) add an SA-relevant content
-  track to recapture SA Discover. Both conflict with or qualify the US-audience rule.
-- Volume: 5–8 articles/writer/day with a 15-part template is the scaled-content signature. Fewer,
-  deeper pieces (and loosening the mandatory FAQ/glossary blocks) is a process change, not a topic one.
+**Logan's answers (2026-12-09):**
+- **Discover clicks fell from Dec 4** → the AI-slop eligibility gate is the main cause, not the November
+  core update and not the February locality change. The fix is the shape of the output (templated,
+  scaled, commodity), not timing or geography.
+- **Stay on US Discover, no SA track.** The locality headwind is accepted; Memeburn has to out-compete
+  US-based sites on originality and demonstrated expertise instead. The brief now favors
+  "experience-able" picks (things writers can install/try/verify first-hand), formats that produce
+  non-templated output by nature, and fewer picks when real angles are thin — see the skill's
+  "Discover-safe picks".
+
+**Still open (and now the critical one):**
+- Volume/template: 5–8 articles/writer/day with the mandatory 15-part structure (TL;DR, glossary,
+  5-question FAQ on every piece) is the exact signature the Dec 4 gate filters. With the root cause
+  confirmed as that gate, this is the single biggest lever left, and it's a production-process decision
+  — the brief can cut thin picks, but it can't un-template what gets written.
 - Technical check: confirm `max-image-preview:large` and ≥1,200 px 16:9 og:images site-wide, and
   review ad density — can't verify (memeburn.com blocks automated fetches).
 
@@ -288,11 +297,11 @@ Engine Land, Feb 2026 Discover update complete; Chartbeat network report (Dec 7,
    comparisons be allowed to score well on a device with no US availability?~~ **Resolved 2026-12-08:**
    Logan confirmed yes — US-relevance is waived for the comparison format specifically, chasing the proven
    traffic. See `knowledge/process/beats.md`'s "Audience note" exception and the skill's rubric update.
-5. **(2026-12-09, Discover)** Search Console's Discover report: on which date did Discover clicks fall —
-   around Nov 13 (November core update) or around Dec 4 (AI-slop gate)? This determines whether the fix
-   is mainly quality/templating or mainly the locality disadvantage.
-6. **(2026-12-09, Discover)** Locality: accept the US-Discover loss and grow Search-intent traffic, or add
-   an SA-relevant track to recapture SA Discover (where the Feb 2026 update now favors Memeburn)?
-7. **(2026-12-09, Discover)** Volume/template: is 5–8 articles/writer/day with the mandatory 15-part
-   structure negotiable? That output pattern is the "scaled, templated" signature the Dec 2026 gate
-   targets — a process decision, not something the brief can change.
+5. ~~Search Console: on which date did Discover clicks fall?~~ **Resolved 2026-12-09: from Dec 4** —
+   the AI-slop eligibility gate, not the November core update.
+6. ~~Locality: accept the US-Discover loss or add an SA track?~~ **Resolved 2026-12-09: stay on US
+   Discover, no SA track.** Locality headwind accepted; originality/expertise must carry.
+7. **(2026-12-09, Discover — now the critical one)** Volume/template: is 5–8 articles/writer/day with
+   the mandatory 15-part structure negotiable? With the Dec 4 gate confirmed as root cause, this
+   "scaled, templated" output signature is the biggest remaining lever — a process decision the brief
+   can't make on its own.
