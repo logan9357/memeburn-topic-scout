@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-08T10:03:46.343874+00:00",
+  "generated_at": "2026-12-09T10:01:59.550015+00:00",
   "topics_suggested": 137,
-  "topics_published": 17,
+  "topics_published": 30,
   "by_category": {
-    "tech": {
-      "suggested": 20,
-      "published": 1,
-      "pickup_rate": 0.05,
-      "avg_pageviews": 74
+    "phone": {
+      "suggested": 79,
+      "published": 15,
+      "pickup_rate": 0.19,
+      "avg_pageviews": 195
     },
     "ai": {
       "suggested": 24,
-      "published": 5,
-      "pickup_rate": 0.21,
-      "avg_pageviews": 91
-    },
-    "phone": {
-      "suggested": 79,
       "published": 10,
-      "pickup_rate": 0.13,
-      "avg_pageviews": 145
+      "pickup_rate": 0.42,
+      "avg_pageviews": 131
+    },
+    "tech": {
+      "suggested": 20,
+      "published": 2,
+      "pickup_rate": 0.1,
+      "avg_pageviews": 72
     },
     "crypto": {
       "suggested": 14,
-      "published": 1,
-      "pickup_rate": 0.07,
-      "avg_pageviews": 172
+      "published": 3,
+      "pickup_rate": 0.21,
+      "avg_pageviews": 178
     }
   },
   "by_format": {
+    "comparison": {
+      "suggested": 13,
+      "published": 4,
+      "pickup_rate": 0.31,
+      "avg_pageviews": null
+    },
     "news": {
       "suggested": 62,
-      "published": 11,
-      "pickup_rate": 0.18,
-      "avg_pageviews": 133
+      "published": 16,
+      "pickup_rate": 0.26,
+      "avg_pageviews": 123
     },
     "explainer": {
       "suggested": 52,
-      "published": 2,
-      "pickup_rate": 0.04,
-      "avg_pageviews": 88
-    },
-    "comparison": {
-      "suggested": 14,
-      "published": 3,
-      "pickup_rate": 0.21,
-      "avg_pageviews": null
+      "published": 8,
+      "pickup_rate": 0.15,
+      "avg_pageviews": 199
     },
     "listicle": {
-      "suggested": 6,
-      "published": 1,
-      "pickup_rate": 0.17,
-      "avg_pageviews": 81
+      "suggested": 7,
+      "published": 2,
+      "pickup_rate": 0.29,
+      "avg_pageviews": 217
     },
     "review-roundup": {
       "suggested": 2,

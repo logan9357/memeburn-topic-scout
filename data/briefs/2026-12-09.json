@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "language": "en",
+  "summary": "Google's Nano Banana 3 image model (a real Photoshop challenger) and a gift-wrapped Xiaomi 18 vs. Pixel 11 Pro comparison lead today; phone news otherwise runs thin on flagships so the brief widens into RAM-supply economics, a military Galaxy S26 variant, and a quick One UI 9.5 compatibility check. Crypto gets one dual-angle retirement/ETF story. Reddit's API blocked the crawl (403) but every other source reported in.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Google's Nano Banana 3 takes direct aim at Photoshop",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 86,
+      "why_now": "1,071 Hacker News points / 506 comments and 3 independent outlets (Google's own blog, PCMag, The Decoder) within a day of launch; rolling out across Google services plus Adobe Firefly and Figma Weave, not a niche dev-tool drop.",
+      "angle": "Don't just restate the announcement — test the new object/layer editing and SVG export hands-on (via the Gemini app or whichever Google surface has it live) and judge it directly against a real Photoshop/Firefly workflow, the comparison none of today's three sources did.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": ["Google's Nano Banana 3 Takes Aim at Photoshop With Layered AI Editing", "What Is Nano Banana 3? Google's New AI Image Model, Tested"],
+      "seo_keywords": ["nano banana 3", "nano banana 3 vs photoshop", "nano banana 3 how to use", "nano banana 3 adobe firefly"],
+      "sources": [
+        {"title": "Nano Banana 3 (Google blog)", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"},
+        {"title": "Google takes aim at Photoshop with its new Nano Banana 3 image model", "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"}
+      ],
+      "notes_for_writer": "Verify 'prices unchanged' against Google's own pricing page before publishing; only claim hands-on testing if someone on the team actually gets access."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c16"],
+      "working_title": "Xiaomi 18 vs. Google Pixel 11 Pro: full comparison",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 83,
+      "why_now": "GSMArena published full spec sheets for both phones plus a direct compare tool today — comparison is Memeburn's single best-performing format (avg. ~1,900 views, individual pairings as high as 65K) and this exact pairing hasn't run yet.",
+      "angle": "Resolve the comparison with a number/verdict (camera, chipset, software-support years, price-per-spec) rather than a bare spec table — the house style's strongest, most validated pattern. Note Xiaomi 18's US unavailability since the comparison-format US-relevance waiver (confirmed by Logan) applies here.",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": ["Xiaomi 18 vs. Pixel 11 Pro: Which Flagship Camera Actually Wins?", "Xiaomi 18 vs. Google Pixel 11 Pro: Full Spec Comparison and Verdict"],
+      "seo_keywords": ["xiaomi 18 vs pixel 11 pro", "xiaomi 18 price", "pixel 11 pro specs", "xiaomi 18 specs"],
+      "sources": [
+        {"title": "Xiaomi 18 - Full phone specifications", "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxaDBmTElDRlljc2hIeF9uLUtpc241dkFBQUktTk9JWHlteWdhU1FaOWVJQzVibmk2MHAxYWg3bjkyTG9LcmMtcDZUWGt1NGpPaktCNmdBU25MMkU?oc=5"},
+        {"title": "Compare Google Pixel 11 Pro vs. Xiaomi 18", "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iWHFPdV91aWdiZUJ5RGU2bXZPcHAxd0ZqVzNBVUZwTnBaLWRkV3dLa0pJdk5CQ1hwQnpibmVMYi11bjJITm1POUNnb1lIY0lCVm9OTEtqeEZ4cUJ4SEd6WHBYX1p2NWkwQjU1WFZPcDJDODRNQlE?oc=5"},
+        {"title": "Google Pixel 11 Pro - Full phone specifications", "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yVW1pU2tDNEs3MTJ6OGtCTGFpakwyTDlERFZCZkV5dksxWjhzSFYzclA4UkpjWXNVODl3a01tRHNOOUYzbWwxZ2FyTnJYWDNubVItYmdOOFJrSHBLTXlIM3drWWl0VDNs?oc=5"}
+      ],
+      "notes_for_writer": "Confirm Xiaomi 18 isn't sold through US retail and frame as an import/global-buyer comparison — don't imply US carrier pricing."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c25", "c48"],
+      "working_title": "iPhone Duo's durability problems are now Samsung's favorite punchline",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "9to5Mac's hands-on case review and PhoneArena's durability piece ran the same day Samsung launched new ads mocking the iPhone Duo's known issues — three fresh angles on a foldable-durability story Memeburn hasn't covered.",
+      "angle": "Information gain: pair a practical 'which case actually protects it' case roundup with the Samsung-vs-Apple marketing fight, rather than just restating the ad war.",
+      "format": "listicle",
+      "est_words": 1700,
+      "headline_options": ["Best iPhone Duo Cases to Fix Apple's Durability Problem", "iPhone Duo's Durability Issues Are Now Samsung's Favorite Punchline"],
+      "seo_keywords": ["best iphone duo cases", "iphone duo durability", "iphone duo case", "iphone duo problems"],
+      "sources": [
+        {"title": "Hands-on: iPhone Duo cases are finally getting good", "url": "https://9to5mac.com/2026/12/08/hands-on-iphone-duo-cases-are-finally-getting-good-video/"},
+        {"title": "The iPhone Duo's problems have left an impression on us that Apple can't get rid of", "url": "https://www.phonearena.com/news/iphone-duo-problems-left-an-impression-that-apple-cant-get-rid-of_id185429"},
+        {"title": "Samsung is getting into the holiday spirit... by savagely mocking the iPhone Duo yet again", "url": "https://www.phonearena.com/news/samsung-new-galaxy-z-fold-8-ads-savagely-mocking-iphone-duo-yet-again_id185443"}
+      ],
+      "notes_for_writer": "Only claim hands-on testing of specific cases if someone on the team actually tried them — otherwise frame as a roundup of reviewed options, not a first-hand test."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c42", "c22"],
+      "working_title": "Bitcoin ETFs snap a 6-week losing streak as the US clears crypto for 401(k)s",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 65,
+      "why_now": "CoinDesk/Cointelegraph report US spot Bitcoin ETFs just returned to inflows ($632M) after six weeks and $7.8B in outflows, the same week the Labor Department finalized a rule allowing crypto in 401(k) plans — two connected, dated stories with direct reader financial relevance.",
+      "angle": "Information gain: explain plainly what the 401(k) rule actually changes (it doesn't mandate employers offer crypto, just clears fiduciary ground rules) and use the ETF flow reversal as real-money context — no price predictions or investment advice.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Bitcoin ETFs Just Snapped a 6-Week Losing Streak — Here's Why", "The US Just Cleared Crypto for 401(k)s: What It Actually Means"],
+      "seo_keywords": ["crypto in 401k", "bitcoin etf inflows", "us labor department crypto rule", "bitcoin etf outflows"],
+      "sources": [
+        {"title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides", "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"},
+        {"title": "Crypto in 401(k)s gets new ground rules from US Labor Department", "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows", "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Stick to what changed and who it affects (plan fiduciaries) — no investment advice or price calls."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c05", "c57"],
+      "working_title": "Why your next Android phone might have less RAM in 2027",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Four independent reports in the last day — PhoneArena, GizmoChina (SK Hynix halting 24GB LPDDR5X production), TechRadar citing IDC, and a Bloomberg/Techmeme analysis on cooling DRAM/NAND contract prices — all point at memory supply reshaping phone specs and pricing in 2027.",
+      "angle": "Information gain: synthesize all four reports into one explainer answering 'will my next phone cost more or have less RAM because of this' — something none of the individual reports does, translating IDC's 'two-thirds of sub-$200 phones disappear' stat into concrete buyer advice.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": ["Why Your Next Android Phone Might Have Less RAM in 2027", "The RAM Shortage Explained: What It Means for Phone Prices in 2027"],
+      "seo_keywords": ["phone ram shortage 2027", "why are phone prices going up 2027", "lpddr5x shortage", "cheap android phones 2027"],
+      "sources": [
+        {"title": "Android 18 leaves me puzzled: should I be mad at Google… or grateful?", "url": "https://www.phonearena.com/news/android-18-leaves-me-puzzled_id185432"},
+        {"title": "SK Hynix reportedly plans to stop making 24GB LPDDR5X mobile memory in 2027", "url": "https://www.gizmochina.com/2026/12/07/sk-hynix-reportedly-plans-to-stop-making-24gb-lpddr5x-mobile-memory-in-2027/"},
+        {"title": "IDC report predicts no relief from RAM price rises for at least another year", "url": "https://www.techradar.com/pro/bad-news-for-hardware-buyers-idc-report-predicts-no-relief-from-ram-price-rises-for-at-least-another-year-with-fewer-pcs-and-smartphones-to-go-around"},
+        {"title": "Analysis: contract prices for DRAM and NAND products are decelerating", "url": "https://www.techmeme.com/261209/p8#a261209p8"}
+      ],
+      "notes_for_writer": "Attribute every stat to its named source (IDC, SK Hynix, Bloomberg) — these are third-party forecasts, not confirmed facts."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c18"],
+      "working_title": "Samsung's new Galaxy S26 Defence Edition is built for combat, not consumers",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Announced today, covered by Android Authority and PhoneArena within an hour of each other — a genuinely new product variant (military/combat-rated Galaxy S26) distinct from the Fold8 deal story Memeburn suggested on Dec 6.",
+      "angle": "Information gain: name the actual spec deltas versus the Galaxy S26 Enterprise Edition it's based on, not just 'Samsung made a tough phone.'",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Samsung's New Galaxy S26 Defence Edition Is Built for Combat, Not Consumers", "Galaxy S26 Defence Edition: What's Different From the Enterprise Model"],
+      "seo_keywords": ["galaxy s26 defence edition", "galaxy s26 military phone", "galaxy s26 enterprise edition"],
+      "sources": [
+        {"title": "A new Galaxy S26 variant is here, but only for the military", "url": "https://www.androidauthority.com/samsung-galaxy-s26-defence-edition-3744288/"},
+        {"title": "Samsung's flagship Galaxy S26 Defence Edition is designed for combat use", "url": "https://www.phonearena.com/news/samsungs-flagship-galaxy-s26-defence-edition-can-survive-combat-exposure_id185439"}
+      ],
+      "notes_for_writer": "Make clear high in the piece that this variant isn't consumer-purchasable, so readers don't think it's buyable."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c04"],
+      "working_title": "Apple's robotic HomeView: what's confirmed and what's rumor",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 59,
+      "why_now": "A Bloomberg-sourced report landed via three independent outlets the same day (The Verge, Android Authority, 9to5Mac), each adding detail — price ceiling near $1,000, a moveable arm, a possible WWDC preview — enough corroboration for a credible 'what to expect' piece with a long search tail into 2027.",
+      "angle": "Information gain: lay out what's confirmed vs. speculative across all three reports in one place (something none of them does alone), clearly flagged as a 2027 rumor stage, not an announced product.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": ["Apple's Robot Smart Display Could Cost Up to $1,000 — What We Know So Far", "Apple's Robotic HomeView: Release Timeline and Price Rumors Explained"],
+      "seo_keywords": ["apple robot homeview", "apple homeview robot price", "apple smart display robot 2027"],
+      "sources": [
+        {"title": "Apple's robot HomeView may launch next year", "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"},
+        {"title": "Apple may challenge Google Home with a robotic smart display before the end of 2027", "url": "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/"},
+        {"title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch", "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/"}
+      ],
+      "notes_for_writer": "Label every spec/date as a rumor or report — Apple hasn't announced this product."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c40"],
+      "working_title": "One UI 9.5 won't reach these Galaxy devices",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "GizmoChina published the unsupported-devices list today; 'which phones get One UI 9.5' is a recurring high-intent search every Samsung update cycle, and Memeburn hasn't run this cycle's list yet.",
+      "angle": "Information gain: turn the raw list into a quick-reference grouped by chipset/age reason for exclusion, plus what to do if your phone is on it.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": ["One UI 9.5 Won't Reach These Galaxy Phones — Full List", "Is Your Galaxy Getting One UI 9.5? Here's the Unsupported List"],
+      "seo_keywords": ["one ui 9.5 supported devices", "one ui 9.5 unsupported", "galaxy one ui 9.5 update list"],
+      "sources": [
+        {"title": "One UI 9.5 update won't reach these Galaxy devices", "url": "https://www.gizmochina.com/2026/12/09/one-ui-9-5-unsupported-galaxy-devices-list/"}
+      ],
+      "notes_for_writer": "Single-sourced — cross-check the device list against Samsung's own software-update support page before publishing."
+    }
+  ],
+  "watchlist": [
+    "Microsoft president Brad Smith says 'humanity has lost control' of AI and calls for urgent regulation (The Verge, TechCrunch) — watch for Congressional/EU response.",
+    "Viral claims that Cloudflare was hacked remain unconfirmed (Android Authority) — worth a fast factual check if anything concrete surfaces.",
+    "Niantic Spatial's Vega foundation model claims real-world 3D mapping from photos/drone footage in minutes (HN 410 pts, MIT Tech Review via Techmeme) — early, worth watching for a consumer-facing use case.",
+    "OpenRouter/WSJ data shows AI token usage swinging from ~80% closed-weight to ~80% open-weight in under two years — a good data-explainer if a consumer angle (cost, availability) emerges."
+  ]
+}

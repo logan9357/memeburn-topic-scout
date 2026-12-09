@@ -1,110 +1,5 @@
 [
   {
-    "brief_date": "2026-11-24",
-    "rank": 1,
-    "working_title": "Jensen Huang is Nvidia's CEO again — what changed in 48 hours",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 88,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 2,
-    "working_title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 71,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 3,
-    "working_title": "iPhone 18e leaks: redesigned camera, early-2027 launch window",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 4,
-    "working_title": "OnePlus quietly exits the US market — what current owners should know",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 69,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 5,
-    "working_title": "A single tap can drain your crypto wallet on an unpatched iPhone",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 6,
-    "working_title": "Kodak's $35 SlideTag vs. Apple's AirTag: is the photo-frame gimmick worth it?",
-    "category": "phone",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 7,
-    "working_title": "Apple Pay's four new features, explained",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 8,
-    "working_title": "Samsung may be moving the Galaxy Watch to a two-year release cycle",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 57,
-    "published": false
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 9,
-    "working_title": "Motorola's new Edge 70 Neo packs a 7,000 mAh battery",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 56,
-    "published": true,
-    "article_url": "https://memeburn.com/vivo-v80-fe-vs-motorola-edge-70-plus/",
-    "article_title": "Vivo V80 FE vs Motorola Edge 70 Plus: Vivo Packs the Bigger Battery and an Ultrawide, Motorola Brings 200MP and the Brighter Screen",
-    "author": "Vincee Cole",
-    "hours_to_publish": 317.8,
-    "pageviews": 154.0
-  },
-  {
-    "brief_date": "2026-11-24",
-    "rank": 10,
-    "working_title": "YouTube's retro TV app icon may be coming back to iOS",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 55,
-    "published": false
-  },
-  {
     "brief_date": "2026-11-25",
     "rank": 1,
     "working_title": "Motorola Signature 27 vs Galaxy A55 vs OnePlus 12R: Which Mid-Ranger Wins",
@@ -172,7 +67,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/bitcoin-pump-and-fell-back-after-ai-trade-recovery/",
+    "article_title": "Nvidia Won Back 80% of Its Losses. Bitcoin Won Back 25%. Why the AI Rebound Is Leaving Crypto Behind?",
+    "author": "Vincee Cole",
+    "hours_to_publish": 49.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-25",
@@ -212,7 +112,12 @@
     "urgency": "today",
     "format": "news",
     "score": 80,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": 71.0
   },
   {
     "brief_date": "2026-11-26",
@@ -232,7 +137,12 @@
     "urgency": "today",
     "format": "news",
     "score": 73,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/fcc-approves-spacexs-plan-to-put-1-million-ai-data-centers-in-space/",
+    "article_title": "FCC Approves SpaceX’s Plan to Put 1 Million AI Data Centers in Space",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 34.0,
+    "pageviews": 71.0
   },
   {
     "brief_date": "2026-11-26",
@@ -252,7 +162,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 65,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/new-york-bans-ai-chatbot-toys-for-5-years-starting-february-22/",
+    "article_title": "New York Bans AI Chatbot Toys for 5 Years, Starting February 22",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 24.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-26",
@@ -457,7 +372,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/samsung-dynamic-island-one-ui-9-5/",
+    "article_title": "Samsung’s Dynamic Island Already Runs on a Galaxy S26 Ultra",
+    "author": "Vincee Cole",
+    "hours_to_publish": 265.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-28",
@@ -602,7 +522,12 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/samsung-dynamic-island-one-ui-9-5/",
+    "article_title": "Samsung’s Dynamic Island Already Runs on a Galaxy S26 Ultra",
+    "author": "Vincee Cole",
+    "hours_to_publish": 241.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-11-29",
@@ -632,7 +557,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 76,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/anthropic-encryption-rumor/",
+    "article_title": "Anthropic Cryptography Rumors Actually Say No, AI Hasn’t Broken Encryption (Yet)",
+    "author": "Vincee Cole",
+    "hours_to_publish": 17.7,
+    "pageviews": 310.0
   },
   {
     "brief_date": "2026-11-30",
@@ -642,7 +572,12 @@
     "urgency": "today",
     "format": "news",
     "score": 74,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/the-altruists-cz-6-disputes-with-netflix/",
+    "article_title": "CZ Calls Netflix’s FTX Show “Outrageously False.” Here’s What He’s Disputing, Claim by Claim",
+    "author": "Vincee Cole",
+    "hours_to_publish": 21.7,
+    "pageviews": 183.0
   },
   {
     "brief_date": "2026-11-30",
@@ -707,7 +642,12 @@
     "urgency": "evergreen",
     "format": "listicle",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/the-best-android-emulators/",
+    "article_title": "The Best Android Emulators in 2026",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 25.0,
+    "pageviews": 353.0
   },
   {
     "brief_date": "2026-11-30",
@@ -767,7 +707,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 66,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s27-ultra-leaks-and-what-would-make-an-upgrade-worth-it/",
+    "article_title": "Galaxy S27 Ultra Leaks and What Would Make an Upgrade Worth It",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 194.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-01",
@@ -1172,7 +1117,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 72,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/samsung-dynamic-island-one-ui-9-5/",
+    "article_title": "Samsung’s Dynamic Island Already Runs on a Galaxy S26 Ultra",
+    "author": "Vincee Cole",
+    "hours_to_publish": 97.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-05",
@@ -1257,7 +1207,12 @@
     "urgency": "breaking",
     "format": "news",
     "score": 87,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/ai-cryptography-vulnerabilities-not-immediate-threat/",
+    "article_title": "OpenAI and Anthropic Say the Encryption Flaws Their AI Found Aren’t an Immediate Threat",
+    "author": "Vincee Cole",
+    "hours_to_publish": 54.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-06",
@@ -1362,7 +1317,12 @@
     "urgency": "breaking",
     "format": "news",
     "score": 88,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/ai-cryptography-vulnerabilities-not-immediate-threat/",
+    "article_title": "OpenAI and Anthropic Say the Encryption Flaws Their AI Found Aren’t an Immediate Threat",
+    "author": "Vincee Cole",
+    "hours_to_publish": 30.6,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-07",
@@ -1412,7 +1372,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s27-ultra-leaks-and-what-would-make-an-upgrade-worth-it/",
+    "article_title": "Galaxy S27 Ultra Leaks and What Would Make an Upgrade Worth It",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 50.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-07",
@@ -1452,6 +1417,106 @@
     "urgency": "today",
     "format": "explainer",
     "score": 61,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 1,
+    "working_title": "Tesla and SpaceX End Merger Talks After Failing to Agree on Price",
+    "category": "tech",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 83,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 2,
+    "working_title": "Google Photos Recap 2026 Is Rolling Out Now — Here's How to Find Yours",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 74,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 3,
+    "working_title": "Galaxy S27 Plus Reportedly Loses UWB in New FCC Filing",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 72,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 4,
+    "working_title": "Anthropic Researcher Claims He Used Claude to Prove the ABC Conjecture",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 5,
+    "working_title": "Best Post-Black-Friday Tech Deals Still Live This Week",
+    "category": "phone",
+    "urgency": "today",
+    "format": "listicle",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 6,
+    "working_title": "Next Year's iPhone Pro May Switch Back to Titanium, Leak Suggests",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 7,
+    "working_title": "Ethereum Foundation Warns Tornado Cash's Cryptography Can No Longer Be Trusted",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 8,
+    "working_title": "Google Just Ended Software Support for the Pixel 6 and Pixel 6 Pro",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 9,
+    "working_title": "Galaxy A58 Renders Show Samsung Dropping Its Key Island Design",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-08",
+    "rank": 10,
+    "working_title": "Galaxy Z Flip 9 Camera May Be a Rehash of the Flip 8, Leak Suggests",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 56,
     "published": false
   }
 ]
