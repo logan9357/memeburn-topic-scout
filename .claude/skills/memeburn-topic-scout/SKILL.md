@@ -108,12 +108,53 @@ Alongside reactive news, actively watch for candidates tied to recurring industr
 - Rumours from a single low-credibility source (unless clearly framed as a leak with a credible leaker).
 - Topics where the only source is paywalled or the facts can't be checked.
 - Crypto pumps on micro-caps (scam risk) — mention in watchlist at most.
+- **Drive-by topics outside Memeburn's demonstrated beats** (added 2026-12-09, Discover review): Google's
+  Feb 2026 Discover update assesses expertise *topic-by-topic*, and the Dec 2026 "AI slop" gate filters
+  scaled commodity content. A one-off pick on an FAA ground stop, a media-company acquisition, or a
+  bank outage is a thin rewrite of a story 6 other outlets already have, in an area Memeburn has no track
+  record — exactly what Discover now demotes. Even if it's trending hard, skip it unless there's a real
+  phone/tech/AI/crypto consumer angle Memeburn can own.
+- **Pure rewrites of multi-outlet news with no information gain** — "X happened, here's what we know"
+  restated from TechCrunch/The Verge. If the `angle` can't name something Memeburn adds (a test, data,
+  a price/availability check, a comparison, a named expert, a practical how-to the others skipped), it's
+  commodity content under the current Discover/core-update signals. Fold it into `watchlist` instead.
+
+## Discover-safe picks (added 2026-12-09, after the Discover traffic review — see
+`knowledge/editorial_profile.md` "Discover traffic collapse")
+Google's own Discover docs: content is eligible only if it passes content policies, and Discover uses
+"many of the same signals and systems used by Search"; traffic is "less predictable" and should be
+"supplemental". The Dec 4, 2026 Search Central Live slide adds an explicit gate: Policy Compliance →
+Quality/EEAT → "Safe & Trusted" → Discover Eligible, targeting "scaled, low-value, templated" content.
+Apply this when scoring and writing picks:
+- **Information gain is now part of Beat fit & track record (0–10).** Give the full 10 only when the
+  `angle` names a concrete addition (original test/data, price tracking, a comparison nobody has, a
+  named source). A pick whose angle is "cover it faster/clearer" caps at ~5.
+- **Prefer depth over count on quiet days.** 6–8 picks with real angles beat 10 with 3 rewrites padded
+  in. The brief target is ~10, not a quota — Logan confirmed 8–10 is fine.
+- **Topic-level expertise**: concentrate volume where Memeburn already has depth (phone, and
+  specifically phone comparisons/updates). That's where Discover reads expertise; scattered one-offs
+  dilute it.
+- **Search-intent formats are the hedge**: comparisons, "how to", "what is", price/release-date pieces
+  earn Search traffic that doesn't depend on Discover at all. When Discover is soft, lean further into
+  these (the `informational_keywords` field exists for exactly this).
+- **Locality caveat for Logan**: the Feb 2026 Discover update favors "websites based in [the user's]
+  country" and Google acknowledged it "may reduce traffic for non-U.S. websites that publish news for a
+  U.S. audience." Memeburn is SA-based targeting US readers — a structural Discover disadvantage no
+  topic choice fixes. Don't start adding SA angles on your own (the US-audience rule stands); it's
+  flagged as a decision for Logan in the profile.
 
 ## Writing each pick
 - **working_title**: plain, specific, accurate; what a reader would search.
 - **why_now**: evidence, not adjectives — cite the signals (e.g. "Google Trends US 20K+, 7 outlets in 4h, Memeburn: none").
-- **angle**: the specific thing Memeburn adds; one or two sentences a writer can act on.
-- **headline_options**: 2–3, in the house style from the profile; one search-led, one curiosity/benefit-led.
+- **angle**: the specific thing Memeburn adds; one or two sentences a writer can act on. **Must name an
+  information-gain element** (see "Discover-safe picks") — if you can't, reconsider the pick.
+- **headline_options**: 2–3, in the house style from the profile; one search-led, one benefit-led.
+  **Discover headline policy (2026-12-09)**: no curiosity gaps — never withhold the thing the reader
+  needs to know what the piece is about ("You won't believe...", "...and the reason why"), no
+  exaggerated or misleading claims, no outrage/titillation framing. Google's Discover docs name these
+  explicitly as clickbait/sensationalism; the Feb 2026 update targets them. A benefit-led headline still
+  states the benefit: "Pixel 11's November update breaks Wi-Fi on work networks — here's the fix" is
+  fine; "Pixel owners are furious about the November update" is not.
 - **seo_keywords**: what people literally type, ideally with a "price" variant where real.
 - **notes_for_writer**: what to verify, embargoes, image sourcing, related Memeburn pieces to link.
 - Suggested `format` and `est_words` should match the profile's typical article shapes.

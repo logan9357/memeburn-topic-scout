@@ -130,6 +130,72 @@ written yet (publish-lag bias), partly a real drop: phone 79 suggested/11 publis
 221; listicle 6/2/33%/217. Treat the *pickup-rate* drop with caution (recency bias), but the *pageviews*
 drop for matched articles is real and consistent with the site-wide seasonal trough above.
 
+### 2026-12-09: Discover traffic collapse — what Google changed and what it means for Memeburn
+Logan reported the drop is specifically **Google Discover** traffic (not visible in the GA4 sheet, which
+doesn't split Discover out — confirm the exact drop date in Search Console's Discover report; it decides
+which of the three changes below is the main cause). Research summary, sources at the end:
+
+**Three Google changes in 2026 that each map onto Memeburn's content profile:**
+1. **February 2026 Discover core update (Feb 5–27)** — Google's first Discover-only update. Stated goals
+   (John Mueller, official blog): "showing users more locally relevant content from websites based in
+   their country", "reducing sensational content and clickbait", "showing more in-depth, original, and
+   timely content from websites with expertise in a given area", with expertise judged "on a
+   topic-by-topic basis". Google acknowledged (via Search Engine Land) it "may reduce traffic for non-U.S.
+   websites that publish news for a U.S. audience." **Memeburn is a South African site targeting US
+   readers — the exact profile Google said would lose.** This is structural, not fixable by topic choice.
+2. **November 2026 core update (Nov 10–24, visible ~Nov 13)** — Barry Adams: "Discover seems to have
+   been impacted more than Search." Glenn Gabe's case studies: losers were scaled commodity content,
+   AI-scored text, templated "FAQ" blocks, and the "Mt. AI" pattern (surge then crash); winners fixed UX,
+   removed aggressive ads, had human-written content with interactive/multimedia. Memeburn's timeline
+   fits: viral spike Nov 13–18 (38–52K/day), then a slide to below the Nov 1–10 baseline by Dec 4–7.
+3. **Dec 4, 2026 — Discover "AI slop" eligibility gate** (Search Central Live Zurich slide, reported by
+   SEJ/SERoundtable): Discover is now "aligned to Search signals that precisely target AI slop". Pipeline:
+   Policy Compliance → Quality/EEAT → "Safe & Trusted" → Discover Eligible; a further image-quality branch
+   where small thumbnails lower CTR. Example cards flagged: misleading content, low-value templated pages,
+   generated product images. Framed as scaled low-value output, not AI authorship per se.
+
+**Why Memeburn is exposed (from this profile's own data):**
+- Volume/template: 11.6 posts/day, two writers at 5–8 articles/day each, a rigid 15-part structure
+  (TL;DR, glossary, 5-question FAQ, conclusion-verdict) on every piece — the "templated, scaled" pattern
+  the gate targets, regardless of whether a human wrote it.
+- Comparisons without original testing: the SOP requires saying "not tested" when there's no hands-on;
+  most comparisons are spec-sheet vs spec-sheet with heavy amzn.to links (353 in 90 days). Several 2026
+  core-update analyses list "comparison/review sites without original testing" and "low information
+  gain" among losers. (Note: these pieces earn via *Search* intent — "X vs Y" — not Discover, so they're
+  the most insulated content Memeburn has; the fix is adding information gain, not dropping them.)
+- Drive-by reactive picks: the brief has suggested FAA ground stops, media acquisitions, bank outages —
+  thin rewrites of multi-outlet stories outside Memeburn's demonstrated expertise. Under topic-by-topic
+  expertise scoring these actively dilute the beats where Memeburn is strong.
+- Industry context: Chartbeat puts Discover referrals to publishers at −34% YoY; Reuters Institute −29%
+  in the US. YouTube, X, Threads, People.com, CBS top US Discover (DiscoverSnoop, Nov 2026). Some of
+  the drop is the whole category shrinking.
+
+**What unaffected/recovering publishers have in common:** original reporting and hard news (The Times:
+Discover up a third YoY on "original reporting, serious news"); concentrated topic expertise; human-
+written, named-expert content; good page experience and no aggressive ads; large hero images
+(≥1,200 px, 16:9, `max-image-preview:large`); locally relevant for their home market.
+
+**Applied to the brief (now in the skill):** information gain required in every `angle`; drive-by
+off-beat picks and pure rewrites skipped; Discover headline policy (no curiosity gaps/exaggeration);
+depth over count; concentrate on phone where Memeburn's expertise reads; lean on Search-intent formats
+(comparisons, how-to/what-is from `informational_keywords`) as the Discover hedge.
+
+**Decisions only Logan can make (not changed here):**
+- Locality: Discover now structurally favors Memeburn for *South African* readers, not US. Options: (a)
+  accept the US-Discover loss and grow Search-intent traffic instead; (b) add an SA-relevant content
+  track to recapture SA Discover. Both conflict with or qualify the US-audience rule.
+- Volume: 5–8 articles/writer/day with a 15-part template is the scaled-content signature. Fewer,
+  deeper pieces (and loosening the mandatory FAQ/glossary blocks) is a process change, not a topic one.
+- Technical check: confirm `max-image-preview:large` and ≥1,200 px 16:9 og:images site-wide, and
+  review ad density — can't verify (memeburn.com blocks automated fetches).
+
+Sources: Google Discover core update (developers.google.com/search/blog/2026/02/discover-core-update);
+Google "Get on Discover" docs (developers.google.com/search/docs/appearance/google-discover); SEJ
+"Google brings Search AI-slop signals to Discover" (Dec 4, 2026); SERoundtable Dec 7 recap; Barry
+Adams, SEO for Journalism (Nov 30, 2026); Glenn Gabe, GSQi Nov 2026 core update case studies; Search
+Engine Land, Feb 2026 Discover update complete; Chartbeat network report (Dec 7, 2026); DiscoverSnoop US
+(Nov 2026); Rank Math Nov 2026 winners/losers.
+
 ## Angle playbook
 - Every sampled headline/opening is USD- and US-carrier-framed with zero rand/ZA framing anywhere in the
   90-day sample (e.g. "$899", "Android Auto", "US carriers", "T-Mobile's Un-Carrier Pledge") — strongly
@@ -222,3 +288,11 @@ drop for matched articles is real and consistent with the site-wide seasonal tro
    comparisons be allowed to score well on a device with no US availability?~~ **Resolved 2026-12-08:**
    Logan confirmed yes — US-relevance is waived for the comparison format specifically, chasing the proven
    traffic. See `knowledge/process/beats.md`'s "Audience note" exception and the skill's rubric update.
+5. **(2026-12-09, Discover)** Search Console's Discover report: on which date did Discover clicks fall —
+   around Nov 13 (November core update) or around Dec 4 (AI-slop gate)? This determines whether the fix
+   is mainly quality/templating or mainly the locality disadvantage.
+6. **(2026-12-09, Discover)** Locality: accept the US-Discover loss and grow Search-intent traffic, or add
+   an SA-relevant track to recapture SA Discover (where the Feb 2026 update now favors Memeburn)?
+7. **(2026-12-09, Discover)** Volume/template: is 5–8 articles/writer/day with the mandatory 15-part
+   structure negotiable? That output pattern is the "scaled, templated" signature the Dec 2026 gate
+   targets — a process decision, not something the brief can change.
