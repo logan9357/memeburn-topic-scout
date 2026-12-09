@@ -158,6 +158,20 @@ Apply this when scoring and writing picks:
   - **Don't suggest more picks than there are real angles.** The Dec 4 gate penalizes volume without
     value; a brief that pushes writers to fill 5–8 slots each with thin pieces makes the problem
     worse. 6–8 strong picks is the default now, 10 only when the day genuinely supports it.
+  - **Refresh picks (added 2026-12-09).** Candidates now carry `memeburn_older_similar`: Memeburn
+    pieces on the same subject older than the 3-day "already covered" window (up to 30 days). Google's
+    Discover docs say older pages surface when "still useful and relevant", and Logan observed Discover
+    resurfacing older content in early December. So when today's development lands on a subject
+    Memeburn already has a solid piece on, prefer suggesting a **substantive update of that article**
+    (new section, updated date/headline/image, the new facts) over a fresh thin follow-up — one
+    stronger URL beats two commodity ones under the gate. Keep the pick's `format` as the original
+    article's format, put the existing URL and what to add in `notes_for_writer`, and cite today's
+    new-development sources as usual (they must be in candidates). A refresh still needs a genuinely
+    new development — this is not a license to re-date old posts, which Google treats as deceptive.
+  - **Favorites (Dec 1, 2026).** Google merged Discover "Follow" and Search "Preferred Sources" into
+    Favorites; existing follows auto-convert, and Google says favorited sources get about 2x the
+    click-through. Nothing to do at topic level, but the profile flags an "Add to favorites" CTA as a
+    site-side task for Logan.
 
 ## Writing each pick
 - **working_title**: plain, specific, accurate; what a reader would search.

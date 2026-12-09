@@ -39,7 +39,7 @@ jobs:
       - name: Crawl and prepare candidates
         run: |
           python scripts/crawl_trends.py
-          python scripts/fetch_memeburn.py --days 7
+          python scripts/fetch_memeburn.py --days 30   # 3 days for "already covered", the rest for refresh candidates
           python scripts/track_outcomes.py
           python scripts/build_candidates.py
 

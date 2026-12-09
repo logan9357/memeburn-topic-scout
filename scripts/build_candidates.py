@@ -181,11 +181,13 @@ def main():
 
     mb = read_json(DATA / "memeburn" / "recent.json", {"posts": []})
     cov_cutoff = now - dt.timedelta(days=SETTINGS["memeburn"].get("coverage_lookback_days", 3))
-    mb_posts = [
-        {**p, "tokens": tokens(p["title"])}
-        for p in mb["posts"]
-        if (parse_date(p.get("date")) or now) >= cov_cutoff
-    ]
+    mb_posts, mb_older = [], []
+    for p in mb["posts"]:
+        rec = {**p, "tokens": tokens(p["title"])}
+        if (parse_date(p.get("date")) or now) >= cov_cutoff:
+            mb_posts.append(rec)
+        else:
+            mb_older.append(rec)
     past = recent_brief_topics(SETTINGS.get("dedupe_lookback_days", 3), args.date)
 
     candidates = []
@@ -196,6 +198,12 @@ def main():
         category, cat_hits = classify(text, hint)
         toks = set().union(*(i["_tokens"] for i in group))
         covered = [{"title": p["title"], "url": p["url"], "date": p["date"]} for p in mb_posts if similar(toks, p["tokens"], 0.2)]
+        # Older Memeburn pieces on the same subject: a refresh candidate, not a reason to skip.
+        # Matched on the head headline only, not the whole cluster's token union -- `similar` passes on any
+        # 4 shared tokens, and a big cluster shares 4 generic ones (apple/iphone/pro/2026) with almost any
+        # post. A refresh suggestion has to be the same subject, not just the same brand.
+        older = [{"title": p["title"], "url": p["url"], "date": p["date"]}
+                 for p in mb_older if similar(head["_tokens"], p["tokens"], 0.3)]
         before = [{"date": b["date"], "title": b["title"]} for b in past if similar(toks, b["tokens"], 0.2)]
         score, breakdown = score_cluster(group, category, covered, before, now)
         candidates.append(
@@ -206,6 +214,7 @@ def main():
                 "score_breakdown": breakdown,
                 "category_keyword_hits": cat_hits,
                 "memeburn_recent_similar": covered[:3],
+                "memeburn_older_similar": older[:3],
                 "suggested_in_recent_briefs": before[:3],
                 "source_count": len({i["source"] for i in group}),
                 "items": [

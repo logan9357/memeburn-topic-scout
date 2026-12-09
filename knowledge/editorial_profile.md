@@ -190,6 +190,25 @@ depth over count; concentrate on phone where Memeburn's expertise reads; lean on
   non-templated output by nature, and fewer picks when real angles are thin — see the skill's
   "Discover-safe picks".
 
+**Three co-factors Logan raised (2026-12-09), checked:**
+- **Favorites — confirmed.** Google announced Dec 1 that Favorites replaces Preferred Sources (Search)
+  and Follow (Discover); existing follows auto-convert, and Google reports ~2x click-through from
+  favorited sources but no guaranteed placement. If a meaningful share of Memeburn's Discover traffic
+  came via the "Following" tab, the consolidation could have shifted it right in the Dec 1–4 window.
+  Site-side action: make sure Memeburn has Google's "Add to favorites" link/button (older
+  "Preferred Sources" buttons must be re-worded) and promote it — the cheapest Discover lever left.
+- **Older content resurfacing — not confirmed as a December change.** No reporting found of a
+  systematic shift; Google's docs only say older pages can surface when "still useful and relevant",
+  and a Google paper (SDF, Aug 2026) describes actively *removing* stale stories. Treated as a
+  personalized/occasional effect — but it points at a real lever: substantive refreshes of strong
+  existing Memeburn articles can win Discover slots. The brief now suggests "refresh" picks when a new
+  development lands on a subject Memeburn covered in the last 30 days (`memeburn_older_similar` in
+  candidates; CI now fetches 30 days of Memeburn posts instead of 7).
+- **December core update — ruled out.** As of Dec 8 the Search Status Dashboard shows only the Nov 24
+  preannouncement; a Google spokesperson called the rollout "not imminent". It did not cause the Dec 4
+  drop. When it does start, expect more Discover volatility (Google: Discover uses many of the same
+  systems as Search).
+
 **Still open (and now the critical one):**
 - Volume/template: 5–8 articles/writer/day with the mandatory 15-part structure (TL;DR, glossary,
   5-question FAQ on every piece) is the exact signature the Dec 4 gate filters. With the root cause

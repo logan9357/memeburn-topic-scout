@@ -24,7 +24,7 @@ Start-Transcript -Path $logFile
 
 try {
     & $venvPython scripts\crawl_trends.py
-    & $venvPython scripts\fetch_memeburn.py --days 7
+    & $venvPython scripts\fetch_memeburn.py --days 30
     & $venvPython scripts\track_outcomes.py
     & $venvPython scripts\build_candidates.py
 
