@@ -3,7 +3,7 @@
 _Last confirmed: 2026-11-02, via interview with Logan. Source for the writing/sourcing/image rules: internal "AI news writing" SOP spreadsheet (shared by Logan)._
 
 ## Ideas
-- Primary source: the Memeburn Topic Scout morning brief (crawl + candidates), which should surface up to **10 topics/day** — a slight surplus over daily writing capacity so there's room to choose.
+- Primary source: the Memeburn Topic Scout morning brief (crawl + candidates), which should surface **8 topics/day** (up to 10 on a strong day) — matching the 8-article/day output set on 2026-12-09, with a small surplus on good days so there's room to choose.
 - **Logan** has final say on which topics get written. Nothing gets written on spec — see Assignment below.
 
 ## Assignment
@@ -13,7 +13,7 @@ _Last confirmed: 2026-11-02, via interview with Logan. Source for the writing/so
 - ~~Logan reviews and assigns via Slack. Before any writing starts, the writer sends an outline to Logan
   for approval (title, main keyword, slug, angle, 2 new angles vs. existing coverage, estimated word
   count). Writing only begins after outline approval.~~ *(as confirmed 2026-11-02; superseded above)*
-- Daily capacity: **Huy** and **Duy** each write **5–8 articles/day**, covering all four beats interchangeably.
+- Daily output: **8 articles/day for the team** (about 4 each for **Huy** and **Duy**), covering all four beats interchangeably — set by Logan on 2026-12-09 after the Discover review, down from 5–8 each. The point is depth per piece, not throughput.
 - Category cap: **AI News** and **Crypto News** are capped at **5 published articles/week** combined (team-wide, not per writer).
 - Priority: **phone comparison** pieces currently get the most resourcing — they're the best traffic driver.
 - Workday starts **08:00 GMT+7**.

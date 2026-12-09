@@ -22,8 +22,9 @@ This list is a lens for spotting good candidates early, not a source of facts �
 **Confirmed 2026-11-13**: near-term items from this list also go into the brief's `upcoming` field (date, event, one-line prep idea) so they show as a dedicated "📅 Upcoming events" section in the Slack post — separate from ranked topics and from `watchlist` — giving writers a heads-up to start prepping before there's a ranked pick for it. **Keep this to max 2-4 genuinely hot, high-interest items** (Logan: don't let it get noisy for writers) — not every item on the list above; most of these stay off `upcoming` entirely until they're actually close and hot. See `config/brief_schema.md` and the skill's "Annual calendar hooks" section.
 
 ## Capacity
-- Each writer can produce **5–8 articles/day**. With 2 writers (Huy, Duy), team daily capacity is **10–16 articles/day**.
-- The morning brief should suggest **~10 topics/day** (`topics_per_brief` in `config/settings.yaml`, confirmed by Logan 2026-11-13) — workflow.md's number, not the old 16 target; every brief actually produced so far has landed in the 8–10 range and that's correct, not a shortfall.
+- **Updated 2026-12-09 (confirmed by Logan, after the Discover review): team output is now 8 articles/day** — about 4 per writer — down from the earlier 5–8 each (10–16/day). Fewer, deeper pieces is the deliberate response to the Dec 4 Discover "AI slop" gate, which filters scaled, templated output.
+- The morning brief should suggest **8 topics/day** (`topics_per_brief` in `config/settings.yaml`), going up to 10 only on a day with that many genuinely strong angles. Padding to a number is now actively harmful, not just wasteful.
+- ~~Each writer can produce 5–8 articles/day; team capacity 10–16/day; brief ~10/day (confirmed 2026-11-13).~~ *(superseded above)*
 - Working hours start at **08:00 GMT+7** (note: this is the writers' local time, not Memeburn's SA/ZA editorial timezone — useful for timing when the Slack brief should land to be seen at the start of the day).
 - Bylines: **Vincee Cole** and **Marko Nguyen** are Huy's and Duy's actual publishing names (confirmed by Logan 2026-11-13, exact pairing — which name is Huy vs. Duy — still to confirm) — together they account for 83% of all output in the 90-day archive.
 

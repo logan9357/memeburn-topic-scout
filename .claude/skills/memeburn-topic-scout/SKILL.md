@@ -130,7 +130,8 @@ Apply this when scoring and writing picks:
   `angle` names a concrete addition (original test/data, price tracking, a comparison nobody has, a
   named source). A pick whose angle is "cover it faster/clearer" caps at ~5.
 - **Prefer depth over count on quiet days.** 6–8 picks with real angles beat 10 with 3 rewrites padded
-  in. The brief target is ~10, not a quota — Logan confirmed 8–10 is fine.
+  in. The brief target is 8 (Logan, 2026-12-09: the team now publishes 8 articles/day), not a quota
+  — 6–7 strong picks on a thin day is correct, 10 only when the day genuinely has that many.
 - **Topic-level expertise**: concentrate volume where Memeburn already has depth (phone, and
   specifically phone comparisons/updates). That's where Discover reads expertise; scattered one-offs
   dilute it.
@@ -157,7 +158,8 @@ Apply this when scoring and writing picks:
     add something the others don't have.
   - **Don't suggest more picks than there are real angles.** The Dec 4 gate penalizes volume without
     value; a brief that pushes writers to fill 5–8 slots each with thin pieces makes the problem
-    worse. 6–8 strong picks is the default now, 10 only when the day genuinely supports it.
+    worse. 8 strong picks is the target now (matching the team's 8 articles/day), 10 only when the
+    day genuinely supports it, and fewer is fine when it doesn't.
   - **Refresh picks (added 2026-12-09).** Candidates now carry `memeburn_older_similar`: Memeburn
     pieces on the same subject older than the 3-day "already covered" window (up to 30 days). Google's
     Discover docs say older pages surface when "still useful and relevant", and Logan observed Discover

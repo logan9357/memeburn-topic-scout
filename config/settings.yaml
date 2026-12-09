@@ -1,7 +1,7 @@
 # Global settings for the Memeburn topic scout
 timezone: Africa/Johannesburg        # all "today" dates are SAST
 brief_language: en                   # language of the Slack brief: en | vi
-topics_per_brief: 10                 # confirmed by Logan 2026-11-13: workflow.md's "~10/day" is current, not the old 16 target — matches every brief actually produced so far
+topics_per_brief: 8                  # Logan 2026-12-09: team output cut to 8 articles/day (from 10-16) after the Discover AI-slop review; the brief matches that, up to 10 only on a genuinely strong day
 max_candidates: 60                   # how many pre-scored clusters Claude gets to review
 freshness_hours: 48                  # ignore items older than this
 

@@ -22,14 +22,15 @@ rendered page — flagged again under Open questions._
   are what actually gets chosen; tech and crypto get suggested plenty but rarely picked up.
 
 ## Production workflow (from `knowledge/process/workflow.md`, confirmed 2026-11-02 interview; updated 2026-11-13)
-- **Ideas**: the Topic Scout morning brief is the primary idea source, **~10 topics/day** — confirmed
-  2026-11-13 as the current number (not the old `topics_per_brief: 16` target); `config/settings.yaml`
+- **Ideas**: the Topic Scout morning brief is the primary idea source, **8 topics/day** since 2026-12-09
+  (up to 10 on a strong day; was ~10 from 2026-11-13, 16 before that); `config/settings.yaml`
   and `beats.md` have been updated to match. Every brief actually produced so far landed at 8–10 topics,
   which is correct, not a shortfall.
 - **Assignment**: Logan reviews via Slack. **Confirmed 2026-11-13: the outline-approval step (writer
   sends Logan an outline before writing starts) is no longer happening day-to-day** — the current flow is
   simply posting the ranked brief to Slack and Huy/Duy self-selecting what fits their day.
-- **Capacity**: Huy and Duy each write 5–8 articles/day, any beat. AI News + Crypto News combined are
+- **Capacity**: **8 articles/day for the team** (~4 each for Huy and Duy) since 2026-12-09, any beat —
+  cut from 5–8 each after the Discover review. AI News + Crypto News combined are
   capped at 5 published articles/week team-wide — consistent with crypto's and (to a lesser extent) ai's
   lower publish counts despite steady suggestion volume.
 - **Editing**: Logan is the sole editor, approving both outline and final draft. 15-part per-piece
@@ -209,11 +210,14 @@ depth over count; concentrate on phone where Memeburn's expertise reads; lean on
   drop. When it does start, expect more Discover volatility (Google: Discover uses many of the same
   systems as Search).
 
-**Still open (and now the critical one):**
-- Volume/template: 5–8 articles/writer/day with the mandatory 15-part structure (TL;DR, glossary,
-  5-question FAQ on every piece) is the exact signature the Dec 4 gate filters. With the root cause
-  confirmed as that gate, this is the single biggest lever left, and it's a production-process decision
-  — the brief can cut thin picks, but it can't un-template what gets written.
+**Volume — decided (Logan, 2026-12-09): 8 articles/day for the team**, down from 10–16. The brief now
+targets 8 picks (`topics_per_brief: 8`), 10 only on a genuinely strong day.
+
+**Still open:**
+- Template: the mandatory 15-part structure (TL;DR, glossary, 5-question FAQ on every piece) is the
+  other half of the "scaled, templated" signature the Dec 4 gate filters. Lower volume helps; identical
+  scaffolding on every article still reads as a template. Whether the FAQ/glossary blocks can become
+  optional is a production decision the brief can't make.
 - Technical check: confirm `max-image-preview:large` and ≥1,200 px 16:9 og:images site-wide, and
   review ad density — can't verify (memeburn.com blocks automated fetches).
 
@@ -320,7 +324,6 @@ Engine Land, Feb 2026 Discover update complete; Chartbeat network report (Dec 7,
    the AI-slop eligibility gate, not the November core update.
 6. ~~Locality: accept the US-Discover loss or add an SA track?~~ **Resolved 2026-12-09: stay on US
    Discover, no SA track.** Locality headwind accepted; originality/expertise must carry.
-7. **(2026-12-09, Discover — now the critical one)** Volume/template: is 5–8 articles/writer/day with
-   the mandatory 15-part structure negotiable? With the Dec 4 gate confirmed as root cause, this
-   "scaled, templated" output signature is the biggest remaining lever — a process decision the brief
-   can't make on its own.
+7. ~~Volume: is 5–8 articles/writer/day negotiable?~~ **Resolved 2026-12-09: 8 articles/day for the
+   team.** Still open: the mandatory 15-part template on every piece — can the FAQ/glossary blocks
+   become optional so articles stop sharing identical scaffolding?
