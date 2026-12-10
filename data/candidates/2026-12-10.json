@@ -1,0 +1,3473 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T13:22:24.847853+00:00",
+  "crawl_errors": [
+    {
+      "source": "Lindy",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Lindy%22+AI+agent+when:7d&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
+      "category": "ai",
+      "prescore": 74.0,
+      "score_breakdown": {
+        "source_diversity": 50,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Jensen Huang Is Back, and Nvidia Won $952 Billion in a Day. Here Are 5 Problems His Return Doesn’t Touch",
+          "url": "https://memeburn.com/jensen-huang-reinstated-nvidia-ceo/",
+          "date": "2026-11-25T06:13:04+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 6,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings (Robert Armstrong/Financial Times)",
+          "url": "https://www.techmeme.com/261210/p7#a261210p7",
+          "published": "2026-12-10T07:05:02+00:00",
+          "summary": "Robert Armstrong / Financial Times : Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing rather than Huang's return, as gains faded during congressional hearings — Nvidia's share price fall shows how easy it is to pierce the image of the indispensable CEO — Jensen Huang was known, briefly, as the trillion-dollar man.",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Just how shady is Trump’s Nvidia stock?",
+          "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+          "published": "2026-12-09T21:00:00+00:00",
+          "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a […]",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "published": "2026-12-09T21:48:56+00:00",
+          "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Schrödinger's CEO: why Jensen Huang’s claims about being both an all-seeing genius and bumbling idiot is bad news for Nvidia",
+          "url": "https://www.techradar.com/computing/gpu/schrodingers-ceo-why-jensen-huangs-claims-about-being-both-an-all-seeing-genius-and-bumbling-idiot-is-bad-news-for-nvidia",
+          "published": "2026-12-09T23:30:00+00:00",
+          "summary": "Jensen Huang is about to learn that when mainstream shows like the Daily Show are making fun of you, it’s time to hang up the leather coat.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Nvidia's CEO Agrees to $1 Salary, Down From Usual $30M in Cash and Stock - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUZlUGRURHNGd3J0M1lPY3FTaFZDYUhraEVyZWtiaXUxVV95NEZCZmpPV3Vyb2lUTGN1bWZ3SVdncGpzRU51VEpnNi1NN2VwYlFLdDdLUFRrX2VVZWcyWmhVSjBSaGd5dDdkbXNrVURVQ1RqZ2U4Yl9CdnJBalJtZmV5dFpnRnhHdzduUmRLMGpNUnZIWEVmY3lrWQ?oc=5",
+          "published": "2026-12-09T23:36:40+00:00",
+          "summary": "Nvidia's CEO Agrees to $1 Salary, Down From Usual $30M in Cash and Stock PCMag",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Nvidia cuts Jensen Huang’s salary to $1 and warns of ‘material’ export-control fines",
+          "url": "https://www.coindesk.com/markets/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-usd1-and-warns-of-material-export-control-fines",
+          "published": "2026-12-10T11:17:50+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c01",
+      "informational_keywords": {
+        "how_to": [
+          "nvidia how to pronounce",
+          "nvidia how to roll back driver",
+          "nvidia how to clear shader cache",
+          "nvidia how to update drivers",
+          "nvidia how to turn on dlss 5",
+          "nvidia how to turn on fps counter"
+        ],
+        "what_is": [
+          "what is nvidia 10q",
+          "what is nvidia stock",
+          "what is nvidia stock price today",
+          "what is nvidia trading at",
+          "what is nvidia trading at today"
+        ]
+      }
+    },
+    {
+      "title": "The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals",
+      "category": "phone",
+      "prescore": 64.6,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "huawei",
+          "vivo",
+          "oneplus",
+          "smartphone",
+          "smartwatch"
+        ],
+        "tech": [
+          "apple",
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "The first Wide Fold of 2026 has finally left China, bringing better camera hardware than rivals",
+          "url": "https://www.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/",
+          "published": "2026-12-10T12:30:12+00:00",
+          "summary": "It might be over six months late to global markets, but it still beats Apple and Samsung when it comes to camera zoom.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Huawei is bringing yet another glorious iPad Air alternative to a global audience",
+          "url": "https://www.phonearena.com/news/huawei-matepad-air-z-ipad-air-alternative-global-launch_id185468",
+          "published": "2026-12-10T12:32:26+00:00",
+          "summary": "Unveiled in China a few months ago, the 12-inch Huawei MatePad Air Z is getting a long overdue expansion to global markets with a premium design and excellent specs in tow.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Huawei MatePad Air Z and a book-shaped Wi-Fi 7 router head global",
+          "url": "https://www.gizmochina.com/2026/12/10/huawei-matepad-air-z-wifi-mesh-x2-pro-global/",
+          "published": "2026-12-10T12:30:08+00:00",
+          "summary": "Huawei has brought the MatePad Air Z tablet and the WiFi Mesh X2 Pro router to global markets at its “Widen the Wow” event in Istanbul. The tablet first arrived in China in September, while the router, which Huawei sells as the Router X2 Pro at home, debuted there in October, and both are now […] The post Huawei MatePad Air Z and a book-shaped Wi-Fi 7 router head global appeared first on Gizmochin",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Huawei Watch Air goes global with a 6.9mm Body, joined by New Earbuds",
+          "url": "https://www.gizmochina.com/2026/12/10/huawei-watch-air-global-freebuds-7-freeclip-2/",
+          "published": "2026-12-10T12:30:06+00:00",
+          "summary": "Huawei has used its “Widen the Wow” event in Istanbul to bring a fresh batch of wearables and earbuds to global markets. The headline is the Watch Air, the slimmest smartwatch the company has ever made, which launched in China last month. It is joined by a white Watch Ultimate 2 and new versions of […] The post Huawei Watch Air goes global with a 6.9mm Body, joined by New Earbuds appeared first on",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Not a smartphone, OnePlus latest global launch is a mid-range tablet",
+          "url": "https://www.gizmochina.com/2026/12/09/not-a-smartphone-oneplus-latest-global-launch-is-a-mid-range-tablet/",
+          "published": "2026-12-09T15:52:53+00:00",
+          "summary": "While there’s still no word on a launch for the OnePlus 16 outside China, the company has brought a new tablet to India instead. The OnePlus Pad Go 2r is now official, with a larger display and battery than its predecessor, although some of its other specifications take a step back. OnePlus Pad Go 2r […] The post Not a smartphone, OnePlus latest global launch is a mid-range tablet appeared first o",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Vivo X500 Ultra bags major certification for global launch",
+          "url": "https://www.gizmochina.com/2026/12/09/vivo-x500-ultra-eec-certification-global-launch/",
+          "published": "2026-12-09T06:52:53+00:00",
+          "summary": "Vivo’s global X500 Ultra has cleared another regulatory hurdle ahead of its expected launch outside China. We earlier covered IMEI database listings that linked the model number V2660 to an international version of the camera flagship. The same model number has now shown up on the EEC certification database, which suggests the Eurasian market could […] The post Vivo X500 Ultra bags major certifica",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "The 6.9mm Huawei Watch Air is thinner than the Google Fitbit Air, and I want one",
+          "url": "https://www.techradar.com/health-fitness/smartwatches/why-cant-apple-make-this-the-6-9mm-huawei-watch-air-is-even-thinner-than-the-google-fitbit-air-and-i-cant-help-but-want-one",
+          "published": "2026-12-10T12:30:00+00:00",
+          "summary": "The Huawei Watch Air is one of the coolest new smartwatch innovations I've seen this year.",
+          "signal": {}
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "category": "ai",
+      "prescore": 54.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 9.5,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 569,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/",
+          "published": "2026-12-09T14:59:58+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 569,
+            "hn_comments": 185
+          }
+        },
+        {
+          "source": "The Decoder",
+          "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+          "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+          "published": "2026-12-10T12:46:43+00:00",
+          "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared",
+          "signal": {}
+        }
+      ],
+      "id": "c03",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say",
+          "ai how to make money",
+          "ai how to say it better",
+          "ai how to decorate my room"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is airplane mode",
+          "what is airline chicken"
+        ]
+      }
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "category": "ai",
+      "prescore": 53.5,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "published": "2026-12-09T19:00:00+00:00",
+          "summary": "Anthropic is also releasing a curated page of public artifacts.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Claude’s new Explore page lets you find artifacts others have built",
+          "url": "https://www.androidauthority.com/claude-explore-page-artifacts-3744948/",
+          "published": "2026-12-10T10:18:33+00:00",
+          "summary": "You can also share artifacts you've built.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+          "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+          "published": "2026-12-09T19:15:40+00:00",
+          "summary": "Anthropic today introduced Explore, a new page for finding tools other people have made with Claude. The idea is to help teams reuse useful dashboards, calculators, and task trackers instead of building the same thing twice. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c04",
+      "informational_keywords": {
+        "how_to": [
+          "claude how to use",
+          "claude how to pronounce",
+          "claude how to see token usage",
+          "claude how to build an agent",
+          "claude how to use skills"
+        ],
+        "what_is": [
+          "what is claude ai",
+          "what is claude duet",
+          "what is claude cowork",
+          "what is claude code",
+          "what is claude explore"
+        ]
+      }
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "category": "ai",
+      "prescore": 49.7,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gemini",
+          "claude",
+          "anthropic",
+          "agent",
+          "agents"
+        ],
+        "tech": [
+          "google",
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-07",
+          "title": "NSA pushes to restrict AI-powered cryptography research after Google, OpenAI, Anthropic freeze"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Apple could be building an App Store just for AI agents"
+        }
+      ],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "published": "2026-12-09T17:50:19+00:00",
+          "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google Messages adds Instinct as another AI assistant you can text in the US",
+          "url": "https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107/",
+          "published": "2026-12-10T12:46:40+00:00",
+          "summary": "Powered by RCS for Business, the personal AI agent requires no separate app downloads, with a global rollout planned next.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "AI agent traffic surged 77% on checkout pages during Black Friday",
+          "url": "https://www.techradar.com/pro/ai-agents-grew-nearly-twice-as-fast-as-human-shoppers-on-black-friday-surging-77-on-checkout-pages-with-metas-muse-driving-nearly-half-of-agent-cart-activity",
+          "published": "2026-12-10T10:48:51+00:00",
+          "summary": "AI agents outpaced human shoppers on Black Friday, with Meta's Muse and Anthropic's Claude accounting for substantial automated checkout activity.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+          "published": "2026-12-09T17:59:47+00:00",
+          "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder .",
+          "signal": {}
+        }
+      ],
+      "id": "c05",
+      "informational_keywords": {
+        "how_to": [
+          "agent how to pronounce",
+          "agent how to create",
+          "agent how to become",
+          "agent how to spell",
+          "agent how to build",
+          "ai agent how to build"
+        ],
+        "what_is": [
+          "what is agentic ai",
+          "what is agent orange",
+          "what is agentic",
+          "what is agent harness",
+          "what is agentic ai mean",
+          "what is agentic commerce"
+        ]
+      }
+    },
+    {
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "category": "phone",
+      "prescore": 49.6,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "samsung",
+          "galaxy",
+          "xiaomi",
+          "huawei",
+          "smartphone",
+          "foldable",
+          "airpods"
+        ],
+        "tech": [
+          "apple",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-07",
+          "title": "Apple Watch SE 3 vs Series 12: which should you buy this holiday season?"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "8 iPhone Duo apps that finally use that foldable screen right"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "iPhone Duo's durability problems are now Samsung's favorite punchline"
+        }
+      ],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "You might be able to get an iPhone Duo for the holidays after all",
+          "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+          "published": "2026-12-09T20:21:26+00:00",
+          "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "The Huawei Pura X Max goes global: the Galaxy Z Fold 8 and the iPhone Duo should feel the heat",
+          "url": "https://www.phonearena.com/news/the-huawei-pura-x-max-goes-global_id185478",
+          "published": "2026-12-10T12:33:39+00:00",
+          "summary": "Technically, this was the first wide foldable, it materialized months before Apple's and Samsung's.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Huawei FreeBuds 7 go global to take on Apple's AirPods",
+          "url": "https://www.phonearena.com/news/huawei-freebuds-7-launch-globally_id185476",
+          "published": "2026-12-10T12:30:59+00:00",
+          "summary": "Today's global launch event brings more than a new foldable phone to the scene.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Samsung's mid-range Galaxy A series is incredibly outselling Apple's iPhone 17 and iPhone 18 rosters",
+          "url": "https://www.phonearena.com/news/global-best-selling-smartphone-families-samsung-galaxy-a-series-apple-iphone-17-iphone-18_id185444",
+          "published": "2026-12-09T10:43:07+00:00",
+          "summary": "Believe it or not, the world's best-selling smartphone family in Q3 2026 was not composed of either high-end iPhones or Samsung Galaxy flagships.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Samsung is getting into the holiday spirit... by savagely mocking the iPhone Duo yet again",
+          "url": "https://www.phonearena.com/news/samsung-new-galaxy-z-fold-8-ads-savagely-mocking-iphone-duo-yet-again_id185443",
+          "published": "2026-12-09T08:06:08+00:00",
+          "summary": "The world's top foldable vendor is taking another couple of jabs at the iPhone Duo's widely reported durability issues.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Huawei Pura X Max goes global: The wide foldable finally leaves China",
+          "url": "https://www.gizmochina.com/2026/12/10/huawei-pura-x-max-global-launch/",
+          "published": "2026-12-10T12:30:02+00:00",
+          "summary": "Huawei has officially taken the Pura X Max global at its “Widen the Wow” event in Istanbul, ending the phone’s run as a China-only product. The wide foldable first launched in China in April, where it stood out for its passport-like shape and its Kirin 9030 Pro chip, and it now heads to buyers in […] The post Huawei Pura X Max goes global: The wide foldable finally leaves China appeared first on G",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Apple sold fewer iPhones, but revenue climbed 17%",
+          "url": "https://www.gizmochina.com/2026/12/10/apple-sold-fewer-iphones-but-revenue-climbed-17-percent/",
+          "published": "2026-12-10T12:02:00+00:00",
+          "summary": "Apple's iPhone revenue jumped 17% year over year in Q3 2026 despite a 1% decline in shipments, driven by higher selling prices and strong demand. The post Apple sold fewer iPhones, but revenue climbed 17% appeared first on Gizmochina .",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Xiaomi 18 global version has a smaller battery, and we’re not surprised",
+          "url": "https://www.gizmochina.com/2026/12/10/xiaomi-18-global-version-has-a-smaller-battery-and-were-not-surprised/",
+          "published": "2026-12-10T02:36:23+00:00",
+          "summary": "Xiaomi has confirmed a 7,250mAh battery for the Xiaomi 18 in China. You may get a much smaller one if you buy the phone elsewhere. Tipster Kacper Skrzypek says the Xiaomi 18 will carry a 6,120mAh battery outside China, which means you would lose about 16% of the capacity offered on the Chinese model. The […] The post Xiaomi 18 global version has a smaller battery, and we’re not surprised appeared ",
+          "signal": {}
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "iphone duo how to split screen",
+          "iphone duo how to get it",
+          "iphone duo how to use",
+          "iphone duo how to buy",
+          "iphone duo how to clean inner screen",
+          "iphone duo how to unlock"
+        ],
+        "what_is": [
+          "what is iphone duo made of",
+          "what is iphone duo price",
+          "what is iphone duo good for",
+          "what is iphone duo release date",
+          "what is iphone dual screen made of"
+        ]
+      }
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "category": "ai",
+      "prescore": 47.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 4.5,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 267,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "published": "2026-12-10T02:39:35+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 267,
+            "hn_comments": 157
+          }
+        },
+        {
+          "source": "The Decoder",
+          "title": "Meta brings the foundation model approach behind modern AI to brain research",
+          "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+          "published": "2026-12-10T08:32:45+00:00",
+          "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-wo",
+          "signal": {}
+        }
+      ],
+      "id": "c07",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say",
+          "ai how to make money",
+          "ai how to say it better",
+          "ai how to decorate my room"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is airplane mode",
+          "what is airline chicken"
+        ]
+      }
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "category": "tech",
+      "prescore": 45.4,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "ios"
+        ],
+        "ai": [
+          "chatgpt",
+          "gemini"
+        ],
+        "tech": [
+          "apple",
+          "google",
+          "whatsapp",
+          "instagram",
+          "tiktok",
+          "youtube"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-08",
+          "title": "Best Post-Black-Friday Tech Deals Still Live This Week"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Next Year's iPhone Pro May Switch Back to Titanium, Leak Suggests"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Xiaomi 18 vs. Google Pixel 11 Pro: full comparison"
+        }
+      ],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "published": "2026-12-09T17:47:47+00:00",
+          "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more",
+          "url": "https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/",
+          "published": "2026-12-09T16:30:50+00:00",
+          "summary": "Google has updated its video support on YouTube, now offering support for 3D videos shot by iPhone and Apple Vision Pro. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad",
+          "url": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
+          "published": "2026-12-09T16:22:23+00:00",
+          "summary": "After announcing the App Store Awards winners last week, Apple today has revealed the most downloaded apps and games of the year in the United States. In a shocking turn of events, this year’s top free iPhone app is ChatGPT. Head below for a closer look at all the lists. 9to5Mac is sponsored by Sony : Score Sony’s INZONE H6 Headphones for over 20% off. These offer 360 Spatial Sound support, a deta",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Turn NASA’s stunning Roman images into your own Vision Pro Environments",
+          "url": "https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27/",
+          "published": "2026-12-09T12:00:00+00:00",
+          "summary": "Earlier this week, we shared NASA’s beautiful new Roman telescope images as wallpapers for iPhone, iPad, and Mac . Apple Vision Pro owners have another great use for them: creating your own Environments in visionOS 27. I’ve been trying this with the new images, and it works incredibly well. Here’s how to bring a little more of the universe into your Vision Pro. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "iOS 27 makes a great change to Apple Pay on iPhone",
+          "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+          "published": "2026-12-09T01:21:21+00:00",
+          "summary": "Apple has redesigned the Apple Pay checkout flow in iOS 27 for apps and websites. The changes make it easier to switch between different payment cards and see key details about the order you’re placing. 9to5Mac is sponsored by Sony : Score Sony’s INZONE noise-canceling earbuds for 38% off . These deliver immersive 360 Spatial Sound, active noise canceling, low-latency wireless connectivity, and mu",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Download NASA’s beautiful new Roman telescope wallpapers for your Apple devices",
+          "url": "https://9to5mac.com/2026/12/08/nasa-roman-wallpapers-iphone-ipad-mac/",
+          "published": "2026-12-08T21:58:08+00:00",
+          "summary": "NASA’s newest space telescope delivered never-before-seen images of the universe this week. The best way to celebrate this human achievement is downloading these images as wallpapers for your iPhone, iPad, and Mac. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
+          "url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
+          "published": "2026-12-08T21:42:07+00:00",
+          "summary": "iOS 27 includes many new features powered by the next generation of Apple Intelligence. Here are 20+ new Apple Intelligence features in iOS 27. more…",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Apple seems to be planning a radical iPhone redesign unlike anything on the market",
+          "url": "https://www.phonearena.com/news/apple-planning-radical-iphone-redesign-unlike-anything-on-the-market_id185454",
+          "published": "2026-12-09T14:51:08+00:00",
+          "summary": "Apple's plans for the upcoming iPhone 20 Pro might have been ruined but the company still has great ambitions for the future of its flagship phones.",
+          "signal": {}
+        }
+      ],
+      "id": "c08",
+      "informational_keywords": {
+        "how_to": [
+          "apple how to share location",
+          "apple how to download and install macos",
+          "apple how to clear app cache",
+          "apple how to screenshot",
+          "apple how to cancel subscription",
+          "apple how to screen record"
+        ],
+        "what_is": [
+          "what is apple pay",
+          "what is apple cider",
+          "what is apple cash",
+          "what is apple one",
+          "what is apple cider vinegar good for",
+          "what is apple home view"
+        ]
+      }
+    },
+    {
+      "title": "Saturn (STRN) trending on CoinGecko (-41.4% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Saturn (STRN) trending on CoinGecko (-41.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/saturn",
+          "published": "2026-12-10T13:22:08.723250+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": -41.44490734908096,
+            "market_cap_rank": 767
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Starknet (STRK) trending on CoinGecko (+0.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/starknet",
+          "published": "2026-12-10T13:22:08.723285+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": 0.5434989850747514,
+            "market_cap_rank": 109
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Pudgy Penguins (PENGU) trending on CoinGecko (-0.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/pudgy-penguins",
+          "published": "2026-12-10T13:22:08.723298+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": -0.1411256474926261,
+            "market_cap_rank": 140
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (-2.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-10T13:22:08.723309+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": -2.8179460385252493,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Lighter (LIT) trending on CoinGecko (+8.6% 24h)",
+          "url": "https://www.coingecko.com/en/coins/lighter",
+          "published": "2026-12-10T13:22:08.723319+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": 8.621738071590666,
+            "market_cap_rank": 95
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Extended (XTEN) trending on CoinGecko (+18.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/extended-2",
+          "published": "2026-12-10T13:22:08.723328+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": 18.679322942053805,
+            "market_cap_rank": 385
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Venice Token (VVV) trending on CoinGecko (+13.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/venice-token",
+          "published": "2026-12-10T13:22:08.723337+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 13.788693716955972,
+            "market_cap_rank": 54
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "UMA (UMA) trending on CoinGecko (+50.2% 24h)",
+          "url": "https://www.coingecko.com/en/coins/uma",
+          "published": "2026-12-10T13:22:08.723345+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 50.15381398678398,
+            "market_cap_rank": 564
+          }
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
+      "category": "tech",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "crypto": [
+          "eth"
+        ],
+        "tech": [
+          "google",
+          "tesla",
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a \"nine-figure sum\" to form new division Black Forest Labs Robotics (Joel Khalili/Wired)",
+          "url": "https://www.techmeme.com/261210/p21#a261210p21",
+          "published": "2026-12-10T13:20:01+00:00",
+          "summary": "Joel Khalili / Wired : German AI developer Black Forest Labs acquires Swiss robotics startup Mimic for a “nine-figure sum” to form new division Black Forest Labs Robotics — Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots …",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+          "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+          "published": "2026-12-10T11:58:48+00:00",
+          "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robo",
+          "signal": {}
+        }
+      ],
+      "id": "c10",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "what is copy startup config running config",
+          "what is meant by mimic"
+        ]
+      }
+    },
+    {
+      "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
+      "category": "tech",
+      "prescore": 44.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation (Jagmeet Singh/TechCrunch)",
+          "url": "https://www.techmeme.com/261210/p20#a261210p20",
+          "published": "2026-12-10T13:10:01+00:00",
+          "summary": "Jagmeet Singh / TechCrunch : Conduct, founded by ex-Palantir execs to use AI to map and analyze legacy enterprise software architectures, raised $100M led by Iconiq at a $1.35B valuation — Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software …",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "published": "2026-12-10T13:00:00+00:00",
+          "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+          "signal": {}
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "category": "phone",
+      "prescore": 44.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+          "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+          "published": "2026-12-09T21:43:58+00:00",
+          "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Oura’s patent dispute that got Ultrahuman’s Ring Air banned in the US just lost its teeth",
+          "url": "https://www.androidauthority.com/ultrahuman-victory-against-oura-patent-claim-3745096/",
+          "published": "2026-12-10T12:40:00+00:00",
+          "summary": "While it does not unban the Ultrahuman Ring Air, things seem positive for the brand now.",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "HUAWEI launches open-ear FreeBuds 7 with ANC and a 200-meter range",
+      "category": "phone",
+      "prescore": 44.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ],
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "HUAWEI launches open-ear FreeBuds 7 with ANC and a 200-meter range",
+          "url": "https://www.androidauthority.com/huawei-freebuds-7-anc-open-ear-launch-3743476/",
+          "published": "2026-12-10T12:30:05+00:00",
+          "summary": "HUAWEI says the earbuds use AI to adapt to background noise thousands of times every second.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Edifier launches Lolli Spark earbuds with 50dB ANC, NearLink connectivity & AI translation",
+          "url": "https://www.gizmochina.com/2026/12/09/edifier-lolli-spark-earbuds-nearlink-launched-specs-price/",
+          "published": "2026-12-09T21:26:40+00:00",
+          "summary": "Edifier has launched its latest wireless earbuds, the Lolli Spark, in China. It is the first pair of in-ear earbuds from a third-party brand to feature NearLink connectivity alongside conventional Bluetooth. The earbuds are priced at 379 yuan ($56) and are available for purchase through JD.com. Edifier Lolli Spark Specifications Under the hood, the Lolli […] The post Edifier launches Lolli Spark e",
+          "signal": {}
+        }
+      ],
+      "id": "c13",
+      "informational_keywords": {
+        "how_to": [
+          "huawei how to pronounce",
+          "huawei how to buy in usa",
+          "huawei how to say",
+          "huawei how to buy",
+          "huawei how to connect earbuds",
+          "huawei how to download apps"
+        ],
+        "what_is": [
+          "what is huawei hicar",
+          "what is huawei phone",
+          "what is huawei known for",
+          "what is huawei flagship phone",
+          "what is huawei operating system"
+        ]
+      }
+    },
+    {
+      "title": "Tacit Labs, which aims to enable autonomous \"zero-person biotech\" drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z (Morgan Chittum/Fortune)",
+      "category": "ai",
+      "prescore": 44.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agents"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Tacit Labs, which aims to enable autonomous \"zero-person biotech\" drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z (Morgan Chittum/Fortune)",
+          "url": "https://www.techmeme.com/261210/p19#a261210p19",
+          "published": "2026-12-10T12:20:01+00:00",
+          "summary": "Morgan Chittum / Fortune : Tacit Labs, which aims to enable autonomous “zero-person biotech” drug development pipelines using AI agents, raised a $48M Series A led by Sequoia and a16z — Morgan Chittum here. Grandiose claims are a specialty of Silicon Valley. The funding pitches in my inbox typically go something like: “Revolutionary.",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "published": "2026-12-09T22:19:32+00:00",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "signal": {}
+        }
+      ],
+      "id": "c14"
+    },
+    {
+      "title": "Apple’s 11-inch iPad Air M4 (256GB, 5G) gets a $150 discount",
+      "category": "tech",
+      "prescore": 44.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple",
+          "amazon",
+          "5g"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Apple’s 11-inch iPad Air M4 (256GB, 5G) gets a $150 discount",
+          "url": "https://www.androidauthority.com/ipad-air-m4-11-inch-256gb-cellular-deal-3744711/",
+          "published": "2026-12-09T16:43:53+00:00",
+          "summary": "The 11-inch iPad Air M4 with 256GB and 5G is down to $849 on Amazon, its lowest price since June.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "The 11-inch iPad Air (M4) is selling fast at $150 off, dropping below $600",
+          "url": "https://www.phonearena.com/news/ipad-air-m4-11-inch-amazon-deal-150-off_id185470",
+          "published": "2026-12-10T11:36:28+00:00",
+          "summary": "Act quickly and save while the offer lasts!",
+          "signal": {}
+        }
+      ],
+      "id": "c15",
+      "informational_keywords": {
+        "how_to": [
+          "apple how to share location",
+          "apple how to download and install macos",
+          "apple how to clear app cache",
+          "apple how to screenshot",
+          "apple how to cancel subscription",
+          "apple how to screen record"
+        ],
+        "what_is": [
+          "what is apple pay",
+          "what is apple cider",
+          "what is apple cash",
+          "what is apple one",
+          "what is apple cider vinegar good for",
+          "what is apple home view"
+        ]
+      }
+    },
+    {
+      "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
+      "category": "ai",
+      "prescore": 43.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "deepseek"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut (Reuters)",
+          "url": "https://www.techmeme.com/261210/p9#a261210p9",
+          "published": "2026-12-10T09:55:02+00:00",
+          "summary": "Reuters : Sources: DeepSeek is targeting a $250B valuation for its upcoming Shanghai IPO, aiming to file documents by February 6, 2027, ahead of a mid-2027 debut — Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing …",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+          "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-10T10:26:36+00:00",
+          "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
+          "signal": {}
+        }
+      ],
+      "id": "c16"
+    },
+    {
+      "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
+      "category": "ai",
+      "prescore": 43.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them (Anthropic)",
+          "url": "https://www.techmeme.com/261210/p8#a261210p8",
+          "published": "2026-12-10T07:30:02+00:00",
+          "summary": "Anthropic : Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't reliably remove them — Authors — Affiliations — Not published yet. — DOI … TL;DR — We find several lines of evidence …",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+          "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+          "published": "2026-12-10T09:27:12+00:00",
+          "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying pr",
+          "signal": {}
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "Partners of T-Mobile, AT&T and Verizon can't wait for SpaceX to become the fourth telco",
+      "category": "tech",
+      "prescore": 42.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Partners of T-Mobile, AT&T and Verizon can't wait for SpaceX to become the fourth telco",
+          "url": "https://www.phonearena.com/news/partners-of-t-mobile-at-t-and-verizon-cant-wait-for-spacex-to-become-the-fourth-telco_id185471",
+          "published": "2026-12-10T09:13:18+00:00",
+          "summary": "Oh yeah, a lot of money in that Starlink Mobile project.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "SpaceX: AT&T, T-Mobile, Verizon Formed a 'Cartel' to Stop Starlink Mobile - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS20yYXVBSnNCSXpsVGsybjhuOTkzaFpWRWl3dFAwZ0IwVzJ0US16SnA5VmFMTnNzX0xMQ19QZ1NraVFDRWNoRzZQT0ZuRlJpbGdNTFRvTEp1cnVOMzZVZHhYczRzckdsZGJOUExWQzRFcHJPTG96d0tvNmZTNmRSNVNGX2gtdXJjVk13TWRkaXhreVNYOGU5UUR3?oc=5",
+          "published": "2026-12-09T16:10:25+00:00",
+          "summary": "SpaceX: AT&T, T-Mobile, Verizon Formed a 'Cartel' to Stop Starlink Mobile PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c18",
+      "informational_keywords": {
+        "how_to": [
+          "spacex how to invest",
+          "spacex how to buy stock",
+          "spacex how to get a job",
+          "spacex how to join",
+          "spacex how to buy",
+          "spacex how to buy ipo"
+        ],
+        "what_is": [
+          "what is spacex trading at today",
+          "what is spacex stock at",
+          "what is spacex stock today",
+          "what is spacex trading at",
+          "what is spacex ticker symbol"
+        ]
+      }
+    },
+    {
+      "title": "ChatGPT Dots may soon make phone calls for you, and OpenAI is already testing it",
+      "category": "ai",
+      "prescore": 42.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "ai": [
+          "openai",
+          "chatgpt"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "ChatGPT Dots may soon make phone calls for you, and OpenAI is already testing it",
+          "url": "https://www.androidauthority.com/chatgpt-calls-on-your-behal-3744968/",
+          "published": "2026-12-10T08:13:27+00:00",
+          "summary": "The test is already underway with a small group of users.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
+          "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
+          "published": "2026-12-09T23:52:58+00:00",
+          "summary": "For some people, making a phone call is the last thing they want to do with their iPhone. ChatGPT’s latest feature being tested will be a gift for both the perpetually busy and the phone call-averse crowd. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c19"
+    },
+    {
+      "title": "US data center construction spending topped $100 billion in October 2026",
+      "category": "ai",
+      "prescore": 39.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "US data center construction spending topped $100 billion in October 2026",
+          "url": "https://www.techradar.com/pro/us-data-center-construction-spending-topped-usd100-billion-in-october-2026",
+          "published": "2026-12-09T20:30:00+00:00",
+          "summary": "US data center construction spending exceeded $105 billion annually in October 2026, driving nonresidential growth as manufacturing and residential construction recorded mixed performances.",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+          "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+          "published": "2026-12-10T02:23:51+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Apple Maps expands Look Around and Flyover to more locations worldwide",
+      "category": "ai",
+      "prescore": 38.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Apple Maps expands Look Around and Flyover to more locations worldwide",
+          "url": "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide/",
+          "published": "2026-12-10T00:32:53+00:00",
+          "summary": "Over the past few weeks, Apple has significantly expanded the coverage of two tentpole Apple Maps features, bringing Look Around and Flyover to dozens of new locations across multiple countries. Here are the details. more…",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Nothing Ear (note) launches with a recording case and the Essential AI app",
+          "url": "https://www.gizmochina.com/2026/12/08/nothing-ear-note-launches-essential-ai-app/",
+          "published": "2026-12-08T17:14:21+00:00",
+          "summary": "Nothing has spent the past few weeks teasing the Ear (note), the AI-focused gadget it promised for December 8. The wait is over, as the company has officially launched the earbuds together with Essential, its AI-powered app for turning recorded conversations into notes and tasks. Here is a closer look at what the Ear (note) […] The post Nothing Ear (note) launches with a recording case and the Ess",
+          "signal": {}
+        }
+      ],
+      "id": "c21"
+    },
+    {
+      "title": "Nothing Phone (3) gets AirDrop support through Quick Share - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 38.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "nothing phone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Nothing Phone (3) gets AirDrop support through Quick Share - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOelRRTkwxWXRfYWp3Wjd0cE9GSFNpZVVpQkV1TG9GdHIxU2lfMEZNbnFhU1JsazVPSTJzOHduNjlzYzhWdGZ1RkRWZWtUVE4xOW5PWU5uM2J3cWp0WWtrbVAtdmpDOEQ1ZTA5RXNYUnhHMXdKZ3kwbmN2OHI5WU40cWxDYWFNZ1h1c2VLRDRuZ0hSMlNQQjh4SVdTbUXSAZgBQVVfeXFMUG9uTVNQNGtYQ2lJS2JaRHpaMURCVDlwYk9ySDk0V0hQRVB4ZFZyNUJIdTRQNjF5R3hpcG9ZMHBhVHdyREJ6cTF3ZVhDRjl1UjAwNFZ6anN5M29nWldsbjFLX3I5VE83RkpoRXhFa2pJY2YwWDYzYndza3I3THNESlhPb19vd2ZhaU9hY3AyWE04VWU5bWxESU0?oc=5",
+          "published": "2026-12-10T00:02:02+00:00",
+          "summary": "Nothing Phone (3) gets AirDrop support through Quick Share - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "A year later, the Nothing Phone (3) is finally getting a promised software update",
+          "url": "https://www.phonearena.com/news/a-year-later-the-nothing-phone-3-is-finally-getting-a-promised-software-update_id185459",
+          "published": "2026-12-09T19:44:28+00:00",
+          "summary": "It took a year of exploration for Nothing to bring AirDrop support to its flagship phone.",
+          "signal": {}
+        }
+      ],
+      "id": "c22",
+      "informational_keywords": {
+        "how_to": [
+          "nothing phone 3 how to use glyph",
+          "nothing phone 3 how to turn off",
+          "nothing phone 3 how to restart",
+          "nothing phone 3 to",
+          "nothing phone 3 to buy",
+          "nothing phone 3 glyph toys"
+        ],
+        "what_is": [
+          "what is nothing phone 3",
+          "what is nothing phone 3a",
+          "what is nothing phone 3a pro",
+          "what is nothing phone 3a lite",
+          "what is nothing phone 3a community edition",
+          "what is nothing phone 3 price"
+        ]
+      }
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "category": "ai",
+      "prescore": 38.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "published": "2026-12-09T20:53:13+00:00",
+          "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+          "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+          "published": "2026-12-09T23:21:50+00:00",
+          "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
+          "signal": {}
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "Apple takes its $2 billion EU fine to court",
+      "category": "tech",
+      "prescore": 37.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple",
+          "spotify"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Apple takes its $2 billion EU fine to court",
+          "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+          "published": "2026-12-09T22:30:07+00:00",
+          "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple says EU stretched antitrust law ‘beyond breaking point’ in $2B Spotify case",
+          "url": "https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case/",
+          "published": "2026-12-09T13:03:51+00:00",
+          "summary": "Apple was fined $2 billion back in 2024 for what the EU described as “abusive” App Store rules after Spotify filed an antitrust complaint. In its appeal against the award, Apple has today told the court that the ruling “stretched the law beyond breaking point.” The €1.84B ($2B) sum demanded by the EU was controversial because it took the actual calculated penalty of €40 million and then added a fu",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet",
+      "category": "phone",
+      "prescore": 37.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "smartphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Samsung’s new P7 Wanderer SSD sticks to your phone like a MagSafe wallet",
+          "url": "https://www.androidauthority.com/samsung-p7-wanderer-ssd-3744746/",
+          "published": "2026-12-09T19:26:04+00:00",
+          "summary": "Samsung solves mobile filmmakers’ storage headaches with the magnetic P7 Wanderer.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Samsung launches P7 Wanderer portable SSD with 4,000MB/s speeds, USB4 & up to 4TB storage",
+          "url": "https://www.gizmochina.com/2026/12/09/samsung-p7-wanderer-portable-ssd-launched-specs-price/",
+          "published": "2026-12-09T22:18:03+00:00",
+          "summary": "Samsung just announced the P7 Wanderer, a new portable SSD. The main pitch is pretty straightforward: it has a magnetic ring built into the chassis so you can snap it directly onto the back of a compatible smartphone. It is designed specifically for people who record a lot of high-resolution video on their phones and […] The post Samsung launches P7 Wanderer portable SSD with 4,000MB/s speeds, USB",
+          "signal": {}
+        }
+      ],
+      "id": "c25",
+      "informational_keywords": {
+        "how_to": [
+          "samsung how to screenshot",
+          "samsung how to take a screenshot",
+          "samsung how to split screen",
+          "samsung how to screen record",
+          "samsung how to block spam calls",
+          "samsung how to check battery health"
+        ],
+        "what_is": [
+          "what is samsung pass",
+          "what is samsung tv plus",
+          "what is samsung dex",
+          "what is samsung semantic core",
+          "what is samsung smart switch",
+          "what is samsung wallet"
+        ]
+      }
+    },
+    {
+      "title": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers - GSMArena.com news - GSMArena.com",
+      "category": "tech",
+      "prescore": 37.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spotify"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRlJhLVJDQ09HUl9hYkM0X3FDVEIyWHRPUFJiU2x2T2hQTnRuT0NaU3VFdVNVZS1YdUg4RG5TcnFnRFp0VTNkZnYtVGZKT0p2a1k1M3RQRXhkM2twOUsxUEhIUy1VVEVMVW5reld6aFF6U2o5eHAtdnY3SzItMEh0V1lxWlpnN0ZqdnZTOFNFWjhNblVzVGVmaDcxaUltcjQ5N2FabVUzMUhYNzF4eTZpVFRFbHDSAbABQVVfeXFMTmlqWmR2aEFpb3E4Q3hQLXB4dWJXMEJ3MFNlVmpRWEZ2eDVKNlZrN0N5VzgtQjM2NW0wUnFzcV9rdmdiUXdYUml1ZGdHUkJycXpIWlpXVFM0eFNtREI2RTJpcU9GZU53N0xJbjFSQ0lEN1VjUGZjWklfODRlNEJCTXJNMEtXbjhjdlhHUDgwNGZUd1o0WFpwWGJIVklZNFZ6MlhYbWFNX2ZRZ0JQTElRNkg?oc=5",
+          "published": "2026-12-09T22:07:02+00:00",
+          "summary": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Spotify Audiobooks+ now gives unlimited listening time for 10,000 titles",
+          "url": "https://9to5mac.com/2026/12/09/spotify-audiobooks-now-gives-unlimited-listening-time-for-10000-titles/",
+          "published": "2026-12-09T14:47:09+00:00",
+          "summary": "Spotify audiobooks fans in the US, UK, Canada, Australia, and New Zealand can now get unlimited listening time for a selection of 10,000 titles … more…",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "T-Mobile rumored to launch two-tier Yearly Upgrade program on December 10",
+      "category": "phone",
+      "prescore": 37.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.2
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "T-Mobile rumored to launch two-tier Yearly Upgrade program on December 10",
+          "url": "https://www.androidauthority.com/t-mobile-yearly-upgrade-add-on-3744649/",
+          "published": "2026-12-09T16:15:06+00:00",
+          "summary": "T-Mobile’s Yearly Upgrade may return as a paid add-on for T-Mix plans.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "T-Mobile reportedly updating postpaid plans to make up for a shortcoming",
+          "url": "https://www.phonearena.com/news/t-mobile-t-mix-yearly-upgrade-add-on_id185460",
+          "published": "2026-12-09T22:08:52+00:00",
+          "summary": "T-Mobile is expected to announce a paid add-on for yearly upgrades.",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - GSMArena.com news - GSMArena.com",
+      "category": "tech",
+      "prescore": 37.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ],
+        "tech": [
+          "xbox",
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVU9EOU40OFZEYlFEb0RtcUFlSG5GQTBCTWhaeHhJdFFrd3Z6YU1nRk9WMGlCa0g3azZrSnYtY2V0NVFOTUtlUjAyMEFrdWwyR0hiVjdlZVFCVEJYbjktZUZfSmlremQxc2lvMl9wSUEyNG8yRjB6cEIwRnR5cVJzVzZrc1l4MDcxNTZuWVp4NjBLX01ZcGE5cUVaSdIBlwFBVV95cUxOUXU5aEFoeDdVeUlJeEo1TjZKaXZxbGlGQl8tcTlQOHFaTUJqaHU0ZEJmT2IyR2hxOWlGS3pxbk9NUVZNaERBUmdYLVJhSVk3Y3k4S04tcExXVnJrNGE1NVlvN0QxRkVDTGwwZzNVZUw3d19Db2tiTmM5U2VSZkdEcDNrdmVTYjRxOVpWLUpTWnhoRm5qeHhF?oc=5",
+          "published": "2026-12-09T17:49:02+00:00",
+          "summary": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8taTNaNGlWRmx6b0VwUEJOcGlzNVJDN0FmdVIzWGZnU0hTUFZaeWtVaU9ZS25lSHRMVDBCOWg1bzV2ZGJORmU0T2JCRUR6aU9jNVp4dGdB?oc=5",
+          "published": "2026-12-09T21:52:55+00:00",
+          "summary": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "GTA VI is now playable on Samsung smart TVs without a console",
+          "url": "https://www.gizmochina.com/2026/12/09/gta-vi-playable-samsung-smart-tvs-without-console/",
+          "published": "2026-12-09T03:27:34+00:00",
+          "summary": "Just under three weeks after the launch of Grand Theft Auto VI on PS5 and Xbox Series X/S, the blockbuster is reaching a new kind of screen. Samsung has announced that players can now stream the game on its Smart TVs through the XBOX app inside its Gaming Hub, so no console or game download […] The post GTA VI is now playable on Samsung smart TVs without a console appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "category": "phone",
+      "prescore": 36.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 6.0,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 358,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android",
+          "ios"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid",
+          "published": "2026-12-10T04:39:10+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 358,
+            "hn_comments": 130
+          }
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+      "category": "crypto",
+      "prescore": 35.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 18.3
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+          "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+          "published": "2026-12-09T18:59:39+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+          "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-09T19:05:45+00:00",
+          "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+          "signal": {}
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "jamie dimon",
+      "category": "tech",
+      "prescore": 35.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0.5,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 100,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Google Trends US",
+          "title": "jamie dimon",
+          "url": "https://www.americanbanker.com/news/big-banks-vow-unconstrained-spending-on-cybersecurity",
+          "published": "2026-12-10T12:50:00+00:00",
+          "summary": "Big banks vow ‘unconstrained’ spending on cybersecurity",
+          "signal": {
+            "trends_traffic": 100
+          }
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Microsoft seems to think an AI dystopia could be nearer than you imagine",
+      "category": "tech",
+      "prescore": 35.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 20.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "microsoft"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Microsoft seems to think an AI dystopia could be nearer than you imagine",
+          "url": "https://www.techradar.com/ai-platforms-assistants/ai-is-slipping-beyond-our-control-microsoft-hits-the-ai-panic-button-and-says-agents-are-collaborating-in-neuralese-a-language-humans-dont-understand",
+          "published": "2026-12-09T17:17:30+00:00",
+          "summary": "'Ubare wube uball duboomed?' If AI learns to speak its own language behind our backs — yes, we quite possibly are.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Microsoft: AI Is 'Veering Off Course,' Has Developed Its Own Language - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV1ZtemNiZldNam9FSVpWczNvY0t4SWJqZ05Ob21jc0hNZEtiRXAwazFlM1lNOXV2ZXprRms5dEJUQ2lsMDhYRlk0YmJrdkhYWV9ndVl3TUVpSWJ5LXEtNkxHTGV5TzAyQVlNZzJoVVlPUmYxYVU0U05aR1J0X3gzUW01a0w5VVhEdDlqVHRuQkJ4Q1pZZU1jT2J3RUV2Zw?oc=5",
+          "published": "2026-12-09T14:54:23+00:00",
+          "summary": "Microsoft: AI Is 'Veering Off Course,' Has Developed Its Own Language PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "category": "phone",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.6,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 96,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Apple tests locking iPhone apps over missed device payments",
+          "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+          "published": "2026-12-10T10:00:28+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 96,
+            "hn_comments": 61
+          }
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Supply chain report claims there will be four iPhone Pro models next year",
+      "category": "phone",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Supply chain report claims there will be four iPhone Pro models next year",
+          "url": "https://9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year/",
+          "published": "2026-12-10T13:06:02+00:00",
+          "summary": "A new supply chain report claims that there will be four iPhone Pro models next year, with both existing and new form factors. We’re expecting to see the launch of one or more 20th anniversary iPhones next year, taking us closer to the company’s long-term vision of “a single slab of glass” – but one key question hasn’t yet been answered … more…",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Samsung might be prioritizing form over function for the Galaxy Z Fold 9",
+      "category": "phone",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Samsung might be prioritizing form over function for the Galaxy Z Fold 9",
+          "url": "https://www.phonearena.com/news/samsung-prioritizing-form-over-function-for-galaxy-z-fold-9_id185475",
+          "published": "2026-12-10T13:07:28+00:00",
+          "summary": "The Samsung Galaxy Z Fold 9's biggest upgrade might just be its looks.",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "Anthropic CEO approved 'illegal' access to copyrighted books, says lawsuit",
+      "category": "ai",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Anthropic CEO approved 'illegal' access to copyrighted books, says lawsuit",
+          "url": "https://www.techradar.com/ai-platforms-assistants/anthropics-usd1-5-trillion-empire-is-built-on-piracy-lawsuit-claims-publishers-say-ceo-dario-amodei-approved-torrenting-on-millions-of-copyrighted-books",
+          "published": "2026-12-10T13:08:43+00:00",
+          "summary": "Multiple AI copyright lawsuits are currently in progress, and there's a major development in one of the biggest.",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Slash 50% Off This Editors' Choice-Winning Amazon Smart Display - PCMag",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.1
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Slash 50% Off This Editors' Choice-Winning Amazon Smart Display - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1JPN19JS2JiNk0wQWd0S2FWc0FwU2hnc1AtLTB6WGluWlRpcG8zNHVyRGp4ZjZvS2JuSGcyMF8wd1JkaGRtX1E3UFIwZFYtcVhtaFBoN09Xckk4TEhXa1Z2OFlRS0FpSXhGYzdMcUU2VDBUNm5uZ1luSFFFMWpRUUlaS3d2enlNUWJ4SkVWZklvZWFiaUZCdWE2ZlU?oc=5",
+          "published": "2026-12-10T13:14:40+00:00",
+          "summary": "Slash 50% Off This Editors' Choice-Winning Amazon Smart Display PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "Uber launches EV charging features to get more drivers to go electric",
+      "category": "tech",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "ev"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Uber launches EV charging features to get more drivers to go electric",
+          "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+          "published": "2026-12-10T13:00:00+00:00",
+          "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei",
+          "foldable"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDZlZjdLNEU4WDRTdG1PUnpnVzI1dGFmUDkyMzdpaUZHbUhFdVItTi1oY0labGltV2FUUjZZTUE3OWw3dVRKcC12S0poX0VITFBqT2lia01yYW9BZHJJdFViZmszbl9ZZXdxR3dzRDNwNG5SaEtJajhtSENTY3N5WUV6dTg0MzlqYnBJdENHS1pRbUJzVVMxM3FWZS0tMW0tTUxDRzF5LVNXZ3BkbUHSAaoBQVVfeXFMTXZ3bkI0MzRQTF96OWNqZ25LSmRTWHhaSDY1bFUtRWpoUFZFZ2JydWhxYXJqdzBEdVRKYjVOWFRnVWFnNzYwNDNuVEpIdE5vRjdhb29oaUpzeWpwT25nSDBsWE5pcFhuVkJXOXc4NnNNdXpWUWtaMTNNWlp0NTRiNFQ3MzB3QUIxWFlxNVVVWGhSeGJySDlkTEtPdEttNXZBX3RRTV90U2ZyZ1E?oc=5",
+          "published": "2026-12-10T12:30:03+00:00",
+          "summary": "Huawei Pura X Max wide foldable makes its global debut - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Huawei Pura X Max review - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcUNSclR4c0tEQms4MTJ6NzdTWUJ1dm9NVDU4NDRiTnhsTGh2QWYxMUg1Z1V6dFMwVHhhLUxnRnp2UlFIc3hvaV83QVdpWXp5TTNaUzNqOHM1WnpfWTY1cGJ0WHZJS0ZneWc?oc=5",
+          "published": "2026-12-10T13:00:03+00:00",
+          "summary": "Huawei Pura X Max review GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "SmartGym 8.2 rolls out with a completely redesigned Year in Review",
+      "category": "phone",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "SmartGym 8.2 rolls out with a completely redesigned Year in Review",
+          "url": "https://9to5mac.com/2026/12/10/smartgym-8-2-rolls-out-with-a-completely-redesigned-year-in-review/",
+          "published": "2026-12-10T13:01:32+00:00",
+          "summary": "My favorite workout tracking app, SmartGym , has offered a Year in Review feature for a while. With today’s update, it introduces a new experience featuring 18 chapters covering everything from training habits and strength gains to personalized suggestions for 2027. Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "Kodak revives analogue microfilm to protect archives from cyber attacks",
+      "category": "tech",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Kodak revives analogue microfilm to protect archives from cyber attacks",
+          "url": "https://www.techradar.com/tech/kodak-says-its-bringing-back-microfilm-100-year-old-tech-returns-to-protect-archives-from-cyber-attacks-and-should-last-500-years",
+          "published": "2026-12-10T12:55:23+00:00",
+          "summary": "Kodak has announced that it's getting back into microfilm production to help companies and governments with \"cyber attack-proof archiving\".",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "SpaceX dismisses AT&T's arguments about Starlink spectrum plans as 'unserious'",
+      "category": "tech",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "SpaceX dismisses AT&T's arguments about Starlink spectrum plans as 'unserious'",
+          "url": "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling",
+          "published": "2026-12-10T12:55:08+00:00",
+          "summary": "SpaceX has submitted a strongly worded response to AT&T's concerns about its plans for some 800 MHz spectrum.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Starlink is pulling 1,000 satellites back to Earth to comply with new safety requirements",
+          "url": "https://www.techradar.com/pro/starlink-is-pulling-1-000-satellites-back-to-earth-to-comply-with-new-safety-requirements",
+          "published": "2026-12-10T00:20:00+00:00",
+          "summary": "SpaceX plans to deorbit 1,000 Starlink satellites under stricter communication requirements amid continuing concerns about orbital safety and atmospheric pollution.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "'Don’t break the internet' — Proton urges EU to leave VPNs out of Piracy Watch List",
+      "category": "tech",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "'Don’t break the internet' — Proton urges EU to leave VPNs out of Piracy Watch List",
+          "url": "https://www.techradar.com/vpn/vpn-privacy-security/dont-break-the-internet-proton-urges-eu-to-leave-vpns-out-of-piracy-watch-list",
+          "published": "2026-12-10T12:52:29+00:00",
+          "summary": "Proton warns EU lawmakers that adding VPNs to its 2027 Counterfeit and Piracy Watch List risks turning football blocks into internet censorship, knocking legitimate websites offline on the way.",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "Samsung Galaxy S27 Rumors: Here's Everything We Expect to See - PCMag",
+      "category": "phone",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Samsung Galaxy S27 Rumors: Here's Everything We Expect to See - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmlEVmt4bWF0WW5GMjJsR3FjR1FOV01kcV9BbTBmcGlSNUhDNHpHZlN3ZlpaNEZrQVBRQm9NamtmaGhfVkNuNWJoZlY1dElHWnlHLXZyN01sX1Vyb3puQ0luM3prSTkwOVlQbXRFblE3M0V5N1VNdFlPUWljdWxld2pEc1pRLXpaNmF3ZkZIQQ?oc=5",
+          "published": "2026-12-10T13:00:23+00:00",
+          "summary": "Samsung Galaxy S27 Rumors: Here's Everything We Expect to See PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "OnePlus’ next phone has the coolest case you can buy, literally",
+      "category": "phone",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "OnePlus’ next phone has the coolest case you can buy, literally",
+          "url": "https://www.androidauthority.com/oneplus-turbo-7-pro-cooling-fan-case-3745085/",
+          "published": "2026-12-10T12:44:39+00:00",
+          "summary": "It looks like a conventional case for the most part, and shouldn't bulk up your pocket.",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+      "category": "crypto",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "World Liberty Cut $112 Million of Debt in a Pool Its Other Lenders Couldn’t Leave",
+          "url": "https://memeburn.com/world-liberty-dolomite-usd1-pool/",
+          "date": "2026-12-02T14:16:47+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+          "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-10T12:49:50+00:00",
+          "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery.",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "Pixel’s Car Crash Detection could soon send emergency texts over satellite when calls fail",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Pixel’s Car Crash Detection could soon send emergency texts over satellite when calls fail",
+          "url": "https://www.androidauthority.com/pixel-car-crash-detection-satellite-sms-apk-teardown-3745113/",
+          "published": "2026-12-10T12:28:38+00:00",
+          "summary": "It might not even ask you to manually align your phone to connect to a satellite.",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "smartphone"
+        ],
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
+          "url": "https://9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors/",
+          "published": "2026-12-10T12:31:00+00:00",
+          "summary": "A new report says Amazon is planning to release a range of mobile devices based around Alexa, with a senior executive hinting that one of them may be a phone. This follows a report earlier in the year about an Amazon project to develop an AI-centric phone despite the infamous flop of the Fire Phone … more…",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "At 41% off, the Sony WH-1000XM4C with a replaceable battery now deliver top-tier sound for under $179",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "At 41% off, the Sony WH-1000XM4C with a replaceable battery now deliver top-tier sound for under $179",
+          "url": "https://www.phonearena.com/news/sony-wh-1000xm4c-amazon-deal_id185482",
+          "published": "2026-12-10T12:33:52+00:00",
+          "summary": "The cans are a true bargain at their current price, so don't hesitate and save now!",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "The Huawei Watch Air is here: health monitoring, excellent battery life, and a darn good sense of style",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei",
+          "smartwatch"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Huawei Watch Air Leaks at 6.9mm Thick. Its Five-Day Battery Is the Easier Claim to Believe",
+          "url": "https://memeburn.com/huawei-watch-air-leaks-at-6-9mm-thick/",
+          "date": "2026-11-21T05:23:16+00:00"
+        },
+        {
+          "title": "Huawei Watch Air Leaks: A 6.9mm Titanium Watch With Five-Day Battery",
+          "url": "https://memeburn.com/huawei-watch-air-leak/",
+          "date": "2026-11-19T14:25:55+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "The Huawei Watch Air is here: health monitoring, excellent battery life, and a darn good sense of style",
+          "url": "https://www.phonearena.com/news/huawei-watch-air-health-monitoring-excellent-battery-life-and-darn-good-sense-of-style_id185485",
+          "published": "2026-12-10T12:32:00+00:00",
+          "summary": "Huawei Watch Air is Huawei's slimmest smartwatch but it excels in performance and battery life.",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "You would never guess what Huawei’s new book-shaped gadget does, and how much tech it packs?",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "You would never guess what Huawei’s new book-shaped gadget does, and how much tech it packs?",
+          "url": "https://www.phonearena.com/news/you-would-never-guess-what-huawei-new-book-shaped-gadget-does_id185480",
+          "published": "2026-12-10T12:31:14+00:00",
+          "summary": "Huawei has launched its stylish Mesh X2 Pro Wi-Fi 7 router globally.",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "Quadron Brings GPMS Early Warnings to Public Safety Teams - PCMag Middle East",
+      "category": "tech",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Quadron Brings GPMS Early Warnings to Public Safety Teams - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa1VVNHFBZnR5VkZqMDJna3N6a0tnTG81cmJKZk9KQnZVeWMweUhzcDE5eVVzVUNuS1IwZWVpUmtmZFZTM0FPclBXNFZWWEg1LXNKMzBTamdDM19WRGw4aG15NXFndEJ5WXZxTTI4TjdablNiT2pmQ3NQN3lqRHdPT01uMzJKd1RtYnZCZ2ZvUWVmdlNv?oc=5",
+          "published": "2026-12-10T12:39:05+00:00",
+          "summary": "Quadron Brings GPMS Early Warnings to Public Safety Teams PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "Google confirms Nest Doorbell ‘extreme temperature’ issue, but a fix is coming",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google confirms Nest Doorbell ‘extreme temperature’ issue, but a fix is coming",
+          "url": "https://www.androidauthority.com/google-nest-doorbell-extreme-temperature-fix-3745103/",
+          "published": "2026-12-10T12:26:08+00:00",
+          "summary": "It turns out the weather may not be to blame after all.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "These JBL headphones beat the Sony WH-1000XM6 in a kay area and are almost half off",
+      "category": "phone",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "These JBL headphones beat the Sony WH-1000XM6 in a kay area and are almost half off",
+          "url": "https://www.phonearena.com/news/jbl-live-780nc-nearly-half-off_id185483",
+          "published": "2026-12-10T12:17:13+00:00",
+          "summary": "Battery life on these headphones beats many pricier alternatives.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Unboxed a Ring Doorbell, a robot vacuum or a smart TV from Black Friday? Change these 4 settings before you use it",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Unboxed a Ring Doorbell, a robot vacuum or a smart TV from Black Friday? Change these 4 settings before you use it",
+          "url": "https://www.techradar.com/home/smart-home/change-these-4-smart-device-security-settings",
+          "published": "2026-12-10T12:16:52+00:00",
+          "summary": "Your shopping is done, Black Friday is over and your new smart home purchases have arrived. Here's how to make sure they don't ruin your life.",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "Bitcoin traders still have their seat belts on",
+      "category": "crypto",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin traders still have their seat belts on",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/10/bitcoin-traders-still-have-their-seat-belts-on",
+          "published": "2026-12-10T12:22:25+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c56",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to cash out",
+          "bitcoin how to make money",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at today",
+          "what is bitcoin mining",
+          "what is bitcoin worth today",
+          "what is bitcoin and how does it work",
+          "what is bitcoin worth"
+        ]
+      }
+    },
+    {
+      "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
+      "category": "crypto",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 20.9
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
+          "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+          "published": "2026-12-09T13:02:02+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+          "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-09T16:27:50+00:00",
+          "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+          "signal": {}
+        }
+      ],
+      "id": "c57",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to cash out",
+          "bitcoin how to make money",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at today",
+          "what is bitcoin mining",
+          "what is bitcoin worth today",
+          "what is bitcoin and how does it work",
+          "what is bitcoin worth"
+        ]
+      }
+    },
+    {
+      "title": "OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge (Jim Carlton/Wall Street Journal)",
+      "category": "ai",
+      "prescore": 34.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge (Jim Carlton/Wall Street Journal)",
+          "url": "https://www.techmeme.com/261210/p18#a261210p18",
+          "published": "2026-12-10T12:10:00+00:00",
+          "summary": "Jim Carlton / Wall Street Journal : OpenAI and Anthropic each commit $100M to anchor the $240M San Francisco Housing Catalyst Fund, aiming to boost construction, as the AI boom fuels a rent surge — OpenAI and newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "US bill targets anonymous access to foreign AI hacking tools",
+      "category": "ai",
+      "prescore": 34.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "US bill targets anonymous access to foreign AI hacking tools",
+          "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-10T12:06:40+00:00",
+          "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries.",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "US House Rep. Jamie Raskin says ShinyHunters' FBI breach in September compromised 100K+ people's data, including security clearance details for federal judges (Dustin Volz/New York Times)",
+      "category": "tech",
+      "prescore": 34.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "US House Rep. Jamie Raskin says ShinyHunters' FBI breach in September compromised 100K+ people's data, including security clearance details for federal judges (Dustin Volz/New York Times)",
+          "url": "https://www.techmeme.com/261210/p17#a261210p17",
+          "published": "2026-12-10T12:01:07+00:00",
+          "summary": "Dustin Volz / New York Times : US House Rep. Jamie Raskin says ShinyHunters' FBI breach in September compromised 100K+ people's data, including security clearance details for federal judges — Representative Jamie Raskin, the top Democrat on the House Judiciary Committee, accused the F.B.I. of exhibiting “extreme negligence” with its cybersecurity.",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}

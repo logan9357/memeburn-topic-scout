@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-09T10:01:59.550015+00:00",
-  "topics_suggested": 137,
-  "topics_published": 30,
+  "generated_at": "2026-12-10T13:22:24.707241+00:00",
+  "topics_suggested": 136,
+  "topics_published": 31,
   "by_category": {
-    "phone": {
-      "suggested": 79,
-      "published": 15,
-      "pickup_rate": 0.19,
-      "avg_pageviews": 195
-    },
-    "ai": {
-      "suggested": 24,
-      "published": 10,
-      "pickup_rate": 0.42,
-      "avg_pageviews": 131
-    },
     "tech": {
       "suggested": 20,
       "published": 2,
       "pickup_rate": 0.1,
       "avg_pageviews": 72
     },
+    "phone": {
+      "suggested": 79,
+      "published": 17,
+      "pickup_rate": 0.22,
+      "avg_pageviews": 174
+    },
+    "ai": {
+      "suggested": 23,
+      "published": 10,
+      "pickup_rate": 0.43,
+      "avg_pageviews": 142
+    },
     "crypto": {
       "suggested": 14,
-      "published": 3,
-      "pickup_rate": 0.21,
+      "published": 2,
+      "pickup_rate": 0.14,
       "avg_pageviews": 178
     }
   },
   "by_format": {
-    "comparison": {
-      "suggested": 13,
-      "published": 4,
-      "pickup_rate": 0.31,
-      "avg_pageviews": null
-    },
     "news": {
-      "suggested": 62,
-      "published": 16,
-      "pickup_rate": 0.26,
-      "avg_pageviews": 123
+      "suggested": 61,
+      "published": 17,
+      "pickup_rate": 0.28,
+      "avg_pageviews": 106
     },
     "explainer": {
-      "suggested": 52,
+      "suggested": 51,
       "published": 8,
-      "pickup_rate": 0.15,
-      "avg_pageviews": 199
+      "pickup_rate": 0.16,
+      "avg_pageviews": 310
     },
     "listicle": {
-      "suggested": 7,
+      "suggested": 8,
       "published": 2,
-      "pickup_rate": 0.29,
+      "pickup_rate": 0.25,
       "avg_pageviews": 217
+    },
+    "comparison": {
+      "suggested": 12,
+      "published": 4,
+      "pickup_rate": 0.33,
+      "avg_pageviews": null
     },
     "review-roundup": {
       "suggested": 2,
@@ -60,7 +60,7 @@
       "avg_pageviews": null
     },
     "how-to": {
-      "suggested": 1,
+      "suggested": 2,
       "published": 0,
       "pickup_rate": 0.0,
       "avg_pageviews": null
