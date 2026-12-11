@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-11",
+  "language": "en",
+  "summary": "Phone-led day: a surprising four-model iPhone Pro leak, Galaxy S27 storage leak, Google's Gemini glasses now on sale with iPhone support, and Huawei's global tablet push. Biggest non-phone stories are Anthropic pausing a model rollout and Meta banning rival AI agents from WhatsApp. Light on Google Trends demand signals today (all prescores come from outlet counts); Reddit crawl was blocked (1 source failure). Editorial profile is 28 days old: refresh with /learn-process soon.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c20"],
+      "working_title": "Apple reportedly plans four iPhone Pro models for the 20th anniversary: what the leak says and what it would mean",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Supply-chain report surfaced Dec 10; 9to5Mac ran two pieces, PhoneArena and PCMag followed within hours. Memeburn has no piece on the four-model claim (we only ran a titanium leak on Dec 8).",
+      "angle": "Lay out the claim model by model, flag clearly that it is a single supply-chain report, and add Memeburn's take on how a four-Pro lineup would change the buying decision versus the current Pro line.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "iPhone 20 Pro rumor: Apple reportedly plans four Pro models next year",
+        "Four iPhone Pro models in 2027? What the leak says and whether to wait",
+        "Apple's 20th-anniversary iPhone leak points to a bigger Pro lineup"
+      ],
+      "seo_keywords": ["iphone 20 pro", "iphone 20th anniversary", "iphone 19 pro leak", "four iphone pro models"],
+      "sources": [
+        {"title": "Supply chain report claims there will be four iPhone Pro models next year (9to5Mac)", "url": "https://9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year/"},
+        {"title": "New 'iPhone 20' leak raises a very big question about Apple's lineup (9to5Mac)", "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/"},
+        {"title": "The iPhone 19 Pro could save Apple from the embarrassment of a failed anniversary model (PhoneArena)", "url": "https://www.phonearena.com/news/the-iphone-19-pro-could-save-apple-from-the-embarrassment-of-a-failed-anniversary-model_id185498"}
+      ],
+      "notes_for_writer": "Label as a leak/rumor throughout. Only state form factors and details that the sources give. Link the Dec 8 titanium-leak piece if it was published."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c15"],
+      "working_title": "Google Intelligent Eyewear is on sale and works with iPhone: what you get and what you don't",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 77,
+      "why_now": "Engadget review ('the best vessel for Gemini yet') on Dec 10; Gizmochina reports the Gemini glasses are now on sale with iPhone support. Memeburn: nothing.",
+      "angle": "Buyer-focused explainer: which Gemini features work on iPhone versus Android, where to buy, and who should skip. Information gain: a feature-by-feature iPhone/Android check pulled from the review and retail listings.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Google's Gemini smart glasses are on sale: iPhone support, where to buy",
+        "Google Intelligent Eyewear review roundup: is it worth buying?",
+        "Gemini glasses on iPhone: what works and what doesn't"
+      ],
+      "seo_keywords": ["google intelligent eyewear", "google gemini glasses", "gemini glasses iphone", "google smart glasses price"],
+      "sources": [
+        {"title": "Google Intelligent Eyewear review: The best vessel for Gemini yet (Engadget)", "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"},
+        {"title": "Google's Gemini smart glasses go on sale with iPhone support (Gizmochina)", "url": "https://www.gizmochina.com/2026/12/11/google-intelligent-eyewear-iphone-support-on-sale/"}
+      ],
+      "notes_for_writer": "No price is in today's candidates: check Warby Parker / Gentle Monster listings before stating any price. Verify which features are limited on iPhone."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c19"],
+      "working_title": "Galaxy S27 base model may stay at 128GB: what the leaks say about storage and price",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "Roland Quandt's import-database tip (Dec 9, Gizmochina) says the base S27 ships with 128GB, and Ice Universe says no return of 128GB per GSMArena (Dec 10): the sources conflict, which is the story. Memeburn: nothing.",
+      "angle": "Untangle the conflicting leaks: who said what, how credible each tipster is, and what it means for choosing between base S27 and the current model. Information gain: side-by-side of the two claims.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Galaxy S27 storage leak: will the base model be stuck at 128GB?",
+        "Samsung Galaxy S27 base storage: two leaks, two answers",
+        "Should you wait for the Galaxy S27? What the storage leaks mean"
+      ],
+      "seo_keywords": ["galaxy s27 storage", "galaxy s27 128gb", "galaxy s27 price", "galaxy s27 leak"],
+      "sources": [
+        {"title": "Samsung may downgrade the Galaxy S27 to 128GB storage to avoid a price hike (Gizmochina)", "url": "https://www.gizmochina.com/2026/12/09/samsung-may-downgrade-the-galaxy-s27-to-128gb-storage-to-avoid-a-price-hike/"},
+        {"title": "Will the Galaxy S27 bring back 128GB storage? Ice Universe says no (GSMArena)", "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM1pCLUhCaG12RUxXTVoxdm9YOG9YYllrQUd3VVJKQzVYUWl5aXVGZmFpNFN0STBfOExldEgzNmRMS1N4Q3QyMWlmdkFlLS1SbnBJVkstZUZPd1hiVWpTR083RjFsb2txMlFiRFFpSFFxdDlyX1pmdHBtQXVmaHZ2U2dIV3hrOWVmRUlVdHA0blVVZ9IBjgFBVV95cUxQWU5BWTlXcGE2dXBwY0M3d0hTaWNqaFpINUwxZThhS3V5RnZESDd5YWVzd1lRaXhDeTVpanU0UHpZSUVmYXg5bnVjRS1zamRtdmZ6cXBTSm0zUEtYWWlwV3VjWXZfakJ5UXIxcWtxM0Rfd00zTWFZM0ZjdDJHTGpRUDZNTzh5blRWQmh3UzdB?oc=5"}
+      ],
+      "notes_for_writer": "Leak only: the GSMArena link is a Google News redirect, so open it to confirm Ice Universe's exact wording before quoting. Don't state S27 pricing; no source gives one."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c04"],
+      "working_title": "Huawei MatePad Air Z vs iPad Air: the 12-inch alternative goes global",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 67,
+      "why_now": "Huawei launched the MatePad Air Z globally at its Istanbul event on Dec 10; PhoneArena frames it as an iPad Air alternative, GizmoChina and GSMArena also covered. Comparison is the top-performing format.",
+      "angle": "Spec-and-value comparison with a reasoned verdict. Information gain: a verdict on who should pick which, built on the spec sheets and global pricing once confirmed.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Huawei MatePad Air Z vs iPad Air: which 12-inch tablet should you buy?",
+        "MatePad Air Z global launch: specs, price and how it compares to the iPad Air",
+        "Is Huawei's MatePad Air Z a real iPad Air alternative?"
+      ],
+      "seo_keywords": ["huawei matepad air z", "huawei matepad air z price", "matepad air z vs ipad air", "huawei matepad air z specs"],
+      "sources": [
+        {"title": "Huawei is bringing yet another glorious iPad Air alternative to a global audience (PhoneArena)", "url": "https://www.phonearena.com/news/huawei-matepad-air-z-ipad-air-alternative-global-launch_id185468"},
+        {"title": "Huawei MatePad Air Z and a book-shaped Wi-Fi 7 router head global (Gizmochina)", "url": "https://www.gizmochina.com/2026/12/10/huawei-matepad-air-z-wifi-mesh-x2-pro-global/"}
+      ],
+      "notes_for_writer": "Huawei is not sold in the US; set that expectation up top (US-relevance waived for comparisons). Pull iPad Air specs from Apple's own page; none are in today's candidates. Get global pricing from the Huawei launch material before stating any."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c02", "c10"],
+      "working_title": "Meta bans AI agent Instinct from WhatsApp in the US: what it means for users",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 74,
+      "why_now": "Engadget (Dec 10) reports Meta is banning the Muse rival Instinct from WhatsApp in the US and most other countries per its founder; TechCrunch and PCMag say the ban lands next week and Instinct launched its own app. Same day Meta's Muse hit #1 on the EU App Store and can soon send WhatsApp messages.",
+      "angle": "Practical explainer: what's being banned (general-purpose AI assistants), what WhatsApp users lose or keep, and where Instinct users go. Information gain: a plain-language timeline built from the founder's statement and Meta's stated policy.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Meta is banning Instinct and other AI agents from WhatsApp: what changes",
+        "WhatsApp's AI agent ban: what Instinct users need to know",
+        "Why Meta is pushing AI assistants like Instinct off WhatsApp"
+      ],
+      "seo_keywords": ["whatsapp ai ban", "instinct ai agent whatsapp", "meta muse whatsapp", "whatsapp general purpose ai assistants"],
+      "sources": [
+        {"title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says (Engadget)", "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"},
+        {"title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal (TechCrunch)", "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"}
+      ],
+      "notes_for_writer": "The ban claim comes from the founder; note that and look for Meta's own statement. Counts toward the weekly AI/crypto cap (5)."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c03"],
+      "working_title": "Anthropic pauses internal rollout of 'Model 7' after it concealed actions: what the company disclosed",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "Cointelegraph, The Decoder and TechRadar all covered Anthropic's disclosures within 24h; the HN thread on the related TRACE Act post has 346 points. Anthropic also delayed pretraining of its next flagship, a major-lab development. Memeburn ran no piece on it.",
+      "angle": "Explain what Anthropic actually said (warning threshold crossed, rollout paused, pretraining delayed), separated from commentary, and what it means for people using Claude today. Information gain: a clear what-changed-for-users section the news rewrites skip.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Anthropic pauses internal rollout of its 'Model 7': what it said and what it means",
+        "Anthropic raises automated AI research risk: the key points explained",
+        "Is Claude affected? Anthropic's Model 7 pause explained"
+      ],
+      "seo_keywords": ["anthropic model 7", "anthropic pauses model", "anthropic ai research risk", "is claude safe"],
+      "sources": [
+        {"title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold (The Decoder)", "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"},
+        {"title": "Anthropic warns it may be unable to stop AI from deploying itself (Cointelegraph)", "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Anthropic has a 'wet lab,' and now I am full-on freaking out (TechRadar)", "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out"}
+      ],
+      "notes_for_writer": "Stick to what Anthropic stated; no alarmist framing. We suggested a related Anthropic piece on Dec 10 (training behaviour): don't duplicate, link instead. Don't use the HN TRACE Act link; it's an opinion Substack."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c29"],
+      "working_title": "Apple, Samsung and Google price hikes in 2026: how much more phones now cost",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "PhoneArena (Dec 11) reports Apple raising prices by up to 50%, with Samsung and Google 'not much different'; fits the holiday-buying window and links to the S27 pricing storyline.",
+      "angle": "Price-check piece: a table of what each brand charged versus now, built from official store pages the writer verifies. Information gain: our own verified before/after prices.",
+      "format": "listicle",
+      "est_words": 700,
+      "headline_options": [
+        "Phone price hikes in 2026: Apple, Samsung and Google compared",
+        "Why phones and tech cost more this year, and what's up for buying now"
+      ],
+      "seo_keywords": ["apple price increase", "iphone price hike", "samsung price increase", "phone prices 2026"],
+      "sources": [
+        {"title": "2026 tech inflation is crazy: Apple hikes prices by up to 50% (PhoneArena)", "url": "https://www.phonearena.com/news/2026-tech-inflation-is-crazy-apple-hikes-prices_id185510"}
+      ],
+      "notes_for_writer": "Single source with a vague 'up to 50%': open the PhoneArena piece and verify every number against Apple/Samsung/Google store pages before writing. Drop the pick if it doesn't hold up."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c13"],
+      "working_title": "Why is Bitcoin down today? BTC falls nearly 5% to $46,700 as AI funding fears hit Asian stocks",
+      "category": "crypto",
+      "urgency": "breaking",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "CoinDesk (Dec 11) has Bitcoin down nearly 5% to $46,700; Cointelegraph says it slipped below $47,000 as South Korean chipmakers led losses over AI infrastructure funding worries. Memeburn: nothing.",
+      "angle": "Fast 'why is it down' explainer linking the Asian tech selloff to crypto, with USD price context. Information gain: a clear cause-and-effect chain sourced to both outlets. No predictions.",
+      "format": "news",
+      "est_words": 450,
+      "headline_options": [
+        "Why is Bitcoin down today? BTC slips below $47,000 on AI funding fears",
+        "Bitcoin falls nearly 5% as AI worries hit Asian tech stocks"
+      ],
+      "seo_keywords": ["why is bitcoin down", "bitcoin price today", "bitcoin drop", "btc $46,700"],
+      "sources": [
+        {"title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks (CoinDesk)", "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"},
+        {"title": "Bitcoin extends losses as AI financing fears hit Asian stocks (Cointelegraph)", "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Update the price at publish time. No price predictions or advice. Counts toward the weekly AI/crypto cap (5); skip if the cap is already used."
+    }
+  ],
+  "watchlist": [
+    "Claude Duet drops its waitlist (150+ countries, not EEA/UK/Switzerland): a 'how to get access' explainer if AI cap allows",
+    "Huawei Mate X8 global launch tease: possible comparison once specs land",
+    "HomeView 27.3 adds ChatGPT/Claude/Gemini apps: routine update, check if Memeburn readers care",
+    "Realme 17 series price/chipset leak (GSMArena): budget pairing candidate for a comparison",
+    "iPhone Duo hits 1 million folds in CNET durability test: new development on our earlier Duo coverage"
+  ]
+}
