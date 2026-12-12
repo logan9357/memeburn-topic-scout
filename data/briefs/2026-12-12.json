@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-12",
+  "language": "en",
+  "summary": "Thin phone-news day: the standout is OpenAI's GPT-6.3 Astra launch (1,546 HN points). Phone picks lean on practical, hands-on angles (Play Store, AirPods, S26 deal, Moto teardown) since the crawl has no fresh budget-phone leak to pair into a comparison. 7 picks rather than 8 because nothing else clears the rubric. GizmoChina (403) and Reddit (403) failed to crawl; 2 of the sources failed, so the rest of the crawl is intact.",
+  "topics": [
+    {
+      "candidate_ids": [
+        "c01"
+      ],
+      "working_title": "GPT-6.3 Astra: what OpenAI's new flagship does, what it costs and how it stacks up against Claude Fable 5.2",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 86,
+      "why_now": "OpenAI announced GPT-6.3 Astra on Dec 11; the launch post hit 1,546 points / 853 comments on Hacker News, with The Verge, Android Authority, 9to5Mac and The Decoder all running it. Memeburn has nothing yet.",
+      "angle": "Lead with the practical questions: native audio/video understanding, who can use it now, and the cost-per-task comparison. Artificial Analysis ranks it ~1 point behind Claude Fable 5.2 at ~4x lower cost per task; that independent benchmark is the information gain beyond a press-release rewrite.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "GPT-6.3 Astra explained: native video and audio, availability and how it compares to Claude Fable 5.2",
+        "OpenAI's GPT-6.3 Astra is nearly level with Claude Fable 5.2 at about a quarter of the cost per task, per Artificial Analysis"
+      ],
+      "seo_keywords": [
+        "gpt 6.3 astra",
+        "gpt 6.3 astra how to use",
+        "gpt 6.3 astra vs claude fable 5.2"
+      ],
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video",
+          "url": "https://www.androidauthority.com/gpt-6-3-astra-3745840/"
+        }
+      ],
+      "notes_for_writer": "Take pricing, availability and limits from OpenAI's post first (SOP source priority); cross-check the Artificial Analysis cost claim and date-stamp it. Only say 'we tested' if someone actually runs it. Counts toward the 5/week AI cap.",
+      "rank": 1
+    },
+    {
+      "candidate_ids": [
+        "c22"
+      ],
+      "working_title": "Galaxy S26 is $200 off at Amazon: is it worth buying now or waiting for the next Galaxy?",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "PhoneArena flagged a $200 Amazon discount on the Galaxy S26 during the Amazon 2026 holiday sale (9to5Mac and PCMag are running holiday-deal roundups too); no Memeburn deal piece in the last 3 days.",
+      "angle": "Verify the live price and the deal's end date, then give a reasoned buy/wait verdict against the alternatives Memeburn has already compared (e.g. Pixel 11 Pro) rather than a bare deal post.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Galaxy S26 is $200 off at Amazon: who should buy now and who should wait",
+        "Galaxy S26 deal: what the $200 discount gets you versus the Pixel 11 Pro"
+      ],
+      "seo_keywords": [
+        "galaxy s26 deal",
+        "galaxy s26 price",
+        "galaxy s26 amazon"
+      ],
+      "sources": [
+        {
+          "title": "At $200 off, the Galaxy S26 is way too good to pass up",
+          "url": "https://www.phonearena.com/news/galaxy-s26-200-usd-off-amazon_id185465"
+        }
+      ],
+      "notes_for_writer": "Check the Amazon listing live for price, storage tier and expiry before publishing; deals move fast. Single source in the crawl. Don't state any S27 facts that aren't in a source.",
+      "rank": 2
+    },
+    {
+      "candidate_ids": [
+        "c09"
+      ],
+      "working_title": "Google Play Store now defaults to biometric verification for purchases: what changes and how to adjust it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Android Authority and PhoneArena both report Google is making biometric purchase verification the default, taking effect over the coming weeks; it affects every Android user who buys apps or in-app items. Memeburn has nothing.",
+      "angle": "Hands-on: show where the setting lives in Play Store and how to change the verification method on a device the team owns, plus who is affected. Practical steps are what the two news pieces skip.",
+      "format": "how-to",
+      "est_words": 800,
+      "headline_options": [
+        "Google Play Store now uses biometrics by default for purchases: how to change the setting",
+        "Play Store biometric purchase verification: what it means for your Android phone"
+      ],
+      "seo_keywords": [
+        "play store biometric verification",
+        "google play purchase verification",
+        "android biometric purchase"
+      ],
+      "sources": [
+        {
+          "title": "Google Play Store is making biometric purchase verification the default on Android",
+          "url": "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
+        },
+        {
+          "title": "If you use the Play Store to buy paid apps and make in-app purchases, you need to know this",
+          "url": "https://www.phonearena.com/news/google-makes-change-to-play-store-purchase-verifications_id185526"
+        }
+      ],
+      "notes_for_writer": "Test on an Android phone before writing; the rollout is gradual, so note if the setting hasn't reached your device. Confirm menu names against Google's help page. Redact account details in screenshots.",
+      "rank": 3
+    },
+    {
+      "candidate_ids": [
+        "c40"
+      ],
+      "working_title": "Google is shutting down the Nest app on January 25: what to do before the deadline",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Android Authority reports a Jan 25 Nest app shutdown and lists steps to take beforehand; a hard deadline gives this a search tail over the next six weeks. Memeburn hasn't covered it.",
+      "angle": "A verified checklist (back up data, transfer devices) checked against Google's own support pages, plus what happens to devices if you do nothing. This is a high-intent practical problem, not a routine feature walkthrough.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "Google is shutting down the Nest app on January 25: 3 things to do before then",
+        "Nest app shutdown: what happens to your devices and how to transfer them"
+      ],
+      "seo_keywords": [
+        "nest app shutdown",
+        "google nest app january 25",
+        "nest app shutting down"
+      ],
+      "sources": [
+        {
+          "title": "Google is shutting down the Nest app: Do these 3 things before January 25",
+          "url": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/"
+        }
+      ],
+      "notes_for_writer": "Single outlet in the crawl, so verify the date and the three steps on Google's support page before publishing. Name affected devices only if Google's page does.",
+      "rank": 4
+    },
+    {
+      "candidate_ids": [
+        "c11"
+      ],
+      "working_title": "How to get and use Custom EQ on AirPods in iOS 27",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Engadget and 9to5Mac both ran Apple's account of building the iOS 27 AirPods Custom EQ on Dec 11; autocomplete shows real searches: 'how to get airpods custom eq', 'how to use airpods custom eq', 'how to adjust airpods eq'.",
+      "angle": "Hands-on walkthrough on real AirPods and an iPhone: requirements, where the setting is, and whether it's worth using. First-hand testing is what separates it from the two Apple-explains-itself articles.",
+      "format": "how-to",
+      "est_words": 900,
+      "headline_options": [
+        "How to use Custom EQ on AirPods in iOS 27",
+        "AirPods Custom EQ: which AirPods support it and how to adjust the sound"
+      ],
+      "seo_keywords": [
+        "airpods custom eq",
+        "how to get airpods custom eq",
+        "how to adjust airpods eq"
+      ],
+      "sources": [
+        {
+          "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+          "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/"
+        },
+        {
+          "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
+          "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/"
+        }
+      ],
+      "notes_for_writer": "Test on AirPods and an iOS 27 iPhone; confirm supported AirPods models and iOS version from Apple before stating them. How-to is a weak format historically, so only run it if someone can test today.",
+      "rank": 5
+    },
+    {
+      "candidate_ids": [
+        "c08"
+      ],
+      "working_title": "Motorola Signature 27 teardown: how repairable is the flagship?",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "GSMArena reports a Signature 27 teardown video with a repairability verdict. It is a new development after Memeburn's Dec 10 12,000-nits piece, so it clears the 3-day rule.",
+      "angle": "Repairability verdict tied to the buyer's decision and the value argument in Memeburn's earlier Signature 27 comparisons; add a reasoned take on repair vs software-support cost rather than restating the video.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Motorola Signature 27 teardown: how easy it is to repair",
+        "Is the Motorola Signature 27 repairable? What the teardown shows"
+      ],
+      "seo_keywords": [
+        "motorola signature 27 repairability",
+        "motorola signature 27 teardown"
+      ],
+      "sources": [
+        {
+          "title": "Motorola Signature 27 gets taken apart on video, here's how repairable it is - GSMArena.com news - GSMArena.co",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYURLWEV3eHU0elpMa0NJRWREb2FPT1pYMVBvdldvRko3ZnA5d2dXMElvTTI5X1YydWZ2ODgwQ1I5R2RxRUs5SGllckNFR184Q2tETm9WNzZKS1NBUElwZkNWWllDbU9TMDNwQXZRNFF0bUF6NHg5M3hHWnFiSWM5dVVjNC1hcnhiX3dyeEtDLUs4ZlEtM1BfeXgtOGF0TlcwbVJiNjRWOEl4ZVJwbXdFbGNKR0vSAbABQVVfeXFMTlRteFZQM3FySnB1SWtzZHFSQ3Q4YzlUSEc5NThCQ0FnX3loazhsSURSNmRSa01uaE5ROUtRWTZmWlJacjk5RG1keTM3dmZzZ25QVkZyRUZhbGNGZ1ZkUi0xYl9DTnk5ck1aaEM5cnE5MDluRDQwUjJfdmZFeE1MTHBLMHZ6UDVFZjlCMUhpSF8tZ0VqaVBQQ3hVQU5xR1NjU3JVX0tyU1BvM3pGWl8xNXA?oc=5"
+        },
+        {
+          "title": "Motorola Signature 27 vs Galaxy S26 Ultra review: Motorola puts Samsung on notice",
+          "url": "https://www.phonearena.com/reviews/motorola-signature-27-vs-galaxy-s26-ultra_id8073"
+        }
+      ],
+      "notes_for_writer": "Refresh option: add a repairability section to https://memeburn.com/motorola-signature-27-vs-galaxy-a55-vs-oneplus-12r/ instead of a new thin post. Watch the video and quote its actual verdict; the GSMArena link in candidates is a Google News redirect. Link the earlier nits and camera pieces.",
+      "rank": 6
+    },
+    {
+      "candidate_ids": [
+        "c15",
+        "c05"
+      ],
+      "working_title": "Bitcoin nears the end of a nine-week slide: what's behind the drop and where BTC trades now",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "CoinDesk reports Bitcoin rebounding toward $48,000 as it closes in on ending a nine-week losing streak; BTC is also trending on CoinGecko. Memeburn ran a Bitcoin signature piece Dec 10-11, so this must be a fresh-price take.",
+      "angle": "Price-context explainer: how long and how deep the slide has been and what has or hasn't changed, using CoinDesk's figures and live USD prices. No predictions or investment advice.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Bitcoin rebounds toward $48,000 as it nears the end of a nine-week slide",
+        "Why Bitcoin has fallen nine weeks in a row and what a rebound would mean"
+      ],
+      "seo_keywords": [
+        "bitcoin price today",
+        "why is bitcoin down",
+        "bitcoin nine week slide"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+        },
+        {
+          "title": "Bitcoin (BTC) trending on CoinGecko (+2.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin"
+        }
+      ],
+      "notes_for_writer": "Pull live prices at publish time and date-stamp them. If the streak isn't actually broken by publish time, reframe or drop to watchlist. Counts toward the 5/week crypto cap.",
+      "rank": 7
+    }
+  ],
+  "watchlist": [
+    "OpenAI reportedly missed nearly all November targets while eyeing a 2027 IPO (WSJ via The Decoder, single source; check at lunch)",
+    "Goldman scraps its Bitcoin income ETF filing before launch (CoinDesk/Cointelegraph); fold into the Bitcoin pick if time",
+    "Apple Store staff signing customers up for auto-renewing trials without consent (consumerrights.wiki via HN, unverified; needs a second source)",
+    "Samsung may lean on Exynos as Qualcomm/MediaTek chips get pricier (GSMArena); fits Memeburn's memory/price-hike coverage"
+  ]
+}
