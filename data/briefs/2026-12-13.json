@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-13",
+  "language": "en",
+  "summary": "Quiet Sunday: no Google Trends spikes and nothing that clears the 'high' bar, so every pick is medium and there are 7 rather than 8. Phone leads (Android Auto's redesign beta, a Vivo S70 comparison ahead of its Dec 14 launch, pre-Christmas phone deals, One UI 9.5 call recording, chip-cost leaks) with one AI and one crypto pick. GPT-6.3 Astra was last briefed on Dec 12, so it is not repeated. Source health: Reddit failed (403); everything else crawled. Editorial profile is current (built 2026-11-13, under 30 days old).",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Android Auto's redesign is rolling out in beta: what changes and how to get it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "Redesign reached beta users Dec 11-12; Android Authority (two pieces), TechRadar and GSMArena all ran it, Memeburn has nothing. Autocomplete shows people searching 'android auto how to use', 'what is android auto'.",
+      "angle": "Hands-on: install the beta on a team device and show the new light/dark UI next to the current one, plus what's still missing. The side-by-side screenshots and the join-the-beta steps are the information gain over the outlets that only summarised Reddit sightings.",
+      "format": "how-to",
+      "est_words": 800,
+      "headline_options": [
+        "Android Auto redesign: how to get the new beta and what has changed",
+        "Android Auto's new look is in beta now: light and dark themes, tested side by side"
+      ],
+      "seo_keywords": ["android auto redesign", "android auto beta", "android auto new look", "what is android auto"],
+      "sources": [
+        {"title": "Everything you need to know about the Android Auto redesign hitting beta users today", "url": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/"},
+        {"title": "Google begins rolling out redesigned Android Auto UI to beta users", "url": "https://www.androidauthority.com/google-rolling-out-redesigned-android-auto-ui-beta-3745600/"},
+        {"title": "The long-awaited Android Auto redesign is now rolling out to users", "url": "https://www.techradar.com/phones/android/the-long-awaited-android-auto-redesign-is-now-rolling-out-to-users-and-heres-how-it-looks"}
+      ],
+      "notes_for_writer": "Test on a device and car/head unit if available; say it's a limited beta and not everyone will see it. Don't promise a stable-release date; none is in the sources. How-to is a weak format historically, so lead with the visual comparison and keep the steps short."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c44"],
+      "working_title": "Vivo S70 vs Honor 700 Pro: Snapdragon 8s Gen 4 and an 8,000mAh battery against Honor's upper mid-range",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 71,
+      "why_now": "Vivo launches the S70 series in China on Dec 14; Vivo confirmed the Snapdragon 8s Gen 4 and an 8,000mAh battery, and GizmoChina has the Flagship Edition spec leak (6.59-inch flat 1.5K LTPS, 120Hz). Budget/mid-range 'X vs Y' is Memeburn's top-traffic format and a comparison can be ready for launch day.",
+      "angle": "Constructed pairing, not a pre-packaged one: set the S70 against the Honor 700 Pro that Memeburn already compared twice in November, ending in a reasoned verdict on who each phone suits rather than a spec table. Reusing the team's own Honor 700 Pro numbers is a head start no other outlet has.",
+      "format": "comparison",
+      "est_words": 1100,
+      "headline_options": [
+        "Vivo S70 vs Honor 700 Pro: which mid-range phone is the better buy?",
+        "Vivo S70 vs Honor 700 Pro: battery, chip and camera compared, with a clear verdict"
+      ],
+      "seo_keywords": ["vivo s70 vs honor 700 pro", "vivo s70 specs", "vivo s70 launch date", "vivo s70 battery"],
+      "sources": [
+        {"title": "Vivo S70 Flagship Edition full specs leak ahead of this week's launch", "url": "https://www.gizmochina.com/2026/12/12/vivo-s70-flagship-edition-full-specs-leak-ahead-of-this-weeks-launch/"},
+        {"title": "Vivo S70 chipset, battery size confirmed ahead of December 14 launch", "url": "https://www.gizmochina.com/2026/12/11/vivo-s70-confirmed-with-snapdragon-8s-gen-4-and-a-massive-8000mah-battery/"}
+      ],
+      "notes_for_writer": "Publish or update after the Dec 14 launch event so specs and price are official; the Flagship Edition details are tipster (Digital Chat Station) leaks, so label them. Honor 700 Pro specs are not in today's sources: take them from Memeburn's own pieces (memeburn.com/honor-700-pro-vs-honor-600-pro/ and memeburn.com/honor-700-vs-honor-700-pro/) and the spec sheet. Neither phone is confirmed for US sale; say so up front. Only an alternative if you prefer: Honor X10 Note (7.5-inch, China release Dec 30) is in the watchlist."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c02"],
+      "working_title": "Pre-Christmas phone deals compared: Pixel 11 Pro, Pro XL 1TB and Nothing Phone 3 at their lowest prices",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Android Authority reports Pixel 11 Pro 512GB at $350 off, Pixel 11 Pro XL 1TB at a record-low $1,199 ($450 off) and Nothing Phone 3 512GB at $599 ($200 off); GSMArena also notes Pixel 11 bundles with a free watch or buds. 9to5Mac says AirPods Pro 3 are back at $149 with a last-chance-for-Christmas-delivery note. Deals expire, and the delivery cut-off is the hook.",
+      "angle": "A deal comparison, not a link dump: which discounted phone is the best value per dollar, who should skip, and what the free-accessory bundles are really worth. The Pixel 11 Pro vs Nothing Phone 3 verdict, and a live price check on the day of publishing, are the additions.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Best phone deals right now: Pixel 11 Pro vs Nothing Phone 3 and which discount is worth it",
+        "Pixel 11 Pro XL 1TB hits a record-low $1,199: is it the phone deal to buy before Christmas?"
+      ],
+      "seo_keywords": ["pixel 11 pro deal", "pixel 11 pro xl 1tb price", "nothing phone 3 deal", "best phone deals december"],
+      "sources": [
+        {"title": "Pixel 11 Pro 512GB is still $350 off at its Black Friday price", "url": "https://www.androidauthority.com/pixel-11-pro-512gb-deal-3745837/"},
+        {"title": "Pixel 11 Pro XL 1TB hits a record low with $450 off", "url": "https://www.androidauthority.com/pixel-11-pro-xl-1tb-amazon-deal-3745706/"},
+        {"title": "Nothing Phone 3 512GB is back to $599 with $200 off", "url": "https://www.androidauthority.com/nothing-phone-3-512gb-deal-3745707/"},
+        {"title": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery", "url": "https://9to5mac.com/2026/12/11/psa-airpods-pro-3-are-back-in-stock-at-149-last-chance-for-christmas-delivery/"}
+      ],
+      "notes_for_writer": "Re-check every price and stock status on Amazon right before publishing; they are from Dec 11-12 reports and move fast. Memeburn already ran a phone price-hike explainer around Dec 11 (suggested in that day's brief), so link it. Affiliate/disclosure rules per house policy."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c09"],
+      "working_title": "OpenAI reportedly missed most of its November targets: what the report says and why it matters before a 2027 IPO",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "TechCrunch and The Decoder (citing the Wall Street Journal) report OpenAI missed nearly all November targets, with enterprise 42% short, largely blamed on a weak GPT-6.2 Astra launch, while still eyeing a first-half 2027 IPO. Lands a day after GPT-6.3 Astra shipped. An IPO-adjacent story is the kind of major AI news that earns a top AI score.",
+      "angle": "Put the report next to the facts a reader can check: GPT-6.3 Astra shipped less than a month after its predecessor, and Artificial Analysis rates it a hair behind Claude Fable 5.2 at lower cost per task. Frame it as 'what the numbers do and don't show', clearly labelled as a report, not confirmed by OpenAI.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "OpenAI reportedly missed most November revenue targets, per WSJ: what we know",
+        "OpenAI's rough November: a reported enterprise shortfall and the 2027 IPO plan"
+      ],
+      "seo_keywords": ["openai revenue slowdown", "openai ipo 2027", "openai missed targets", "gpt-6.3 astra"],
+      "sources": [
+        {"title": "OpenAI reportedly sees major revenue slowdown", "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"},
+        {"title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO", "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/"},
+        {"title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode", "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"}
+      ],
+      "notes_for_writer": "Everything here is a WSJ-sourced report; attribute it and don't state figures as fact beyond what the sources give (42% enterprise shortfall). Only OpenAI's own response, if any, can confirm it. AI weekly cap is 5; check this week's count before taking it. Skip if it will read as a plain rewrite."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c06"],
+      "working_title": "Samsung One UI 9.5 will let you record WhatsApp calls: how it works and which phones may get it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Android Authority and GSMArena published early previews of One UI 9.5's WhatsApp voice-call recording on Dec 11-13; Android Authority says Meet, Messenger, Telegram and Instagram could follow. Memeburn covered One UI 9.5's Dynamic Island on Dec 9, so there is an existing thread to extend.",
+      "angle": "Explain the feature step by step and add the practical questions the previews skip: where recordings are stored, whether the other person is notified, and the consent laws readers should know. Don't claim device support the sources don't give.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "One UI 9.5 WhatsApp call recording: how it works",
+        "Samsung's One UI 9.5 can record WhatsApp calls: what's known so far and what to check first"
+      ],
+      "seo_keywords": ["one ui 9.5 whatsapp call recording", "samsung record whatsapp calls", "one ui 9.5 features", "whatsapp how to use"],
+      "sources": [
+        {"title": "Here's an early preview of Samsung One UI 9.5's WhatsApp call recording feature", "url": "https://www.androidauthority.com/samsung-one-ui-9-5-whatsapp-call-recording-3745610/"}
+      ],
+      "notes_for_writer": "This is an early preview, not a release: label it. Link Memeburn's Dec 9 piece (memeburn.com/samsung-dynamic-island-one-ui-9-5/). If One UI 9.5 beta access opens to the team, test it first-hand; otherwise keep to a short explainer. Recording-consent rules vary by state and country, so describe them generally and link an authoritative source."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c26", "c20"],
+      "working_title": "Why 2027 flagships may cost more: a Snapdragon design change and Samsung leaning on Exynos",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "PhoneArena reports next year's flagship Snapdragon 8 Elite Extreme Gen 7 has a design change that affects phone batteries and RAM, and GSMArena reports Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier. Both are new today and tie into the phone price-hike story Memeburn's readers are following.",
+      "angle": "Join the two reports into one 'what it means for your next phone' piece: price pressure, which brands are exposed, and what to buy now. Both are early reports, so the information gain is the explanation and the clear separation of leak versus confirmed fact.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Snapdragon 8 Elite Extreme Gen 7 reportedly changes phone design: what it means for battery and RAM",
+        "Qualcomm and MediaTek chips are getting pricier: why Samsung may lean on Exynos again"
+      ],
+      "seo_keywords": ["snapdragon 8 elite extreme gen 7", "samsung exynos qualcomm price", "2027 flagship phone price", "galaxy s27 chip"],
+      "sources": [
+        {"title": "Next year's flagship Snapdragon processor has design change that impact smartphone batteries and RAM", "url": "https://www.phonearena.com/news/snapdragon-processor-has-major-design-change_id185539"},
+        {"title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier", "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wMVd3MWRPYXFweWxjdXd6Q3JNTW5iQ3FIWlRlMkVZNkJCckRrVGZMM3FzTGJYZ09aUFdjcUMyZVJuY3E0T0RnTmY4VGU0V1o5cG4w?oc=5"}
+      ],
+      "notes_for_writer": "Both are single-source reports/leaks: label them clearly and pull the specifics from the originals before writing; the candidate summaries are thin. If Memeburn published the Dec 11 phone price-hike explainer, update that article instead of a new URL."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c28"],
+      "working_title": "Hylo offers a 10% bounty after a $9.86M Solana exploit: what happened and what users should do",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Cointelegraph reports the protocol asked the attacker to return 90% of funds within 48 hours after hyloSOL pricing was manipulated and its earn pool hit. The 48-hour window makes it a developing story over the next two days. Autocomplete shows 'what is solana crypto' and 'solana how to buy' demand.",
+      "angle": "A practical incident explainer: how the pricing manipulation worked in plain terms, who is exposed, and the exact bounty terms. Check for a post-mortem from Hylo, which would be the original detail other outlets lack.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Hylo offers a 10% bounty after a $9.86M Solana exploit",
+        "Solana's Hylo exploit: how hyloSOL pricing was manipulated and what users can do"
+      ],
+      "seo_keywords": ["hylo exploit", "hylosol", "solana exploit", "solana hack bounty"],
+      "sources": [
+        {"title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit", "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Single source: confirm amounts and the 48-hour deadline against Hylo's own announcement before publishing. No investment advice and no price predictions. Skip if the crypto weekly cap is used up. Not a Hylo-token pick: this is incident coverage only."
+    }
+  ],
+  "watchlist": [
+    "OpenAI's roughly 150-page extended Riemann hypothesis proof: The Decoder says it passed Lean checks (per MIT's Andrew Sutherland) while a professor calls it unreadable; single source, wait for a second outlet",
+    "India's WhatsApp SIM-binding rule for new accounts from Jan 1 (Reuters via Techmeme, Android Authority): little US angle, but a how-to-prepare piece could work if Memeburn has readers in India",
+    "Honor X10 Note (7.5-inch, China release Dec 30, 1-yuan reservations open): candidate for a comparison once specs and price are official",
+    "Doogee Pano X Max with a 200MP periscope camera: only worth a look if a real hands-on or price appears",
+    "Verizon's plan to end landline service in nine more states and DC: telecom-adjacent, low fit with the phone beat"
+  ]
+}

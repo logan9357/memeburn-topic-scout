@@ -1,8 +1,14 @@
 {
-  "generated_at": "2026-12-12T13:54:59.617689+00:00",
-  "topics_suggested": 132,
-  "topics_published": 33,
+  "generated_at": "2026-12-13T11:59:14.518440+00:00",
+  "topics_suggested": 129,
+  "topics_published": 30,
   "by_category": {
+    "crypto": {
+      "suggested": 14,
+      "published": 3,
+      "pickup_rate": 0.21,
+      "avg_pageviews": 178
+    },
     "ai": {
       "suggested": 23,
       "published": 9,
@@ -10,16 +16,10 @@
       "avg_pageviews": 165
     },
     "phone": {
-      "suggested": 79,
-      "published": 21,
-      "pickup_rate": 0.27,
-      "avg_pageviews": 217
-    },
-    "crypto": {
-      "suggested": 14,
-      "published": 2,
-      "pickup_rate": 0.14,
-      "avg_pageviews": 178
+      "suggested": 76,
+      "published": 17,
+      "pickup_rate": 0.22,
+      "avg_pageviews": 353
     },
     "tech": {
       "suggested": 16,
@@ -30,28 +30,28 @@
   },
   "by_format": {
     "news": {
-      "suggested": 56,
+      "suggested": 55,
       "published": 16,
       "pickup_rate": 0.29,
       "avg_pageviews": 123
     },
-    "listicle": {
-      "suggested": 8,
-      "published": 2,
-      "pickup_rate": 0.25,
-      "avg_pageviews": 217
+    "explainer": {
+      "suggested": 47,
+      "published": 8,
+      "pickup_rate": 0.17,
+      "avg_pageviews": 310
     },
     "comparison": {
       "suggested": 14,
-      "published": 5,
-      "pickup_rate": 0.36,
+      "published": 4,
+      "pickup_rate": 0.29,
       "avg_pageviews": null
     },
-    "explainer": {
-      "suggested": 50,
-      "published": 9,
-      "pickup_rate": 0.18,
-      "avg_pageviews": 310
+    "listicle": {
+      "suggested": 7,
+      "published": 1,
+      "pickup_rate": 0.14,
+      "avg_pageviews": 353
     },
     "review-roundup": {
       "suggested": 2,
@@ -60,9 +60,9 @@
       "avg_pageviews": null
     },
     "how-to": {
-      "suggested": 2,
+      "suggested": 4,
       "published": 1,
-      "pickup_rate": 0.5,
+      "pickup_rate": 0.25,
       "avg_pageviews": null
     }
   }
