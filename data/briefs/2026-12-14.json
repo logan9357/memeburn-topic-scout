@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-14",
+  "language": "en",
+  "summary": "Thin Monday: no big launch or Google Trends spike in the crawl, so phone leads with foldable/iPhone Duo angles and hands-on Android/Samsung picks; 7 picks rather than 8. Bitcoin snapping a 9-week losing streak is the one real crypto story. Note: knowledge/editorial_profile.md header says built 2026-11-13 (older than 30 days) — consider re-running /learn-process. Crawl errors: Gumloop (429) and Reddit (403); other sources fine.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c02", "c23", "c25"],
+      "working_title": "iPhone Duo vs Galaxy Z Fold 8: which foldable multitasks better?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Three iPhone Duo items in today's crawl: 9to5Mac reports iOS 28 is focused on improving multitasking (framed against the Galaxy Z Fold 8), CNET's machine folded the Duo a million times over 32 days with the screen reportedly still looking new, and PhoneArena reports production is being cut. Memeburn has nothing similar in the last 30 days.",
+      "angle": "A reasoned verdict, not a spec table: pair the Duo's new multitasking features against the Fold 8, and weigh the million-fold durability result and the reported production cut for buyers deciding now. Information gain is the verdict on which one multitasks better and who should wait.",
+      "format": "comparison",
+      "est_words": 1000,
+      "headline_options": [
+        "iPhone Duo vs Galaxy Z Fold 8: which foldable is better for multitasking?",
+        "iPhone Duo survived a million folds — here's how it stacks up against the Galaxy Z Fold 8",
+        "Should you buy the iPhone Duo or the Galaxy Z Fold 8?"
+      ],
+      "seo_keywords": ["iphone duo vs galaxy z fold 8", "iphone duo durability", "iphone duo multitasking", "iphone duo production cut"],
+      "sources": [
+        {"title": "iOS 28 could revamp iPhone multitasking (9to5Mac)", "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/"},
+        {"title": "iPhone Duo hits a million folds (9to5Mac)", "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/"},
+        {"title": "iPhone Duo production is being cut (PhoneArena)", "url": "https://www.phonearena.com/news/iphone-duo-production-cut-and-i-know-exactly-why_id185557"}
+      ],
+      "notes_for_writer": "Pull Fold 8 specs/prices only from sources you verify yourself; none are in today's crawl. The production cut is a report/opinion piece from PhoneArena, so label it as reported. Check the CNET original for the test details."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c04"],
+      "working_title": "Bitcoin snaps nine-week losing streak: what happened and what the 2022 precedent shows",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "CoinDesk and Cointelegraph both report Bitcoin ended a 9-week losing streak with a gain of nearly 3%; CoinDesk's live update says it is back on defense below $47,000. Cointelegraph notes the only other nine-week streak was in 2022. Bitcoin is also #1 trending on CoinGecko (-2.0% 24h).",
+      "angle": "Plain-English 'why is Bitcoin moving' explainer with USD context and the 2022 comparison the sources cite; no predictions or advice. Adds a timeline of the streak and what is actually known about the cause.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Bitcoin ends nine-week losing streak, but is already slipping below $47,000",
+        "Why is Bitcoin down today? The nine-week streak, explained"
+      ],
+      "seo_keywords": ["bitcoin price today", "why is bitcoin down", "bitcoin losing streak"],
+      "sources": [
+        {"title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak (CoinDesk)", "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"},
+        {"title": "Bitcoin snaps 9-week losing streak with nearly 3% gain (Cointelegraph)", "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Counts against the 5/week crypto cap. Re-check the live price before publishing. No price predictions or investment advice."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c43"],
+      "working_title": "Google's hidden 'apksim' tool runs Android apps on a Mac without an emulator — we tried it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Android Authority reports Google is building a way to run Android apps on a Mac without an emulator, and it can be tried now. It is a hidden developer tool that also works on Linux. No Memeburn coverage.",
+      "angle": "A hands-on test: install it, run a few apps, and say honestly who it is for. Original first-hand experience is the information gain.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Google's apksim runs Android apps on a Mac without an emulator: how it works and who it's for",
+        "How to run Android apps on a Mac without an emulator (and why you probably shouldn't yet)"
+      ],
+      "seo_keywords": ["run android apps on mac", "apksim", "android emulator mac alternative"],
+      "sources": [
+        {"title": "Google is building a way to run Android apps on a Mac without an emulator (Android Authority)", "url": "https://www.androidauthority.com/apksim-run-android-apps-on-mac-without-emulator-3746024/"}
+      ],
+      "notes_for_writer": "Test this on a team Mac if possible and screenshot the results. The tool is developer-oriented, so set expectations about stability."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c29"],
+      "working_title": "Samsung Notes is ending support for S Note, Memo and Scrapbook in July 2027: how to save your notes",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Android Authority reports Samsung Notes will end support for S Note, Memo and Scrapbook in July 2027, and says users can save their pages. There is a long search tail as the deadline nears.",
+      "angle": "Step-by-step import/export walkthrough that the writer follows on a Galaxy device, covering which data types are affected and what to do before the cutoff.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Samsung Notes ends support for S Note, Memo and Scrapbook in July 2027 — how to save your notes",
+        "Samsung Notes is dropping three legacy formats: what it means for your old notes"
+      ],
+      "seo_keywords": ["samsung notes s note end of support", "samsung notes import", "samsung memo scrapbook"],
+      "sources": [
+        {"title": "Samsung Notes will end support for S Note, Memo, and Scrapbook in July 2027 (Android Authority)", "url": "https://www.androidauthority.com/samsung-notes-import-end-of-service-3746099/"}
+      ],
+      "notes_for_writer": "Test the import on a Galaxy device. This is a how-to, the weakest format by pickup, but it is tied to a concrete deadline. Confirm the exact steps yourself, since the source gives no details."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c51"],
+      "working_title": "Samsung's 'Z Flex' trademark could point to its first rollable Galaxy phone",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Android Authority reports a Samsung 'Z Flex' trademark that could be the name of its first commercial rollable phone. This is a trademark filing, not a product announcement.",
+      "angle": "Leak/rumour explainer with an explicit label that this is speculation from a trademark. Adds a 'what we actually know vs what is guessed' breakdown of Samsung's rollable history, from sources you check yourself.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Samsung 'Z Flex' trademark may hint at a first rollable Galaxy phone",
+        "Samsung Galaxy Z Flex: what a new trademark does and doesn't tell us"
+      ],
+      "seo_keywords": ["samsung galaxy z flex", "samsung rollable phone", "galaxy z flex release date"],
+      "sources": [
+        {"title": "Samsung's 'Z Flex' trademark could point to its first rollable Galaxy phone (Android Authority)", "url": "https://www.androidauthority.com/samsung-galaxy-z-flex-trademark-3746043/"}
+      ],
+      "notes_for_writer": "Single source and the claim is speculative. Do not state any price, date or spec. Link to any existing Memeburn Galaxy foldable coverage."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c40"],
+      "working_title": "What are ChatGPT Dots and how do you use them?",
+      "category": "ai",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Android Authority published an explainer on ChatGPT Dots today. It is a new feature that people will search for 'what is' and 'how to' queries about. Only one outlet in the crawl so far.",
+      "angle": "Writer tries the feature first-hand and reports what it does and doesn't do, with screenshots. This is a routine product explainer, so it is scored conservatively.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "What are ChatGPT Dots? How to use them, step by step",
+        "ChatGPT Dots explained: what they do and whether they're worth using"
+      ],
+      "seo_keywords": ["chatgpt dots", "what are chatgpt dots", "how to use chatgpt dots"],
+      "sources": [
+        {"title": "What are ChatGPT Dots, and how do you actually use them? (Android Authority)", "url": "https://www.androidauthority.com/chatgpt-dots-explained-3746009/"}
+      ],
+      "notes_for_writer": "The crawl gives only a one-line summary, so read the Android Authority piece and test it yourself before writing. Don't claim availability or pricing details you can't verify. Counts against the 5/week AI cap."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c27"],
+      "working_title": "Vitalik Buterin proposes a two-day window to cancel crypto transfers: how it would work",
+      "category": "crypto",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "Cointelegraph reports Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing programmable wallets could offer better fraud protection than banks. It is a proposal, not a shipped feature.",
+      "angle": "Explain the idea simply, compare it with how bank reversals work, and note the open questions. Information gain is the side-by-side and the explicit 'proposal only' framing.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Vitalik Buterin floats a two-day window to cancel crypto transfers",
+        "Could crypto wallets get an 'undo' button? Vitalik's proposal explained"
+      ],
+      "seo_keywords": ["vitalik buterin cancel crypto transfers", "crypto wallet fraud protection", "can you reverse a crypto transaction"],
+      "sources": [
+        {"title": "Vitalik Buterin floats 2-day window to cancel crypto transfers (Cointelegraph)", "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "Single source: read Buterin's original post and cite it. Counts against the 5/week crypto cap, so drop this pick first if the cap is tight."
+    }
+  ],
+  "watchlist": [
+    "Ryanair says a data breach at a payment provider may have affected 500,000 customers (TechRadar): consumer 'what to do' angle if it grows",
+    "Meta apps and Microsoft Azure outages overnight (PCMag): only worth a pick if it recurs",
+    "Honor Tablet X10 Note pre-orders live (GSMArena): possible budget comparison pairing later this week",
+    "Ethereum Glamsterdam test and central bank rate decisions in CoinDesk's Crypto Week Ahead",
+    "Anthropic survey of ~490K Claude users finds AI dependence is a top worry (TechCrunch)"
+  ]
+}
