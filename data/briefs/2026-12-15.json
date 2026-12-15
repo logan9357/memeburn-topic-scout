@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-15",
+  "language": "en",
+  "summary": "OpenAI's Skydive (voice-controlled Mac computer use) dominates: 6 outlets plus 1,634 HN points. Apple's iOS 27.3 (Siri Recap/Live Rewind pulled) leads phone, with Galaxy S27 Pro and Z Flip 9 leaks behind it. Thin day for comparison pairings, so none are forced. Caveats: Reddit crawl failed (403, 1 of the sources). knowledge/editorial_profile.md was built 2026-11-13 (over 30 days old, though later sections were updated through 12-09) and should be refreshed with /learn-process. Candidates carry no Google Trends demand signal today, so demand scores rest on outlet count and HN.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "OpenAI's Skydive lets ChatGPT control your Mac by voice: what it does and who can use it",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 85,
+      "why_now": "Launched 14 Dec; 6 outlets (TechCrunch, 9to5Mac, TechRadar, PCMag, The Decoder, OpenAI) and 1,634 HN points / 1,403 comments. Memeburn has nothing on it.",
+      "angle": "Information gain: a hands-on test of Skydive on a Mac against the old screenshot-by-screenshot computer use, with timings. The Decoder reports it watches a live screen feed instead. Also covers availability (ChatGPT for Mac) and what it can't do.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "OpenAI Skydive: how ChatGPT now controls your Mac by voice, and how to try it",
+        "What is OpenAI's Skydive? Voice computer control for ChatGPT on Mac explained",
+        "We tested ChatGPT's Skydive on a Mac: how fast is voice computer control?"
+      ],
+      "seo_keywords": ["openai skydive", "chatgpt skydive mac", "chatgpt computer use", "skydive openai how to use"],
+      "sources": [
+        {"title": "OpenAI: Meet Skydive", "url": "https://openai.com/index/meet-skydive/"},
+        {"title": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"},
+        {"title": "9to5Mac: OpenAI launches Skydive", "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"},
+        {"title": "The Decoder: Skydive lets ChatGPT control computers via live video", "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"}
+      ],
+      "notes_for_writer": "Test on a Mac if the team has one. Verify plan/availability on OpenAI's page before stating who gets it. Don't repeat TechRadar's 'blowing peoples minds' framing without your own test. AI weekly cap: this is the one AI slot worth spending."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c02", "c11"],
+      "working_title": "iOS 27.3 is out: Siri Recap and Live Rewind are missing, here's what you do get",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "Apple confirmed 14 Dec that Siri Recap and Live Rewind won't ship in the latest update (TechCrunch); 9to5Mac has release notes, 30 new Siri app actions and 100+ security fixes. iOS 27.4 beta 1 dropped 15 Dec. 6 outlets, Memeburn has nothing.",
+      "angle": "Information gain: install iOS 27.3 on a team iPhone and give a verdict on the 'should you update now' question. Cover what's missing, what's new (Siri app actions, Shortcuts, Home, security fixes) and which features need a newer iPhone, using Apple's release notes.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "iOS 27.3: what's new, what Apple pulled, and whether to update now",
+        "iOS 27.3 release notes: Siri AI app actions arrive, Siri Recap and Live Rewind don't",
+        "Should you install iOS 27.3? New features, missing features and security fixes"
+      ],
+      "seo_keywords": ["ios 27.3", "ios 27.3 features", "siri recap", "ios 27.3 release notes", "should i update to ios 27.3"],
+      "sources": [
+        {"title": "TechCrunch: Apple says Siri Recap and Live Rewind won't ship", "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"},
+        {"title": "9to5Mac: iOS 27.3 release notes", "url": "https://9to5mac.com/2026/12/14/ios-27-3-release-notes/"},
+        {"title": "9to5Mac: iOS 27.3 has fixes for 100+ security issues", "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/"},
+        {"title": "9to5Mac: 30 new Siri AI app actions", "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/"}
+      ],
+      "notes_for_writer": "Test on a team iPhone. Verify the 100+ security fix count and device requirements in the release notes before quoting."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c26"],
+      "working_title": "Galaxy S27 Pro: FCC filing and CAD leak, what the new camera design shows",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 74,
+      "why_now": "GSMArena and two PhoneArena pieces in the last 24h: an FCC filing shows the S27 Pro's camera design and a CAD leak shows its thickness. PhoneArena says the design differs slightly from earlier reports.",
+      "angle": "Refresh of Memeburn's 23 Nov S27 Ultra camera-leak roundup, or a follow-up built on it: add what the FCC filing and CAD leak confirm or contradict, and how far the cameras protrude. Labelled as leaks.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Galaxy S27 Pro leak: FCC filing and CAD render show camera design and thickness",
+        "Galaxy S27 Pro design: what the latest leaks confirm and what's still unclear",
+        "Galaxy S27 Pro camera bump leak: how much it sticks out"
+      ],
+      "seo_keywords": ["galaxy s27 pro", "galaxy s27 pro leak", "galaxy s27 pro camera", "galaxy s27 pro design"],
+      "sources": [
+        {"title": "GSMArena: Galaxy S27 Pro FCC filing and CAD leak", "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS0xpOEFRTzhGMFAtQnZpV00yZDFCdXE0R2J2OFdXZTI0QjJuOWVrRnJSM2NyOEpDcnlZWG9PYV9XSFhocnZ5alR5bGFQcklhVjRkRGt0RTF3WmlCTFZfck8ySkQ2NlBsNFMtaHBSS2F0ekpNZnBJWEtWUDNrY1B3MVJMSWRpYWc0UGdUanBybVM1MnJkOGt2MWhNZjJwT2tXNTByVEVReE5yX3J3UUxlTGNfbUszblE5UGRHWkR2eGFMWUFZekprTE03ek40bnFwQS0tUGJlc9IB0wFBVV95cUxNamtVRXJCR052a0QtQ0xFTXNFNy04NUFJa3BqVWdlODJVLV81Tjh0NDdvNHRBVnZHVEEwdzRScE0tdko0U2Flbks1ZFFyMWViN3NSUEk0ZWVOZDFURzBUN2ZzRnFKa1BsdWF3UjNCNGVaWDdBUGU3THJjMG5ZZ3RLYy0zRjNfS2pEMjEzTTM4cUdWZkc5ak1yT09kc2dwWmxGSVRHMU5CdkFSclVBSUdweHVNcDZHa2ltbGZTdVZSV05GQXU1WWdJX0lONXk2bkk1WWJR?oc=5"},
+        {"title": "PhoneArena: Galaxy S27 Pro camera leak", "url": "https://www.phonearena.com/news/galaxy-s27-pro-camera-leak-reveals-that-an-annoying-issue-is-here-to-stay_id185565"},
+        {"title": "PhoneArena: Galaxy S27 Pro surfaces in FCC filing", "url": "https://www.phonearena.com/news/galaxy-s27-pro-design-in-fcc-filing_id185568"}
+      ],
+      "notes_for_writer": "Existing Memeburn piece to update/link: https://memeburn.com/galaxy-s27-ultra-camera-design/ (23 Nov). If refreshing it, add a real new section and keep the date honest. Label everything as leak/unconfirmed. Dimensions: take them only from the cited pages. Check whether the S27 Pro is sold in the US before claiming availability."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c23"],
+      "working_title": "Galaxy Z Flip 9 may not be cancelled after all: it just appeared on Samsung's servers",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Android Authority and PhoneArena report the Z Flip 9 showing up on Samsung's servers, countering earlier cancellation rumours. Memeburn has nothing.",
+      "angle": "Information gain: lay out the cancellation rumour against the new server evidence and what each would mean for buyers deciding on a Flip now. Framed as a leak, with no specs or dates beyond what the sources state.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Galaxy Z Flip 9 isn't cancelled yet: Samsung server listing contradicts the rumours",
+        "Is the Galaxy Z Flip 9 still coming? What the Samsung server leak says",
+        "Galaxy Z Flip 9 server listing: what we know and what's unconfirmed"
+      ],
+      "seo_keywords": ["galaxy z flip 9", "galaxy z flip 9 cancelled", "galaxy z flip 9 release date"],
+      "sources": [
+        {"title": "Android Authority: Galaxy Z Flip 9 not cancelled", "url": "https://www.androidauthority.com/samsung-galaxy-z-flip-9-not-canceled-3746729/"},
+        {"title": "PhoneArena: Galaxy Z Flip 9 is alive and well", "url": "https://www.phonearena.com/news/samsungs-galaxy-z-flip-9-is-alive-and-well-despite-cancellation-rumors_id185588"}
+      ],
+      "notes_for_writer": "Two sources only, one leak. Keep it short, state clearly that Samsung hasn't confirmed. Fold into the S27 piece if the writer is short on time."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c25"],
+      "working_title": "How to make a custom home screen widget with Claude on iPhone and Android",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Claude's app can now turn a text prompt into a home screen widget on iPhone, iPad and Android (TechCrunch, The Decoder, 15 Dec). Fresh feature, only two outlets so far.",
+      "angle": "Hands-on how-to: build 3 real widgets with prompts, show the results on an iPhone and an Android phone, and note limits. Information gain is the first-hand test. A concrete new feature, not a routine walkthrough.",
+      "format": "how-to",
+      "est_words": 700,
+      "headline_options": [
+        "How to create a custom widget with Claude on iPhone and Android",
+        "Claude can now build home screen widgets from a prompt: we tried it",
+        "Claude widgets: how they work, what they can show, and where they fall short"
+      ],
+      "seo_keywords": ["claude widgets", "claude app widgets", "create custom widget with ai", "claude iphone widget"],
+      "sources": [
+        {"title": "TechCrunch: Claude now lets you create widgets on iOS and Android", "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"},
+        {"title": "The Decoder: Claude's new widgets", "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/"}
+      ],
+      "notes_for_writer": "Must be tested on real devices. If the writer can't test it, drop to watchlist. Check which Claude plans get the feature."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c12"],
+      "working_title": "iPhone 20 Pro rumours explained: what's claimed so far and how credible it is",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "9to5Mac (15 Dec) tries to make sense of the iPhone 20 Pro rumours; PhoneArena has two pieces on a possible design change. Long search tail ahead of launch.",
+      "angle": "Rumour tracker that sorts claims by source credibility and flags contradictions, so readers get one reference page. Everything labelled as rumour.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "iPhone 20 Pro rumours: design, features and what's credible so far",
+        "iPhone 20 Pro: every rumour we've heard, sorted by how likely it is",
+        "What to expect from the iPhone 20 Pro: a rumour guide"
+      ],
+      "seo_keywords": ["iphone 20 pro", "iphone 20 pro rumors", "iphone 20 pro design", "iphone 20 pro release date"],
+      "sources": [
+        {"title": "9to5Mac: A potential way to make sense of the iPhone 20 Pro rumors", "url": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/"},
+        {"title": "PhoneArena: iPhone 20 Pro could ditch a key feature", "url": "https://www.phonearena.com/news/iphone-20-pro-could-finally-ditch-a-key-feature-to-get-more-design-options_id185597"},
+        {"title": "PhoneArena: Apple reportedly making a big mistake with iPhone 20 design", "url": "https://www.phonearena.com/news/apple-is-reportedly-making-a-big-mistake-with-the-iphone-20-design_id185596"}
+      ],
+      "notes_for_writer": "Don't state any price, date or spec that isn't in these three pages. Pure-rumour pick, so keep it only if there's time after higher ranks; it's the first to drop."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c03"],
+      "working_title": "Over 50 million phones in 2027 could ship with recycled memory: what buyers should know",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Counterpoint Research projects phones with recycled or refurbished memory growing from ~20M units in 2026 to 50M+ in 2027 amid the memory crunch. Covered by Android Authority, PhoneArena, TechRadar (15 Dec).",
+      "angle": "Data-led explainer: what the memory crunch is, what recycled RAM means for performance and price, and why buyers may not be told. Information gain is pulling the Counterpoint figures together with the three outlets' takes.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Recycled RAM in phones: what Counterpoint's 50 million-unit forecast means for buyers",
+        "Will your next phone use refurbished memory? The memory crunch explained",
+        "Phones with recycled memory are set to more than double in 2027"
+      ],
+      "seo_keywords": ["recycled ram phones", "phone memory shortage", "ram prices smartphones 2027"],
+      "sources": [
+        {"title": "Android Authority: new phones, second-hand recycled RAM 2027", "url": "https://www.androidauthority.com/new-phones-second-hand-recycled-ram-2027-3746647/"},
+        {"title": "PhoneArena: recycled RAM chips on 50M+ phones", "url": "https://www.phonearena.com/news/recycled-ram-chips-to-be-found-on-more-than-50-million-phones_id185585"},
+        {"title": "TechRadar: over 50 million phones in 2027 could come with refurbished memory", "url": "https://www.techradar.com/phones/over-50-million-phones-launched-in-2027-could-come-with-refurbished-memory-inside-and-buyers-are-in-the-dark-about-the-cost-cutting-trick"}
+      ],
+      "notes_for_writer": "Cite Counterpoint figures only as reported by these outlets. Check whether any brand names are given before naming any."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c51"],
+      "working_title": "Why Bitcoin is down: US producer prices and the slide to $44K",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Cointelegraph reports US producer prices fell less than expected as Bitcoin slid to $44K. Memeburn already has a Bitcoin/Fed piece (bitcoin-fed-rate-hike-december).",
+      "angle": "Price-context explainer: link the PPI data to the move with USD levels, no predictions. Update the existing Memeburn Fed piece if it's recent, rather than writing a new thin article.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Why Bitcoin fell to $44K: producer prices come in hotter than expected",
+        "Bitcoin slides to $44K after US PPI data: what happened",
+        "Bitcoin price today: PPI data and the drop to $44,000"
+      ],
+      "seo_keywords": ["bitcoin price today", "why is bitcoin down", "bitcoin 44k", "us producer prices bitcoin"],
+      "sources": [
+        {"title": "Cointelegraph: US producer prices fall less than expected as Bitcoin slides to $44K", "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Memeburn: Bitcoin Fed rate hike December", "url": "https://memeburn.com/bitcoin-fed-rate-hike-december/"}
+      ],
+      "notes_for_writer": "Check the publish date of the existing Memeburn Bitcoin piece first. If it's inside 3 days, refresh it instead. No price predictions or investment advice. Verify the $44K figure against a live price. Crypto counts toward the 5/week AI+crypto cap."
+    }
+  ],
+  "watchlist": [
+    "Researcher releases iOS zero-day after Apple didn't respond (c17): only a GitHub source so far, check for Apple's response and independent confirmation at lunch",
+    "Galaxy Tab Active 6 FCC listing: removable battery, Wi-Fi 7 (c06), niche rugged tablet",
+    "Tesla FSD EU approval (c05): preliminary approval, a likely US-reader search topic if it firms up",
+    "Nvidia reportedly pausing some AI chip shipments to China (c19): wait for confirmation"
+  ]
+}

@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-14T12:49:30.887342+00:00",
-  "topics_suggested": 126,
+  "generated_at": "2026-12-15T18:40:35.302872+00:00",
+  "topics_suggested": 123,
   "topics_published": 30,
   "by_category": {
     "ai": {
-      "suggested": 22,
-      "published": 9,
-      "pickup_rate": 0.41,
-      "avg_pageviews": 165
-    },
-    "crypto": {
-      "suggested": 14,
-      "published": 3,
-      "pickup_rate": 0.21,
-      "avg_pageviews": 178
-    },
-    "tech": {
-      "suggested": 15,
-      "published": 1,
-      "pickup_rate": 0.07,
-      "avg_pageviews": 74
+      "suggested": 20,
+      "published": 7,
+      "pickup_rate": 0.35,
+      "avg_pageviews": 98
     },
     "phone": {
       "suggested": 75,
-      "published": 17,
-      "pickup_rate": 0.23,
-      "avg_pageviews": 353
+      "published": 19,
+      "pickup_rate": 0.25,
+      "avg_pageviews": null
+    },
+    "tech": {
+      "suggested": 13,
+      "published": 1,
+      "pickup_rate": 0.08,
+      "avg_pageviews": 74
+    },
+    "crypto": {
+      "suggested": 15,
+      "published": 3,
+      "pickup_rate": 0.2,
+      "avg_pageviews": 172
     }
   },
   "by_format": {
+    "news": {
+      "suggested": 50,
+      "published": 13,
+      "pickup_rate": 0.26,
+      "avg_pageviews": 115
+    },
     "explainer": {
       "suggested": 46,
-      "published": 8,
-      "pickup_rate": 0.17,
-      "avg_pageviews": 310
-    },
-    "news": {
-      "suggested": 53,
-      "published": 14,
-      "pickup_rate": 0.26,
-      "avg_pageviews": 123
+      "published": 7,
+      "pickup_rate": 0.15,
+      "avg_pageviews": null
     },
     "listicle": {
-      "suggested": 6,
-      "published": 2,
-      "pickup_rate": 0.33,
-      "avg_pageviews": 353
+      "suggested": 5,
+      "published": 1,
+      "pickup_rate": 0.2,
+      "avg_pageviews": null
     },
     "comparison": {
-      "suggested": 15,
-      "published": 5,
-      "pickup_rate": 0.33,
+      "suggested": 16,
+      "published": 7,
+      "pickup_rate": 0.44,
       "avg_pageviews": null
     },
     "review-roundup": {
@@ -61,8 +61,8 @@
     },
     "how-to": {
       "suggested": 5,
-      "published": 1,
-      "pickup_rate": 0.2,
+      "published": 2,
+      "pickup_rate": 0.4,
       "avg_pageviews": null
     }
   }
