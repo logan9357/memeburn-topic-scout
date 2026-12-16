@@ -1,115 +1,5 @@
 [
   {
-    "brief_date": "2026-12-01",
-    "rank": 1,
-    "working_title": "Anthropic delays its next AI model and pushes for a binding AI safety law",
-    "category": "ai",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 80,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 2,
-    "working_title": "A spyware app disguised as a diagnostics tool was on the App Store for six months",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 75,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 3,
-    "working_title": "Samsung Galaxy S27 Ultra and Plus leaks: new colors and a bigger front camera upgrade",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 66,
-    "published": true,
-    "article_url": "https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/",
-    "article_title": "Samsung Galaxy Z Fold 9 Ultra Camera Leak Points to a Familiar 10MP Telephoto",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 261.1,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 4,
-    "working_title": "Amazon launches AI-native Docs, Sheets and Slides to take on Microsoft and Google",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 68,
-    "published": true,
-    "article_url": "https://memeburn.com/amazons-ai-docs-sheets-and-slides-run-on-a-meter-what-aws-quick-actually-costs/",
-    "article_title": "Amazon’s AI Docs, Sheets and Slides Run on a Meter: What AWS Quick Actually Costs in 2026",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 21.3,
-    "pageviews": 74.0
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 5,
-    "working_title": "Apple strikes deals with news publishers to make Siri's AI smarter",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 63,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 6,
-    "working_title": "Qualcomm's next Snapdragon flagship chip reportedly won't support LPDDR6 memory",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 7,
-    "working_title": "Apple reportedly moving away from full-unit replacements for cracked iPhone Duo displays",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 8,
-    "working_title": "Bitcoin is on track for its worst month since 2022 — here's why it's down",
-    "category": "crypto",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 64,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 9,
-    "working_title": "3 Cyber Monday tech deals still live today: controllers, cables and earbuds",
-    "category": "tech",
-    "urgency": "today",
-    "format": "listicle",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-01",
-    "rank": 10,
-    "working_title": "Galaxy Watch 8 Classic LTE drops $150, its lowest price since June",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 56,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-02",
     "rank": 1,
     "working_title": "iPhone Duo outsold Samsung's Galaxy Z Fold8 duo by 37% in week three",
@@ -888,10 +778,10 @@
     "format": "comparison",
     "score": 83,
     "published": true,
-    "article_url": "https://memeburn.com/xiaomi-18-price-and-the-potentially-shrinking-gap-below-the-18-pro/",
-    "article_title": "Xiaomi 18 Price and the Potentially Shrinking Gap Below the 18 Pro",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 22.2,
+    "article_url": "https://memeburn.com/xiaomi-18-vs-pixel-11/",
+    "article_title": "Xiaomi 18 vs Pixel 11: Same Size, 45% More Battery, and One Big Catch",
+    "author": "Vincee Cole",
+    "hours_to_publish": 173.2,
     "pageviews": null
   },
   {
@@ -1012,7 +902,12 @@
     "urgency": "today",
     "format": "news",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/best-oura-ring-alternatives/",
+    "article_title": "Best Oura Ring Alternatives With No Subscription That You Can Still Buy in the US",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 147.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-10",
@@ -1292,7 +1187,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/exynos-2700-vs-snapdragon-8-elite-extreme-gen-6/",
+    "article_title": "Exynos 2700 vs Snapdragon 8 Elite Extreme Gen 6: Samsung’s Early CPU Scores Look Competitive",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 67.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -1377,6 +1277,86 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 57,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 1,
+    "working_title": "OpenAI's Skydive lets ChatGPT control your Mac by voice: what it does and who can use it",
+    "category": "ai",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 85,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 2,
+    "working_title": "iOS 27.3 is out: Siri Recap and Live Rewind are missing, here's what you do get",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 3,
+    "working_title": "Galaxy S27 Pro: FCC filing and CAD leak, what the new camera design shows",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 74,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 4,
+    "working_title": "Galaxy Z Flip 9 may not be cancelled after all: it just appeared on Samsung's servers",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 5,
+    "working_title": "How to make a custom home screen widget with Claude on iPhone and Android",
+    "category": "phone",
+    "urgency": "today",
+    "format": "how-to",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 6,
+    "working_title": "iPhone 20 Pro rumours explained: what's claimed so far and how credible it is",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 7,
+    "working_title": "Over 50 million phones in 2027 could ship with recycled memory: what buyers should know",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-15",
+    "rank": 8,
+    "working_title": "Why Bitcoin is down: US producer prices and the slide to $44K",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
     "published": false
   }
 ]

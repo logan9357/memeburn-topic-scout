@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T18:40:35.302872+00:00",
-  "topics_suggested": 123,
+  "generated_at": "2026-12-16T11:13:07.913666+00:00",
+  "topics_suggested": 121,
   "topics_published": 30,
   "by_category": {
+    "phone": {
+      "suggested": 75,
+      "published": 20,
+      "pickup_rate": 0.27,
+      "avg_pageviews": null
+    },
     "ai": {
       "suggested": 20,
       "published": 7,
       "pickup_rate": 0.35,
       "avg_pageviews": 98
     },
-    "phone": {
-      "suggested": 75,
-      "published": 19,
-      "pickup_rate": 0.25,
-      "avg_pageviews": null
-    },
     "tech": {
-      "suggested": 13,
-      "published": 1,
-      "pickup_rate": 0.08,
-      "avg_pageviews": 74
+      "suggested": 11,
+      "published": 0,
+      "pickup_rate": 0.0,
+      "avg_pageviews": null
     },
     "crypto": {
       "suggested": 15,
@@ -29,28 +29,22 @@
     }
   },
   "by_format": {
+    "comparison": {
+      "suggested": 16,
+      "published": 7,
+      "pickup_rate": 0.44,
+      "avg_pageviews": null
+    },
     "news": {
-      "suggested": 50,
+      "suggested": 48,
       "published": 13,
-      "pickup_rate": 0.26,
-      "avg_pageviews": 115
+      "pickup_rate": 0.27,
+      "avg_pageviews": 135
     },
     "explainer": {
       "suggested": 46,
       "published": 7,
       "pickup_rate": 0.15,
-      "avg_pageviews": null
-    },
-    "listicle": {
-      "suggested": 5,
-      "published": 1,
-      "pickup_rate": 0.2,
-      "avg_pageviews": null
-    },
-    "comparison": {
-      "suggested": 16,
-      "published": 7,
-      "pickup_rate": 0.44,
       "avg_pageviews": null
     },
     "review-roundup": {
@@ -60,9 +54,15 @@
       "avg_pageviews": null
     },
     "how-to": {
-      "suggested": 5,
+      "suggested": 6,
       "published": 2,
-      "pickup_rate": 0.4,
+      "pickup_rate": 0.33,
+      "avg_pageviews": null
+    },
+    "listicle": {
+      "suggested": 4,
+      "published": 1,
+      "pickup_rate": 0.25,
       "avg_pageviews": null
     }
   }

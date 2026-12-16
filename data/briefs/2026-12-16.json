@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-16",
+  "language": "en",
+  "summary": "Thin phone-news day: the one genuinely big consumer story is the iOS zero-day dropped on GitHub after Apple went quiet (2,232 HN points), so it leads. The rest is a practical phone mix (Google Fi Super Network for Pixels, Nothing OS lag fix, Fold 8 Ultra deal, Redmi Note 18 comparison) plus one AI and one crypto pick, kept at 8 rather than padded. Note: knowledge/editorial_profile.md was built 2026-11-13 and is now over 30 days old, so run /learn-process soon. Reddit was blocked (403), the only crawl source failure.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c03"],
+      "working_title": "Researcher releases iOS zero-day after Apple doesn't respond: what iPhone owners should do now",
+      "category": "phone",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 82,
+      "why_now": "Hacker News front page with 2,232 points and 1,107 comments; PCMag covered it within hours (Dec 15); Memeburn has nothing on it.",
+      "angle": "A practical, calm explainer: what has actually been disclosed, whether a fix exists, and the protective steps iPhone owners can take today (update status, Lockdown Mode). Information gain is the checklist, which the news rewrites skip.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Researcher drops an iOS zero-day after Apple's silence: what iPhone owners should do",
+        "iOS zero-day released publicly: is your iPhone at risk and how to protect it",
+        "iPhone zero-day published on GitHub: what we know and what to do"
+      ],
+      "seo_keywords": ["ios zero-day", "iphone zero-day vulnerability", "is my iphone safe", "ios security update"],
+      "sources": [
+        {"title": "Researcher releases iOS zero-day after no response from Apple (HN / GitHub)", "url": "https://github.com/lostfnm/hotd0g"},
+        {"title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw - PCMag", "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzF1bV85QWxoVmU4OEJLMGhhOU45QnZSaVJlbUhlbEVLNVdzdVBCV1RHUFpTak0tZmhpVVpNRUNVRFBMZThwcXpFY3JwVGZIYVoyclRNdzA0NDFackpfcE5TNUxxQXNRZFJJLXJSeFNsaWdXVEowbWZ3YWFpUUxwVmF2a0UzN2diLXJXSm9XUzFwRG5vYUE?oc=5"}
+      ],
+      "notes_for_writer": "Verify severity, affected iOS versions and whether Apple has responded before writing specifics; the candidates only give the headline, so don't state technical details you can't confirm. Do not link to or describe how to run the exploit code. Check Apple's security-updates page for a patch."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c01"],
+      "working_title": "Gemini's computer use is now free on Mac: what it can do and how to try it",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "Covered by The Verge, Engadget, 9to5, PCMag (x2) and The Decoder within about 18 hours; Memeburn has nothing. Free access removes the paywall barrier, so 'how do I use it' searches should follow.",
+      "angle": "Hands-on: run three real repetitive tasks (for example filling a web form from a PDF) in the free Mac app and report what worked and what didn't. A first-hand test is the information gain.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Gemini's computer use is free on Mac: we tried it on three repetitive tasks",
+        "How to use Gemini's free computer use on Mac, and what it can't do yet",
+        "Google's free Gemini agent on Mac: what it does and who it's for"
+      ],
+      "seo_keywords": ["gemini computer use mac", "gemini mac app free", "gemini agent how to use", "what is gemini app"],
+      "sources": [
+        {"title": "Gemini's computer use is now free on Mac - The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"},
+        {"title": "Google opens background Computer Use to free Gemini Mac users - The Decoder", "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"}
+      ],
+      "notes_for_writer": "Test on a team Mac before writing; confirm macOS version requirements and any usage limits in the app. AI beat is capped at 5/week; check the count. Capped at medium because it is an incremental product update."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c05"],
+      "working_title": "Redmi Note 18 series vs the previous Note generation: what's changing with the first Pro Max",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 74,
+      "why_now": "GizmoChina reports Xiaomi confirmed the Redmi Note 18 series, including the first Note-line Pro Max, will debut in China on December 22. GSMArena also has it. Budget and mid-range Redmi comparisons are Memeburn's proven top-traffic format.",
+      "angle": "A reasoned pre-launch comparison of the Note 18 lineup against the outgoing Note generation: what the new Pro Max tier means and who should wait. Add a verdict rather than a spec table.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Redmi Note 18 vs Redmi Note 17: what the new Pro Max changes and whether to wait",
+        "Redmi Note 18 series launch date, Pro Max model and what to expect",
+        "Should you wait for the Redmi Note 18? What we know before December 22"
+      ],
+      "seo_keywords": ["redmi note 18 pro max", "redmi note 18 release date", "redmi note 18 vs note 17", "redmi note 18 price"],
+      "sources": [
+        {"title": "Redmi Note 18 series announced, with first Pro Max model in the line - GizmoChina", "url": "https://www.gizmochina.com/2026/12/16/redmi-note-18-series-announced-with-first-pro-max-model-in-the-line/"},
+        {"title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena", "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbHRIaTNYTW1kRkxfLTRla1ZjTWpvSkRzajR4NTh5dVhmM3phQmlteGs4eEdaeVZaVGlnT0QxT1FNaHN3Ul9yVkFhS0hobTdQWnVVNVUzd1ZJX01JRzJ3b25PNkJsLWpySDJOTjJXN3BRczRlWmJNMFdEQ2c5NGl3X3o5Vkl6LUxIY1o2R3VnQThpS0htV0k4U2JOQkczb1NTemJRRFFvV2k3WDlkc0tz0gGrAUFVX3lxTE5RakJ6ZjdldW1yV2NvVFdKLU9sS1h6cEhMS0NDSno1Yl9WemYtWU0xdk1TU003VzkxYzMtNzNkSnNRU3dNY3luRnJQZGI4cE8xME82MXkzb2FYclpDQzF4NE03dWFIZGlGTlhxODZQTDFaSVdSV004aEVxVUFkcDhkelItSk56ZGd1V0daNmphTW1qZzNXeUlzT3d2aFkwdGp3MVcyM1BpTWR3SQ?oc=5"}
+      ],
+      "notes_for_writer": "Only the Dec 22 China debut and the Pro Max tier are confirmed in the candidates; pull all specs and prices for the Note 17 side from GSMArena and say clearly which Note 18 specs are still unconfirmed. The launch is China-first, so tell readers US availability isn't expected or announced and don't claim US pricing. Consider a refresh piece after the launch."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c07"],
+      "working_title": "Google Fi Super Network is now widely available on Pixel 9 through Pixel 11 Pro: how to get it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Android Authority and PhoneArena both ran it within hours (Dec 15-16). It is a US carrier feature and Memeburn has nothing on it.",
+      "angle": "Which Pixels qualify, whether it is enabled automatically, and what Fi customers should check on their own phone. Add a first-hand check on a team Pixel if one is on Fi.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Google Fi Super Network: which Pixel phones get it and how to check yours",
+        "Google Fi's Super Network is rolling out to Pixel 9 through Pixel 11 Pro",
+        "What is Google Fi Super Network and is your Pixel eligible?"
+      ],
+      "seo_keywords": ["google fi super network", "super network pixel", "google fi pixel 11 pro", "pixel 9 google fi"],
+      "sources": [
+        {"title": "Google Fi says Super Network is now widely available for eligible Pixel phones - Android Authority", "url": "https://www.androidauthority.com/google-fi-super-network-access-3746887/"},
+        {"title": "Pixel 9 through Pixel 11 Pro owners are finally getting Google's 5G superpower - PhoneArena", "url": "https://www.phonearena.com/news/pixel-phones-getting-google-fi-super-network-access_id185605"}
+      ],
+      "notes_for_writer": "Verify the exact eligible models and any plan requirements against Google's own Fi page; the summaries say provisioning is automatic for supported devices. Don't state speeds or pricing without a source."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c55"],
+      "working_title": "Galaxy Z Fold 8 Ultra deal: how big the discount is and the last day to get it by Christmas",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "PhoneArena reports a no-trade-in discount on the Fold 8 Ultra, with a hard cut-off to receive it by December 25. Holiday deal intent is peaking.",
+      "angle": "Verify the live price at major US retailers, state the exact discount and the delivery deadline, and give a clear buy-or-wait verdict. A price check is the information gain.",
+      "format": "news",
+      "est_words": 450,
+      "headline_options": [
+        "Galaxy Z Fold 8 Ultra drops in price: the deal, and the cut-off to get it by Christmas",
+        "Galaxy Z Fold 8 Ultra price cut: is it worth it before December 25?",
+        "Where to buy the Galaxy Z Fold 8 Ultra for less this week"
+      ],
+      "seo_keywords": ["galaxy z fold 8 ultra deal", "galaxy z fold 8 ultra price", "samsung fold deal christmas"],
+      "sources": [
+        {"title": "It's not too late to get the Galaxy Z Fold 8 Ultra at a huge discount before Christmas - PhoneArena", "url": "https://www.phonearena.com/news/samsung-galaxy-z-fold-8-ultra-last-minute-christmas-deal-huge-discount-no-trade-in_id185610"}
+      ],
+      "notes_for_writer": "Single source, so check the current price and stock yourself before publishing; deals expire. Use USD prices exactly as the retailer shows them. Don't cite a discount figure you haven't verified."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c51"],
+      "working_title": "Nothing OS update is making some phones lag: what's causing it and the fix rolling out",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Android Authority reports the latest Nothing OS update causes lag, with a Nothing Launcher update that appears to fix the stuttering. It is a widely felt bug with a concrete fix, which is the kind of how-to that earns search traffic.",
+      "angle": "A short fix guide: affected phones, how to update the launcher, and what to do if lag persists. Testing the fix on a Nothing phone is the information gain.",
+      "format": "how-to",
+      "est_words": 500,
+      "headline_options": [
+        "Nothing OS update causing lag? Here's the launcher fix that's rolling out",
+        "Why your Nothing phone is stuttering after the latest update and how to fix it",
+        "Nothing Launcher update fixes animation lag on affected phones"
+      ],
+      "seo_keywords": ["nothing os 5 lag", "nothing phone laggy after update", "nothing launcher update", "nothing os animation lag fix"],
+      "sources": [
+        {"title": "Nothing's latest OS update is making some phones lag, but a fix is rolling out - Android Authority", "url": "https://www.androidauthority.com/nothing-os-5-animation-lag-launcher-update-fix-3747076/"}
+      ],
+      "notes_for_writer": "Single source: confirm which models are affected and that the launcher fix is live. The source says the fix 'appears' to work, so keep that hedge unless you test it. Skip the piece if you can't verify it."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c11"],
+      "working_title": "WisdomTree gets SEC relief for tokenized ETF shares: what it means for the $16 trillion ETF market",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "CoinDesk and Cointelegraph both report an SEC no-action letter (Dec 15) that could open new trading and settlement channels for US ETFs without separate funds. Memeburn has nothing on it, and it is a US regulatory story with a clear reader question.",
+      "angle": "Plain-English explainer of what a no-action letter does and doesn't allow, and what tokenized ETF shares mean for ordinary US investors. No price predictions or investment advice.",
+      "format": "explainer",
+      "est_words": 650,
+      "headline_options": [
+        "WisdomTree gets SEC no-action relief for tokenized ETF shares: what it means",
+        "What the SEC's WisdomTree tokenization relief changes for ETF investors",
+        "Tokenized ETFs explained: why the SEC's WisdomTree decision matters"
+      ],
+      "seo_keywords": ["wisdomtree sec no-action letter", "tokenized etf", "tokenized etf shares", "sec tokenization"],
+      "sources": [
+        {"title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization - CoinDesk", "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization"},
+        {"title": "WisdomTree secures SEC relief for tokenized ETF shares - Cointelegraph", "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "The candidates only carry short summaries, so read the SEC letter itself or the full articles for the exact scope. Crypto is capped at 5/week; check the count."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c41"],
+      "working_title": "Viral test claims GPT-6.3 Astra can guess your phone PIN from a webcam: how worried should you be?",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Android Authority reports a startup's claim that OpenAI's newest model guessed phone passwords from MacBook webcam videos with the screen hidden. It has a clear phone-security reader hook, and Memeburn has nothing on it.",
+      "angle": "Treat it as an unverified claim and spell out how credible it is: who ran the test, what the conditions were, and the practical steps (cover your hand, use biometrics, a longer PIN). Skepticism plus practical advice is the information gain.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Can GPT-6.3 Astra really guess your phone PIN from a webcam? What the viral test shows",
+        "Viral claim: AI guessed phone PINs from webcam video. Here's what to do anyway",
+        "How to protect your phone PIN from shoulder surfing, human or AI"
+      ],
+      "seo_keywords": ["gpt-6.3 astra guess pin", "can ai guess your phone pin", "protect phone pin", "phone pin security"],
+      "sources": [
+        {"title": "Viral test claims GPT-6.3 Astra can guess your phone's PIN just by watching you type - Android Authority", "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/"}
+      ],
+      "notes_for_writer": "Single source and a startup's claim, so label it as a claim throughout and do not present it as established fact. Look for the original test or any independent replication; drop the pick if there's nothing to check beyond the Android Authority piece."
+    }
+  ],
+  "watchlist": [
+    "Nvidia reportedly pausing AI chip shipments to China (TechCrunch, The Decoder): check for an official statement, and the US-China chip angle",
+    "North Korea behind 83% of global crypto theft in 2026, per a report: possible explainer if more outlets pick it up",
+    "Early Galaxy S28 chip rumor (PhoneArena): a single-source opinion piece, so wait for a leak with a credible source",
+    "Motorola's upcoming wide foldable (first official look, GSMArena): good comparison material if specs land",
+    "Motorola Signature 27 reviews are out (GSMArena) and Galaxy Tab Active 6 listings are surfacing, but neither has a strong angle yet"
+  ]
+}
