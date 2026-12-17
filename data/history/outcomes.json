@@ -1,125 +1,5 @@
 [
   {
-    "brief_date": "2026-12-02",
-    "rank": 1,
-    "working_title": "iPhone Duo outsold Samsung's Galaxy Z Fold8 duo by 37% in week three",
-    "category": "phone",
-    "urgency": "today",
-    "format": "comparison",
-    "score": 83,
-    "published": true,
-    "article_url": "https://memeburn.com/the-iphone-duo-beat-samsungs-fold8-pair-by-37-in-week-three/",
-    "article_title": "The iPhone Duo Beat Samsung’s Fold8 Pair by 37% in Week Three",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 21.4,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 2,
-    "working_title": "OpenAI cuts its funding target to $20B as investors balk at its valuation and losses",
-    "category": "ai",
-    "urgency": "today",
-    "format": "news",
-    "score": 77,
-    "published": true,
-    "article_url": "https://memeburn.com/why-openai-cant-close-20-billion-at-a-1-25-trillion-valuation/",
-    "article_title": "Why OpenAI Can’t Close $20 Billion at a $1.25 Trillion Valuation",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 58.3,
-    "pageviews": 98.0
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 3,
-    "working_title": "Amazon releases Ergo, its first open-weight AI model",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 68,
-    "published": true,
-    "article_url": "https://memeburn.com/ai-benchmarks-explained/",
-    "article_title": "AI Benchmarks Explained: How to Read Every AI Model Launch Chart",
-    "author": "Vincee Cole",
-    "hours_to_publish": 221.9,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 4,
-    "working_title": "Samsung Galaxy S27 and S27+ color options leak",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 5,
-    "working_title": "Meta spotted testing IRL, a new local-events app",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 6,
-    "working_title": "How accurate are Fitbit, Apple Watch and other sleep trackers?",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 7,
-    "working_title": "Apple loses bid to appeal class certification in the Apple Pay antitrust case",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 57,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 8,
-    "working_title": "Waze vs Google Maps: reliability depends on where you are",
-    "category": "tech",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 56,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 9,
-    "working_title": "iPhone 18e dummy unit shows an updated front design",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 55,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-02",
-    "rank": 10,
-    "working_title": "Trump Media borrows $450 million against its bitcoin to pay off debt",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 55,
-    "published": true,
-    "article_url": "https://memeburn.com/trump-media-margin-call/",
-    "article_title": "Trump Media Borrowed $200 Million Against Bitcoin on Monday. By Friday, the Lender Reportedly Wanted $25 Million More",
-    "author": "Vincee Cole",
-    "hours_to_publish": 72.6,
-    "pageviews": 172.0
-  },
-  {
     "brief_date": "2026-12-03",
     "rank": 1,
     "working_title": "Nvidia's Jensen Huang Admits AI Chips Reached China in Closed-Door Congress Testimony",
@@ -333,10 +213,10 @@
     "format": "comparison",
     "score": 72,
     "published": true,
-    "article_url": "https://memeburn.com/samsung-dynamic-island-one-ui-9-5/",
-    "article_title": "Samsung’s Dynamic Island Already Runs on a Galaxy S26 Ultra",
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-iphone-17e/",
+    "article_title": "Galaxy S26 FE vs iPhone 17e: Both Launched at $699, but Only Samsung’s Price Has Moved",
     "author": "Vincee Cole",
-    "hours_to_publish": 97.2,
+    "hours_to_publish": 285.9,
     "pageviews": null
   },
   {
@@ -892,7 +772,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 62,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-iphone-17e/",
+    "article_title": "Galaxy S26 FE vs iPhone 17e: Both Launched at $699, but Only Samsung’s Price Has Moved",
+    "author": "Vincee Cole",
+    "hours_to_publish": 165.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-10",
@@ -1357,6 +1242,86 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 1,
+    "working_title": "Researcher releases iOS zero-day after Apple doesn't respond: what iPhone owners should do now",
+    "category": "phone",
+    "urgency": "breaking",
+    "format": "explainer",
+    "score": 82,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 2,
+    "working_title": "Gemini's computer use is now free on Mac: what it can do and how to try it",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 72,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 3,
+    "working_title": "Redmi Note 18 series vs the previous Note generation: what's changing with the first Pro Max",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 74,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 4,
+    "working_title": "Google Fi Super Network is now widely available on Pixel 9 through Pixel 11 Pro: how to get it",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 5,
+    "working_title": "Galaxy Z Fold 8 Ultra deal: how big the discount is and the last day to get it by Christmas",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 6,
+    "working_title": "Nothing OS update is making some phones lag: what's causing it and the fix rolling out",
+    "category": "phone",
+    "urgency": "today",
+    "format": "how-to",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 7,
+    "working_title": "WisdomTree gets SEC relief for tokenized ETF shares: what it means for the $16 trillion ETF market",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-16",
+    "rank": 8,
+    "working_title": "Viral test claims GPT-6.3 Astra can guess your phone PIN from a webcam: how worried should you be?",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
     "published": false
   }
 ]

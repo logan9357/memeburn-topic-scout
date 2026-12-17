@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-17",
+  "language": "en",
+  "summary": "Thin, tech-heavy day: Apple Vision Pro's US store shortage leads, with a phone block (big-battery comparison, S27 Ultra refresh) carrying search traffic. Reddit crawl was blocked (403), so community signals are light. The editorial profile is older than 30 days (built 2026-11-13); consider re-running /learn-process.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": [
+        "c01"
+      ],
+      "working_title": "Apple Vision Pro is nearly impossible to buy in US stores: what it means if you want one",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Bloomberg-sourced report picked up by The Verge and TechCrunch (5 sources in ~3.5h): Vision Pro no longer available for pickup at nearly all US Apple stores; TechCrunch says only 3 of 269 stores still stock it. Memeburn has nothing on it.",
+      "angle": "Practical buyer angle the rewrites skip: the $3,499 price, where it can still be bought, and why Apple is reportedly shifting toward smart glasses, plus whether a cheaper model is coming (reported as unlikely soon).",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Apple Vision Pro is reportedly sold out at nearly every US Apple Store",
+        "Can you still buy the Apple Vision Pro? What the shortage means for the $3,499 headset"
+      ],
+      "seo_keywords": [
+        "apple vision pro availability",
+        "apple vision pro price",
+        "apple vision pro discontinued"
+      ],
+      "sources": [
+        {
+          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
+        },
+        {
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
+        }
+      ],
+      "notes_for_writer": "Bloomberg-sourced reporting: attribute it, don't state Apple's plans as fact. If a writer can check Apple's US store availability tool themselves, add that first-hand result."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": [
+        "c30"
+      ],
+      "working_title": "How to try Google's new Gemini agent for free in the US",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "9to5Google: Gemini agent now widely available for all users in the US, Australia, Canada and South Korea, following Monday's announcement. Memeburn has nothing yet.",
+      "angle": "Hands-on: the writer runs the agent on a real task and reports what it did well and where it failed, plus where to find it and who gets it. Experience-based, not a press-release rewrite.",
+      "format": "how-to",
+      "est_words": 650,
+      "headline_options": [
+        "How to use Google's Gemini agent for free (now rolling out in the US)",
+        "Gemini agent is live in the US: we tried it on real tasks"
+      ],
+      "seo_keywords": [
+        "gemini agent",
+        "gemini agent how to use",
+        "gemini agent free"
+      ],
+      "sources": [
+        {
+          "title": "Gemini agent is widely rolling out in 4 countries for free",
+          "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
+        }
+      ],
+      "notes_for_writer": "Test it on a team Google account before writing. Check the 9to5Google post for exact availability and any plan limits. Concrete rollout, not a routine feature walkthrough."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": [
+        "c02"
+      ],
+      "working_title": "Google lets schools switch off AI in Search after its FTC settlement",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Verge, TechCrunch and Engadget all report Google reversing its school-product AI policy in an FTC settlement; headlines cite a $1B figure. Memeburn has nothing on it.",
+      "angle": "Explain what actually changes for schools and parents (how AI Overviews and Gemini can now be turned off in school products), with the settlement terms stated precisely and attributed.",
+      "format": "explainer",
+      "est_words": 550,
+      "headline_options": [
+        "Google will let schools turn off AI in Search under FTC settlement",
+        "What Google's FTC settlement means for parents and school accounts"
+      ],
+      "seo_keywords": [
+        "google ftc settlement ai schools",
+        "turn off ai overviews",
+        "google ai overviews schools"
+      ],
+      "sources": [
+        {
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+        },
+        {
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+          "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
+        }
+      ],
+      "notes_for_writer": "Verify the settlement amount and scope against the Engadget and TechCrunch pieces before publishing. Consumer/child-privacy angle with a clear tech hook, not US politics."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": [
+        "c31",
+        "c47"
+      ],
+      "working_title": "Honor Power 3 vs Huawei Nova 17 SE: the big-battery phones compared",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 74,
+      "why_now": "GizmoChina: Honor Power 3 announced, pre-orders open January 14. GSMArena: Huawei Nova 17 SE tipped for a 10,000mAh battery. Two big-battery phones in one day, and comparisons are the site's top format.",
+      "angle": "Pair the two phones on battery, design and value with a reasoned verdict on who each is for, rather than a spec table. Keep announced vs leaked status clear.",
+      "format": "comparison",
+      "est_words": 800,
+      "headline_options": [
+        "Honor Power 3 vs Huawei Nova 17 SE: which big-battery phone wins?",
+        "10,000mAh phones are coming: Honor Power 3 and Nova 17 SE compared"
+      ],
+      "seo_keywords": [
+        "honor power 3",
+        "honor power 3 vs huawei nova 17 se",
+        "huawei nova 17 se battery"
+      ],
+      "sources": [
+        {
+          "title": "Honor Power 3 announced with dual headlight-style LED flashes",
+          "url": "https://www.gizmochina.com/2026/12/17/honor-power-3-announced-with-dual-headlight-style-led-flashes/"
+        },
+        {
+          "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOWZfMVVqOWQ0SUZjTEp1Q2NIb0R6dW1SVWNMbDZ6NVdoRGpmTGxRYVRMTGk3U3lNOEM1dzdiZklZd3A0YUEzZHdTUklUSlUxaXhUYmRmU3lRRWktX3B5cjhnTnBJdnhKU1otdWZSbm5JdjBteURoZVVjdjBWZHpScFZEMVQyXzkwc2Q1Ulg5MDlIR3JVdlBOQkNhWXlqLUVPU3fSAZ4BQVVfeXFMTm1lakM4RzIxVVg0R3d3dm8taENtQ0Y0T2JJby1VNXA2bG9jUjlndGNpd0ZUaHNQbjU2LVREOWZ4ZklaQWVQcjRPNTZaajVQUGN1YXZZZkJYZ3NaLVRnUk1lMk9YUEVyc2lGbFZURUxfYXVQZUlUaGFvQms3S2YxLWdhXzJkdGVqUU8ycjBGUnVWODBhMmpqdVRfN0d2R1E?oc=5"
+        }
+      ],
+      "notes_for_writer": "Nova 17 SE battery is a tip: label it a leak. Neither phone is confirmed for US sale (waived for comparisons); say so up front. Pull confirmed specs only from the GizmoChina/GSMArena pages."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": [
+        "c60"
+      ],
+      "working_title": "Galaxy S27 Ultra camera bump measurements leak: what the leaks agree on",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "GSMArena: exact camera-bump measurements for the Galaxy S27 Ultra have leaked. Memeburn already has a leak-comparison piece on the S27 Ultra camera.",
+      "angle": "Refresh pick: add the new measurements to Memeburn's existing roundup and update its verdict on which leaks hold up. One stronger URL instead of a thin follow-up.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Galaxy S27 Ultra camera bump measurements leak",
+        "Galaxy S27 Ultra leaks: the camera design so far"
+      ],
+      "seo_keywords": [
+        "galaxy s27 ultra",
+        "galaxy s27 ultra camera",
+        "galaxy s27 ultra leak"
+      ],
+      "sources": [
+        {
+          "title": "Galaxy S27 Ultra's camera bump now has its exact measurements outed - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEZyNzNIQ0FnbEpXSlR4cE9wOGZHLXFVbkpoUTVtWFBRSmZ3bUxXWGdKWWtYNmlCWXR2RTRCV2ZDbU84TElUZTZBaWJqYjhYVksxbWo1ODlIMjJ0VG1zQW9vTmZnRUszYl90dUNFZlRWQjBrLWhUdjhScU9xZTZiMEIySXllRTlMMEtFY0Y1c2pZWWw5Rjh0c0pON3BId3BESHYzRTZNU1dkZ9IBpgFBVV95cUxQZHBLaHZKc3JCWWRlZ3FFZDl5bG9ycnN6Z3AyUmVhY3FGN0I1eUtGTExORFVLcENOdnNCdmNnaHlzVHdIeGxEeFVvTmpFaGdaYkRZdW1fUU5iTHlwRXdtV2pfQlYzRmRJajQ5TTB3dE1jbl94NEx4QkV4X2pPRFprQmJHMUpQOXdoNFJ0S1FIVXkyQ3h3MXpaN25aUWlsNklMbmp4RlV3?oc=5"
+        }
+      ],
+      "notes_for_writer": "Refresh Memeburn's older article 'Galaxy S27 Ultra Dummies Can't Agree on the Camera. We Lined Up Every Leak to See Which Holds Up' with a new section. Label as a leak. The GSMArena link is a Google News redirect; open it to confirm the numbers."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": [
+        "c29"
+      ],
+      "working_title": "Gemini 'Agent Understander' app: Pixel 9 reportedly left off the list",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Android Authority APK teardown: app code lists Pixel 11, Pixel 10 and Galaxy S27 series for the new app; Pixel 9 is not listed and nothing is switched on yet.",
+      "angle": "Which Pixel and Galaxy phones are reported to get it, what the app is for (per the teardown), and whether Pixel 9 owners should expect it. Framed as a teardown, not an announcement.",
+      "format": "news",
+      "est_words": 450,
+      "headline_options": [
+        "Gemini's 'Agent Understander' app may skip the Pixel 9",
+        "Which phones will get Google's Gemini Agent Understander app?"
+      ],
+      "seo_keywords": [
+        "gemini agent understander",
+        "pixel 9 gemini",
+        "pixel 10 gemini agent"
+      ],
+      "sources": [
+        {
+          "title": "Gemini is getting an ‘Agent Understander’ app, and the Pixel 9 isn’t on Google’s list",
+          "url": "https://www.androidauthority.com/gemini-agent-understander-app-apk-teardown-3747236/"
+        }
+      ],
+      "notes_for_writer": "Teardown findings can change before launch: label as such. Not a duplicate of yesterday's Google Fi pick."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": [
+        "c51",
+        "c54"
+      ],
+      "working_title": "Windows is working on turning your Android phone into a PC display",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Android Authority: first look at Link to Windows extending your display to an Android phone or tablet, plus Microsoft's Cross-Device Resume expanding toward finishing PC tasks on a phone.",
+      "angle": "Combine both items into one 'what's coming' explainer: what each feature does, what's confirmed vs in testing, and the practical use of a spare phone as a second screen.",
+      "format": "explainer",
+      "est_words": 550,
+      "headline_options": [
+        "Windows could turn your spare Android phone into a second monitor",
+        "Link to Windows and Cross-Device Resume: what Microsoft is building for Android"
+      ],
+      "seo_keywords": [
+        "link to windows extend display",
+        "cross-device resume",
+        "use android phone as second monitor"
+      ],
+      "sources": [
+        {
+          "title": "Here’s your first look at Link to Windows turning Android phones into a PC display",
+          "url": "https://www.androidauthority.com/link-to-windows-extend-display-interface-3747436/"
+        },
+        {
+          "title": "Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone",
+          "url": "https://www.androidauthority.com/cross-device-resume-phone-pc-3747415/"
+        }
+      ],
+      "notes_for_writer": "Both are in development per Android Authority; no release dates given. If a writer has a Windows Insider build, try it first-hand."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": [
+        "c42"
+      ],
+      "working_title": "SEC staff says some DeFi lending doesn't need registration: what it means",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Cointelegraph: SEC staff say certain DeFi lending activities don't require registration; lending protocols hold nearly $37B in TVL, with Aave and Morpho over half.",
+      "angle": "Plain-English explainer on what staff statements do and don't change, which protocols are named, and what it means for US users. Regulatory context only, no investment advice.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "SEC staff: some DeFi lending doesn't need to register",
+        "What the SEC's DeFi lending position means for US crypto users"
+      ],
+      "seo_keywords": [
+        "sec defi lending",
+        "sec defi registration",
+        "aave sec"
+      ],
+      "sources": [
+        {
+          "title": "SEC staff says certain DeFi lending activities don’t require registration",
+          "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "notes_for_writer": "Staff statements are not binding rules: check the SEC wording. Crypto weekly cap is 5; this is the only crypto pick today."
+    }
+  ],
+  "watchlist": [
+    "iOS camera permission bypass: 'Don't Allow' reportedly didn't stop an app (single research post, verify first)",
+    "Robinhood seeking a US national bank charter (follows OKX, MoonPay)",
+    "Allstate attributing its outage to AI-driven cyberattacks",
+    "HMD Solo 2 renders (GSMArena)"
+  ]
+}
