@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-18",
+  "language": "en",
+  "summary": "Quiet phone-news day with no Google Trends signal, so picks lean on practical, experience-able angles: Google's new 30-result login wall for logged-out Search (408 HN points), Android 18 Beta 2, and a Tensor G6 vs A20 Pro comparison. Two refresh picks update existing Memeburn pieces. Note: knowledge/editorial_profile.md was built 2026-11-13 (35 days old, past the 30-day limit; later sections were patched through 12-09), so a /learn-process refresh is due. Reddit crawl failed with a 403; all other sources worked.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c10"],
+      "working_title": "Google Search now limits logged-out users to 30 results on desktop — what changed and how to get around it",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Hit 408 points and 233 comments on the Hacker News front page; Engadget confirmed the change, so it is a verified product change and not just a rumour. Memeburn has nothing on it. It affects everyone who searches without signing in, including Incognito users.",
+      "angle": "The writer tests it first-hand: run a long query signed out and in Incognito, record where results stop and what the prompt says, and compare with a signed-in account. Then give readers practical options (sign in, use mobile, alternative engines). That original testing is the information gain.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Google Search now caps logged-out desktop users at 30 results — here's what we found when we tested it",
+        "Why Google Search asks you to sign in after 30 results, and what to do about it"
+      ],
+      "seo_keywords": ["google search login 30 results", "google search requires sign in", "google search results limit logged out"],
+      "sources": [
+        {"title": "Google Search now forcing login after 30 results (HN / Search Engine Roundtable)", "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"},
+        {"title": "Google restricts how many Search results logged-out users can see on desktop (Engadget)", "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/"}
+      ],
+      "notes_for_writer": "Test on a team machine before writing, with screenshots. Engadget says desktop only, so check mobile too. Don't state whether it's a permanent rollout or a test unless Google confirms it."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c50"],
+      "working_title": "Android 18 Beta 2 is out for Pixel: what's new and which Pixels can install it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 74,
+      "why_now": "Google released Beta 2 on 2026-12-17, and Android Authority reports new betas will arrive every two weeks. Android Authority's teardown covers Pixel HiLight work, tools for forgotten PINs and Wi-Fi hotspot device management. This is a genuinely new development on a subject Memeburn covered on 2026-12-08.",
+      "angle": "Refresh our Android 18 Beta 1 article, adding a Beta 2 section: the changes that matter to everyday users, and a clear eligibility note on which Pixels can install the beta. Install it on a team Pixel and report on the features we can actually try.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Android 18 Beta 2 for Pixel: everything new, and how to install it",
+        "Android 18 Beta 2 adds hotspot controls and PIN recovery tools — what to try first"
+      ],
+      "seo_keywords": ["android 18 beta 2", "android 18 beta 2 features", "android 18 beta pixel", "how to install android 18 beta"],
+      "sources": [
+        {"title": "Google releases Android 18 Beta 2 for Pixel phones (Android Authority)", "url": "https://www.androidauthority.com/android-18-beta-2-3747909/"},
+        {"title": "Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more (Android Authority)", "url": "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"}
+      ],
+      "notes_for_writer": "Refresh, not a new post: update https://memeburn.com/android-18-beta-1-coming-soon/ (2026-12-08) with the new facts. Verify the eligible Pixel list against Google's page. Warn readers about beta risks, and test on a real device if possible."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c25"],
+      "working_title": "Tensor G6 vs Apple A20 Pro: how the chips compare on benchmarks, GPU, AI and battery",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 72,
+      "why_now": "GizmoChina published a Tensor G6 vs A20 Pro comparison on 2026-12-16, which confirms demand for the pairing. Comparisons are Memeburn's best format (40% pickup, the strongest traffic). Chip matchups also stay searchable well beyond launch week.",
+      "angle": "Write our own verdict, not a spec table: which chip suits which kind of user (camera, on-device AI, gaming, battery), with the benchmark claims checked against a second source. We add the reasoned verdict and the sourcing check that the GizmoChina piece lacks.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Tensor G6 vs Apple A20 Pro: which chip wins on speed, AI and battery?",
+        "Tensor G6 vs A20 Pro benchmarks and specs compared"
+      ],
+      "seo_keywords": ["tensor g6 vs a20 pro", "tensor g6 benchmark", "apple a20 pro benchmark", "tensor g6 vs apple a20 pro"],
+      "sources": [
+        {"title": "Tensor G6 vs Apple A20 Pro: Benchmark score, spec sheet, and more (GizmoChina)", "url": "https://www.gizmochina.com/2026/12/16/tensor-g6-vs-apple-a20-pro-benchmark-score-spec-sheet-and-more/"}
+      ],
+      "notes_for_writer": "Only one source today. Check whether the scores are leaked, pre-release or measured, and label them that way. Don't repeat a figure you can't confirm elsewhere. Candidate category in the crawl was 'ai'; treat it as phone/chip."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c02"],
+      "working_title": "Block to pay $964M over Cash App anti-money laundering failures: what it means for users",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 71,
+      "why_now": "Announced 2026-12-17 and reported by Reuters (via Techmeme), CoinDesk and Cointelegraph. The settlement is about nearly $1B with the DOJ over Bank Secrecy Act violations, and prosecutors say Bitcoin transactions on Cash App were exploited by criminals. Memeburn has nothing on it. The reader base is US, so Cash App is directly relevant.",
+      "angle": "A reader-first explainer: what the DOJ alleged, what the settlement is and isn't (a settlement, not an admission we can state beyond the sources), and what Cash App Bitcoin users should expect. We add a clear 'does this affect my account' section that the wire coverage skips.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Block will pay $964M to settle a DOJ probe over Cash App money-laundering controls",
+        "Cash App's $964M DOJ settlement: what happened and what it means for Bitcoin users"
+      ],
+      "seo_keywords": ["block cash app settlement", "cash app doj settlement", "block $964 million", "cash app bitcoin"],
+      "sources": [
+        {"title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations (CoinDesk)", "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"},
+        {"title": "Block agrees to $964M penalty over Cash App anti-money laundering failures (Cointelegraph)", "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"},
+        {"title": "Block agrees to pay $964M to settle a DOJ probe (Reuters via Techmeme)", "url": "https://www.techmeme.com/261217/p62#a261217p62"}
+      ],
+      "notes_for_writer": "CoinDesk's headline says about $1B and the other outlets say $964M, so use $964M and cite the primary reporting. Check DOJ's own statement for the exact terms. No investment advice on Block stock. Counts toward the weekly 5-article AI/Crypto cap."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c20"],
+      "working_title": "iPhone XS Max is now 'obsolete' on Apple's list: what it means for owners",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "9to5Mac reported on 2026-12-17 that Apple moved two iPhone models, most notably the iPhone XS Max, to its obsolete list. Memeburn has not covered it. 'Is my iPhone obsolete' is a standard owner-intent search.",
+      "angle": "Explain in plain terms what 'obsolete' versus 'vintage' means for repairs, parts and iOS updates, and give XS Max owners a practical next step (trade-in, repair options, upgrade choices). Add a short check on what Apple's own support page says.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Apple says the iPhone XS Max is obsolete — what that means for repairs and updates",
+        "iPhone XS Max obsolete: should you upgrade?"
+      ],
+      "seo_keywords": ["iphone xs max obsolete", "apple obsolete products list", "iphone xs max still supported"],
+      "sources": [
+        {"title": "Apple says iPhone XS Max is now obsolete (9to5Mac)", "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/"}
+      ],
+      "notes_for_writer": "Confirm the second model and the exact definitions on Apple's support page before publishing. Don't state iOS support status from memory."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c15"],
+      "working_title": "Moto G Power (2027) leak: leaked renders show a design refresh and a new chipset",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Android Authority and PhoneArena both ran leaked renders on 2026-12-17, with PhoneArena reporting a design refresh and a new chipset. Budget phones from Motorola are a proven Memeburn traffic area. Memeburn covered an earlier Moto G Power 2027 database leak on 2026-12-10.",
+      "angle": "Refresh our earlier Moto G Power 2027 piece with the new renders and chipset detail, then frame it against the Moto G Power it replaces (what has to improve). Label everything as a leak.",
+      "format": "news",
+      "est_words": 500,
+      "headline_options": [
+        "Moto G Power (2027) leaked renders show a new design and chipset",
+        "Moto G Power 2027 leak: what we know so far about design, chip and price"
+      ],
+      "seo_keywords": ["moto g power 2027", "moto g power 2027 leak", "moto g power 2027 release date"],
+      "sources": [
+        {"title": "Motorola's next Moto G Power gets exposed in new leak (Android Authority)", "url": "https://www.androidauthority.com/moto-g-power-2027-images-3747823/"},
+        {"title": "Leaked Moto G Power (2027) renders reveal a design refresh and a new chipset (PhoneArena)", "url": "https://www.phonearena.com/news/leaked-moto-g-power-2027-renders-reveal-a-design-refresh-and-a-new-chipset_id185654"}
+      ],
+      "notes_for_writer": "Refresh https://memeburn.com/moto-g-power-shows-up-in-green-database/ (2026-12-10). Name the chipset only if the sources do. No price or date unless sourced."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c13"],
+      "working_title": "Thinking Machines launches Inkling Interaction, a real-time AI model, in a free US preview",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "Techmeme and TechCrunch covered the launch on 2026-12-17/18. It's a free US preview of a model that listens, watches and talks in real time while running tools and agents, shipping about seven months after the first research preview. Memeburn has nothing on it.",
+      "angle": "Lead with what a US reader can actually do: who can access the preview, what it does, and what's still limited. Add a short 'how it differs' note against standard chat assistants based on the company's own description, and no claims beyond the sources.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Thinking Machines opens a free US preview of Inkling Interaction, its real-time AI model",
+        "What is Inkling Interaction, and how do you get into the free preview?"
+      ],
+      "seo_keywords": ["thinking machines inkling", "inkling interaction", "thinking machines ai model"],
+      "sources": [
+        {"title": "Thinking Machines launches its real-time AI model in limited preview (TechCrunch)", "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"},
+        {"title": "Thinking Machines launches a free US preview of Inkling Interaction (Techmeme)", "url": "https://www.techmeme.com/261217/p64#a261217p64"}
+      ],
+      "notes_for_writer": "TechCrunch calls it a limited preview and Techmeme says free US preview, so check the sign-up page for access rules. Routine AI launch, so skip it if the preview turns out to be waitlist-only. Counts toward the weekly AI/Crypto cap."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c47"],
+      "working_title": "Galaxy Z Fold 9 and Z Fold 9 Ultra: what we know so far, and what to expect from the thinner design",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "GizmoChina published a roundup on 2026-12-18. It says the Fold 9 series will reportedly get thinner and smaller than the Fold 8 while gaining battery capacity. Samsung foldable launch hype has a long search tail ahead of Unpacked. Memeburn ran a Fold 9 Ultra camera leak on 2026-12-12.",
+      "angle": "Turn it into a rolling 'everything we know' explainer by updating the Fold 9 Ultra camera leak piece, with a table that marks each claim as leak or confirmed. Add a 'Fold 8 vs Fold 9 rumoured changes' section.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Galaxy Z Fold 9 and Fold 9 Ultra: everything we know so far",
+        "Galaxy Z Fold 9 rumours: thinner design, bigger battery, and what's still unconfirmed"
+      ],
+      "seo_keywords": ["galaxy z fold 9", "galaxy z fold 9 ultra", "galaxy z fold 9 rumors", "galaxy z fold 9 release date"],
+      "sources": [
+        {"title": "Galaxy Z Fold 9 and Z Fold 9 Ultra: everything we know so far (GizmoChina)", "url": "https://www.gizmochina.com/2026/12/18/galaxy-z-fold-9-and-z-fold-9-ultra-everything-we-know-so-far/"}
+      ],
+      "notes_for_writer": "Single-source rumour roundup. Treat every spec as a rumour and don't state a launch date or price. Link https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/ and ideally refresh that piece. Drop this pick if you're short on time."
+    }
+  ],
+  "watchlist": [
+    "Nvidia chip-smuggling fallout: Lutnick Senate hearing, Foxconn named, and a possible Commerce rule requiring chip location verification within weeks. Mostly a policy story, so only worth a pick if a consumer or GPU-supply angle emerges",
+    "Crypto theft totals: TechRadar says $7.4B and Cointelegraph reports $8B and $10B (Chainalysis) for 2026. Wait until the figures reconcile before writing",
+    "Base's quantum-security group with Aave, Uniswap and 31 others, plus Binance's post-quantum upgrade timeline: a possible crypto explainer later this week",
+    "MacBook Air M5 and MacBook Neo ($629) holiday deals: check at lunch whether the prices still hold before running a deals piece",
+    "Apple's 2027 product roundup (Engadget) and the iPad mini teardown: possible Apple 2027 explainer in the CES run-up"
+  ]
+}
