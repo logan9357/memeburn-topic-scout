@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-19",
+  "language": "en",
+  "summary": "Thin phone-news day, so 7 picks instead of 8 (no padding): the big story is Google's Gemini Helium replacing Hydrogen after a month, and the best phone pick is a Pixel 11a vs Pixel 10a comparison off today's retail leak. Phone is 3 of 7 (below the ~70% target; nothing else phone-shaped had a real angle). Data notes: Reddit crawl failed (403), all other sources ok. The editorial profile was built 2026-11-13 (over 30 days ago) but its sections were last updated 2026-12-09.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Gemini Helium vs Hydrogen: what changed in Google's new fast model and what it costs",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 82,
+      "why_now": "Google announced Gemini Helium on Dec 18 as the replacement for Hydrogen, which launched about a month ago; 4 sources in the crawl including Android Authority, 9to5Google and The Decoder, and 637 points on Hacker News. The Decoder reports that at its highest reasoning setting Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. Memeburn has nothing on Helium. Autocomplete shows 'what is gemini helium vs hydrogen'.",
+      "angle": "Information gain: a side-by-side of Helium vs Hydrogen (what Google says is faster and cheaper, which tasks it targets: high-volume workloads, parallel subagents, everyday tasks) with the benchmark/cost claim attributed to Artificial Analysis rather than repeated as fact. Include a clear 'who should switch' verdict.",
+      "format": "comparison",
+      "est_words": 1600,
+      "headline_options": [
+        "Gemini Helium vs Hydrogen: What Google Changed in a Month, and Who Should Switch",
+        "Google Replaces Gemini Hydrogen With Helium: Faster, Cheaper, and Claimed to Match Opus 5.5"
+      ],
+      "seo_keywords": ["gemini helium", "gemini helium vs hydrogen", "what is gemini helium"],
+      "sources": [
+        {"title": "Introducing Gemini Helium (Google)", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"},
+        {"title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents (The Decoder)", "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"},
+        {"title": "Google announces 'Gemini Helium' to replace one-month-old Hydrogen (9to5Google)", "url": "https://9to5google.com/2026/12/18/gemini-helium/"}
+      ],
+      "notes_for_writer": "Take prices, context limits and availability from Google's blog post only; don't quote a price that isn't on the page. Memeburn has an older piece, 'Gemini 4 Neon Costs More Than Carbon Until December 1. Here's Which Gemini Model You Should Actually Use' (https://memeburn.com/gemini-4-neon-costs-more-than-carbon-which-gemini-model-you-should-use/). Link it, or update it if the model-picking advice there is now out of date. The Opus 5.5 parity claim comes from The Decoder citing Artificial Analysis, so attribute it."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c06"],
+      "working_title": "Pixel 11a vs Pixel 10a: what the leaked specs say changes",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "A retailer display leaked the Pixel 11a's specs (reported by The Verge, Android Authority and PhoneArena on Dec 18): Tensor G6, a brighter display and better battery life. Google hasn't announced the phone. Memeburn has no Pixel 11a coverage. It's the one mid-range comparison with a fresh trigger today.",
+      "angle": "Information gain: a reasoned verdict on whether the 11a is worth waiting for versus buying the 10a on sale, built on the leaked changes and the 10a's confirmed specs. Label every 11a figure as a leak from a retail display. Open with the verdict ('worth waiting if battery matters', etc.), per house style.",
+      "format": "comparison",
+      "est_words": 1800,
+      "headline_options": [
+        "Pixel 11a vs Pixel 10a: Tensor G6 and Better Battery Life Leak, but Is It Worth Waiting?",
+        "Pixel 11a Leak vs Pixel 10a: What Actually Changes, and Whether to Buy Now"
+      ],
+      "seo_keywords": ["pixel 11a vs pixel 10a", "pixel 11a specs", "pixel 11a tensor g6", "pixel 11a leak"],
+      "sources": [
+        {"title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a (The Verge)", "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak"},
+        {"title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life (Android Authority)", "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/"},
+        {"title": "Pixel 11a leak reveals one surprisingly big upgrade (PhoneArena)", "url": "https://www.phonearena.com/news/Pixel-11a-leak-reveals-one-surprisingly-big-upgrade_id185679"}
+      ],
+      "notes_for_writer": "This is a leak from a single Australian retailer display (JB Hi-Fi) photographed by a Redditor. Don't present price or release date as fact unless the sources state them. The Pixel 10a spec and price side isn't in today's data, so pull it from Google's official page or GSMArena. Check that the 'Tensor G6' and battery figures match across the three sources before writing."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c34"],
+      "working_title": "Apple's $250 million Siri AI settlement: how to claim before the deadline",
+      "category": "tech",
+      "urgency": "breaking",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "PCMag reports (Dec 19) that there are 4 days left to claim a share of Apple's $250 million Siri AI settlement. A hard deadline gives a US reader a concrete reason to search 'how to claim' right now, and the window closes within the week. Memeburn hasn't covered it.",
+      "angle": "Information gain: a verified step-by-step claim guide covering who is eligible, what proof is needed, the exact deadline and where to file, all checked against the official settlement site rather than copied from PCMag. Say clearly what's unknown, such as payout size.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "How to Claim Your Share of Apple's $250 Million Siri Settlement Before the Deadline",
+        "Apple Siri AI Settlement: Who Qualifies and the 4 Steps to File a Claim"
+      ],
+      "seo_keywords": ["apple siri settlement claim", "apple $250 million siri settlement", "how to claim apple siri settlement", "siri settlement deadline"],
+      "sources": [
+        {"title": "You Have 4 Days Left to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How (PCMag)", "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmZpQi0tWnRBdWxpUGQzLUdtNUVGT200LWViaEVMbGM3T2kwT3FvNGhtTlRxb25adjJvMFI4cFJCam9PeFUxLVlDMFRhdzNUVGk5RjI2dFFxM2VOb2ZqV0taSmo2cXV1aEtFOFhDTFdWQWhhZWU1a3Y3ZjVyTEJDS1JNcFF1MG5uUUtoeFdrOUdib2Zzd1N4QmY4Z0pFZExwUkszdw?oc=5"}
+      ],
+      "notes_for_writer": "Single source in the crawl, and it's a Google News redirect link, so open the PCMag article for the details and then confirm everything on the official settlement website. Get the exact deadline date, eligible devices and claim URL from there. Link only the official claim page, never a lookalike. Not legal advice. Publish early, as the value drops each day."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c02"],
+      "working_title": "Last-minute Christmas tech deals that will still arrive in time: Apple and Samsung picks worth buying",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Christmas delivery cutoffs are close, and 5 outlets (Engadget, 9to5Mac, PhoneArena, TechRadar, PCMag) ran last-minute deal roundups on Dec 18. 9to5Mac lists AirPods Pro 3 at $149 and AirPods 5 at an $89 all-time low, and the M5 MacBook Air back at the $999 Black Friday price ($300 off). PhoneArena's weekly roundup includes the Galaxy Z Fold 8 Ultra. Deal content pulled real views in the Black Friday window.",
+      "angle": "Information gain: a short curated list where the writer re-checks each price live and notes which ones are real lows versus ordinary sales, with the delivery cutoff stated per retailer. Fewer items than the roundups (6-8), each with a one-line verdict on who it suits.",
+      "format": "listicle",
+      "est_words": 1800,
+      "headline_options": [
+        "Last-Minute Christmas Tech Deals That Still Arrive in Time: 8 Worth Buying Today",
+        "Still Shopping? AirPods, MacBooks and Galaxy Deals With Christmas Delivery"
+      ],
+      "seo_keywords": ["last minute christmas tech deals", "christmas deals arrive in time", "airpods pro 3 deal", "galaxy z fold 8 ultra deal"],
+      "sources": [
+        {"title": "Weekly deals roundup: Galaxy Z Fold 8 Ultra, AirPods Pro 3, and more last-second Christmas bargains (PhoneArena)", "url": "https://www.phonearena.com/news/best-deals-of-the-week-samsung-galaxy-z-fold-8-ultra-apple-airpods-pro-3-more-christmas-bargains_id185671"},
+        {"title": "These amazing MacBook deals still arrive in time for Christmas (9to5Mac)", "url": "https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/"},
+        {"title": "20 last-minute deals worth shopping before Christmas (TechRadar)", "url": "https://www.techradar.com/seasonal-sales/20-last-minute-deals-worth-shopping-before-christmas-including-macbooks-iphones-the-dell-xps-13-lg-oled-tvs-and-more"},
+        {"title": "Last-minute tech gifts that will still arrive in time for Christmas (Engadget)", "url": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/"}
+      ],
+      "notes_for_writer": "Re-verify every price and delivery date on the retailer page before publishing, because the sources are from Dec 18. Memeburn's Dec 16 brief already suggested a Galaxy Z Fold 8 Ultra deal pick, so check recent.json for overlap and link to it if it ran. Affiliate links per SOP. Skip it if you can't verify at least 5 deals live."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c03"],
+      "working_title": "iPhone 18, iPhone 18e and iPhone Air 2 dummy units: what the leaked designs show",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "New dummy-unit leaks posted this week, covered by 9to5Mac, GSMArena and PhoneArena on Dec 18, show design changes for the three iPhones expected in early 2027. PhoneArena says the iPhone 18 may look less bulky than the iPhone 17. This is a refresh opportunity: Memeburn ran the iPhone 18 / Air 2 OLED production piece on Nov 23.",
+      "angle": "Information gain: update the existing Nov 23 article with a new section on the dummy-unit design details, then add a short 'iPhone 18 vs iPhone 17' design-change table so the piece answers the upgrade question. One stronger URL beats a second thin leak rewrite.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "iPhone 18, iPhone 18e and iPhone Air 2 Dummy Units Leak: The Design Changes So Far",
+        "iPhone 18 Dummy Leak vs iPhone 17: Is the New Design Worth Waiting For?"
+      ],
+      "seo_keywords": ["iphone 18 dummy", "iphone air 2 leak", "iphone 18 design", "iphone 18e"],
+      "sources": [
+        {"title": "Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details (9to5Mac)", "url": "https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/"},
+        {"title": "A new iPhone 18 dummy reveals a much-needed design change (PhoneArena)", "url": "https://www.phonearena.com/news/iphone-18-dummy-reveals-a-design-change_id185657"}
+      ],
+      "notes_for_writer": "REFRESH: update https://memeburn.com/iphone-18-iphone-air-2-oled-production/ (published 2026-11-23) with what's new and update the date honestly; don't just re-date it. These are dummy units posted to social media, which means leaks, not confirmed designs. Label them that way throughout. Take specifics from the 9to5Mac and PhoneArena articles. The GSMArena item is in the candidates but only as a redirect link."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c05", "c17"],
+      "working_title": "ChatGPT's new live video voice mode: what GPT-Live-1.2 does, who gets it and how to try it",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 65,
+      "why_now": "On Dec 18 OpenAI added live video and screen sharing to ChatGPT Voice on iPhone and Android with the GPT-Live-1.2 model, which also brings 15 new voices (TechCrunch, 9to5Mac, TechRadar, The Decoder). The Verge reports the Skydive voice control is now on Windows and open to cheaper plans for a limited time. Autocomplete shows 'what is chatgpt skydive'.",
+      "angle": "Information gain: a hands-on test by the writer on an iPhone or Android phone, showing what live video and screen sharing handle well and where they fail, plus a plain breakdown of which plans get which feature. Keep the Skydive Windows access as a short section.",
+      "format": "explainer",
+      "est_words": 1400,
+      "headline_options": [
+        "ChatGPT Voice Now Sees Through Your Camera: What GPT-Live-1.2 Does and How to Try It",
+        "ChatGPT Live Video and Screen Sharing: Tested on iPhone, With Plan Limits Explained"
+      ],
+      "seo_keywords": ["chatgpt live video", "gpt-live-1.2", "chatgpt screen sharing", "what is chatgpt skydive"],
+      "sources": [
+        {"title": "OpenAI adds live video chat to ChatGPT (TechCrunch)", "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"},
+        {"title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch (9to5Mac)", "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"},
+        {"title": "ChatGPT's Skydive voice control is now on Windows (The Verge)", "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"}
+      ],
+      "notes_for_writer": "Test on a device the team owns, and don't describe behaviour you didn't see. Check which plans get live video in OpenAI's own release notes, since the crawl only shows that Skydive access was widened temporarily. AI/crypto weekly cap: this is the second AI pick today, so skip it first if the cap is tight."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c32"],
+      "working_title": "Bitcoin's 'Waystone' quantum proposal: what it would change for holders",
+      "category": "crypto",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "CoinDesk and Cointelegraph (Dec 18) report that Bitcoin developers pitched 'Waystone', a revised proposal that would give users more control over how they protect funds against future quantum attacks. Bitcoin was also the top trending coin on CoinGecko, up about 5% in 24 hours. Memeburn has run four quantum-and-Bitcoin pieces in the last 9 days, so this is an update to an existing article, not a fifth one.",
+      "angle": "Information gain: add Waystone to Memeburn's existing tracker and explainer as a new section and a short comparison with the earlier SHRINCS-style fix, in plain English. Explain what holders would have to do (if anything), and note that it's a proposal and 'controversial' per Cointelegraph's URL slug. No price talk or advice.",
+      "format": "explainer",
+      "est_words": 1500,
+      "headline_options": [
+        "Bitcoin's Waystone Proposal Explained: How It Would Protect Coins From Quantum Computers",
+        "Waystone vs Other Bitcoin Quantum Fixes: What Holders Need to Know"
+      ],
+      "seo_keywords": ["bitcoin waystone", "bitcoin quantum proposal", "bitcoin quantum computers"],
+      "sources": [
+        {"title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers (CoinDesk)", "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"},
+        {"title": "Bitcoin developers unveil 'Waystone' to protect BTC from quantum theft (Cointelegraph)", "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "REFRESH: update https://memeburn.com/quantum-resistant-crypto/ (Dec 17) or https://memeburn.com/shrincs-bitcoin-quantum-wallet-security/ (Dec 16) rather than starting a new URL. The CoinDesk summary in the crawl is empty, so read both articles before writing and don't state technical details from the headlines alone. Skip the pick if the AI/crypto weekly cap is already used."
+    }
+  ],
+  "watchlist": [
+    "Pixel 11a: any official Google teaser or price confirmation (would upgrade the comparison to a news pick)",
+    "Hackers claim 102 million Amazon records, Amazon says it has seen no breach (TechRadar only so far; check for a second source before anything is written)",
+    "Meta's Muse 'Interests' feature, on by default for new users and sharing interests/shopping preferences with Facebook and Instagram (Axios via Techmeme); a 'how to turn it off' piece if more outlets confirm the steps",
+    "Samsung Galaxy Store warnings for apps from unverified developers (Android Authority, single source, not live yet)",
+    "Googlebooks can now run desktop Chrome via Apps Lab (The Verge, Android Authority); only worth it if the team has a Googlebook to test"
+  ]
+}
