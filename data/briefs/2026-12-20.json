@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-20",
+  "language": "en",
+  "summary": "Quiet Sunday: phone leaks dominate (Pixel 11a, Razr Flex 27 US price) with one budget-phone comparison pairing. AI is a multi-outlet story day (Gemini Helium, Anthropic research limits) but nothing at IPO/major-launch scale, and crypto has no real mover, so there are 7 picks instead of 8. Reddit was blocked in the crawl (1 source failure). The editorial profile is dated 2026-11-13 (updated through 2026-12-09), so it's over 30 days old and due for a /learn-process refresh.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c10", "c35"],
+      "working_title": "Pixel 11a vs Pixel 10a: what the leaked specs say changes",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 82,
+      "why_now": "Retail-style leak covered by Android Authority, PhoneArena and GizmoChina within a day (Tensor G6, brighter display, better battery); a Pixel 11a was also spotted in an Australian electronics store. Autocomplete data shows 'Pixel 11a vs Pixel 10a' as a real search. Memeburn has nothing on the Pixel 11a.",
+      "angle": "Side-by-side of what the leak says changed vs the Pixel 10a, with a reasoned verdict on whether 10a owners should wait. Adds the comparison itself and a clear leak/confirmed split, not a spec table.",
+      "format": "comparison",
+      "est_words": 800,
+      "headline_options": [
+        "Pixel 11a vs Pixel 10a: what the leaked specs say is changing",
+        "Pixel 11a leak: Tensor G6, a brighter display and better battery. Is it worth waiting for?",
+        "Pixel 11a release date, price and specs: everything leaked so far"
+      ],
+      "seo_keywords": ["pixel 11a vs pixel 10a", "pixel 11a leak", "pixel 11a specs", "pixel 11a release date"],
+      "sources": [
+        {"title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life", "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/"},
+        {"title": "Pixel 11a leak reveals one surprisingly big upgrade", "url": "https://www.phonearena.com/news/Pixel-11a-leak-reveals-one-surprisingly-big-upgrade_id185679"},
+        {"title": "Google Pixel 11a Is Getting a Major Upgrade, and Pixel 10a Users May Feel Jealous", "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11a-leak-tensor-g6-specs/"}
+      ],
+      "notes_for_writer": "Label everything as a leak. Don't state a price or release date unless the sources do. Pixel 10a figures must come from a cited spec source."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c18"],
+      "working_title": "Motorola Razr Flex 27 US price leak: $100 below the Galaxy Z Fold 8",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Android Authority reports a US price leak plus new live images; PhoneArena runs a Fold 8 / iPhone Duo comparison angle. Memeburn's last Razr Flex 27 piece was Dec 6 (renders), so this is a genuine new development.",
+      "angle": "Refresh the existing Razr Flex 27 article with the US price leak and the new real-life images, then compare the leaked price against the Z Fold 8 and the rumoured iPhone Duo.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Motorola Razr Flex 27 US price leaks, and it undercuts the Galaxy Z Fold 8 by $100",
+        "Razr Flex 27 price, release date and specs: what the leaks say",
+        "Razr Flex 27 vs Galaxy Z Fold 8: how the leaked price compares"
+      ],
+      "seo_keywords": ["razr flex 27 price", "razr flex 27 release date", "razr flex 27 vs galaxy z fold 8"],
+      "sources": [
+        {"title": "Motorola Razr Flex 27 US pricing leaks, and it's $100 cheaper than Z Fold 8", "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/"},
+        {"title": "Motorola's Razr Flex 27 stars in its best real-life images yet", "url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/"},
+        {"title": "Motorola Razr Flex 27 could have a crucial advantage over the Galaxy Z Fold 8 and iPhone Duo", "url": "https://www.phonearena.com/news/motorola-razr-flex-27-could-have-a-crucial-advantage-over-the-galaxy-z-fold-8-and-iphone-duo_id185681"}
+      ],
+      "notes_for_writer": "Refresh https://memeburn.com/razr-flex-27-renders-show-a-wide-foldable-thats-smaller-than-the-galaxy-z-fold8/ (Dec 6) rather than writing a thin new post; add the price leak and new images. Get the exact price from the Android Authority piece and label it a leak. Also link https://memeburn.com/motorola-razr-flex-leaks/."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c16"],
+      "working_title": "Honor Magic8 Lite vs Samsung Galaxy A27: which mid-ranger is the better buy?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "GSMArena's compare page for this exact pairing is in today's crawl, and Memeburn's budget-phone comparisons (Galaxy A27 and Honor) are the site's proven traffic format. Memeburn has no Magic8 Lite vs A27 piece; its Dec 17 A27 comparison was against the Honor X9e Pro.",
+      "angle": "A reasoned verdict by buyer type (battery, display, camera, update policy) with the value call, not just a spec table. Link Memeburn's A27 and Honor Magic9 Lite pieces to build topical depth.",
+      "format": "comparison",
+      "est_words": 900,
+      "headline_options": [
+        "Honor Magic8 Lite vs Galaxy A27: which mid-ranger should you buy?",
+        "Galaxy A27 vs Honor Magic8 Lite: specs, battery and updates compared",
+        "Magic8 Lite vs Galaxy A27: where each phone wins"
+      ],
+      "seo_keywords": ["honor magic8 lite vs galaxy a27", "galaxy a27 vs honor magic8 lite", "honor magic8 lite review"],
+      "sources": [
+        {"title": "Compare Honor Magic8 Lite vs. Samsung Galaxy A27 - GSMArena.com", "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMHVYY1V0cG5HMW5Md2YxbFRpN3VTT3RSQXZvSE5hbV9xWktuMHB1eWNzWnZNZFlBMTZJSGE1c0dCRmh5WFJBSENWMFNXQjVOQlJvcE9VNGxyS01FZUFtWnNfV3RVWEdrMExNRTNXQ2pNMXYyR3c?oc=5"}
+      ],
+      "notes_for_writer": "Use GSMArena's spec pages for the numbers. Note in the piece if either phone isn't sold in the US (US-relevance waived for comparisons) and don't claim US pricing that doesn't exist. Link https://memeburn.com/galaxy-a27-5g-vs-honor-x9e-pro/."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c60", "c32"],
+      "working_title": "OnePlus 16R vs OnePlus Turbo 7 Pro: is the global phone just a rebrand?",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Android Authority's firmware leak suggests the OnePlus 16R may be the global version of China's Turbo 7 Pro. PhoneArena is also covering the Turbo 7 specs. Memeburn already covered the Turbo 7 Pro's fan and 100W charging, so the audience and context exist.",
+      "angle": "Pair the leaked 16R against the Turbo 7 Pro and say what actually differs. It builds on Memeburn's own Turbo 7 Pro pieces and turns a leak into a comparison.",
+      "format": "comparison",
+      "est_words": 800,
+      "headline_options": [
+        "OnePlus 16R vs Turbo 7 Pro: what the leak says is different",
+        "Is the OnePlus 16R just the Turbo 7 Pro? What the firmware leak shows",
+        "OnePlus 16R: leaked specs and how it compares with the Turbo 7 Pro"
+      ],
+      "seo_keywords": ["oneplus 16r", "oneplus 16r vs turbo 7 pro", "oneplus turbo 7 pro global", "oneplus 16r specs"],
+      "sources": [
+        {"title": "OnePlus 16R may be how the rest of the world meets China's OnePlus Turbo 7 Pro", "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/"},
+        {"title": "The insane OnePlus Turbo 7 and 7 Pro specs make me even sadder about the brand's US retirement", "url": "https://www.phonearena.com/news/oneplus-turbo-7-turbo-7-pro-insane-specs-huge-batteries-reasonable-prices-china_id185660"}
+      ],
+      "notes_for_writer": "This is a leak and the 16R/Turbo 7 Pro link is Android Authority's inference, so say so. Link https://memeburn.com/oneplus-turbo-7-pro-wind-god-armor/ and https://memeburn.com/oneplus-turbo-7-pro-100w/. Neither phone is sold in the US."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c48"],
+      "working_title": "Gemini Helium vs Hydrogen: what Google's new fast model changes",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Reported on Dec 18 by 9to5Google, Android Authority and GSMArena, with Helium replacing the one-month-old Hydrogen. Autocomplete shows 'Gemini Helium vs Hydrogen' and a cost query. Memeburn has nothing on it.",
+      "angle": "Plain-English comparison of Helium vs Hydrogen: what changed, what it costs, and whether regular users notice. Pricing and availability come from the sources, not guesses.",
+      "format": "explainer",
+      "est_words": 700,
+      "headline_options": [
+        "Gemini Helium vs Hydrogen: what changed in Google's new fast model",
+        "What is Gemini Helium, and who gets it?",
+        "Google's Gemini Helium replaces Hydrogen after a month: what it costs"
+      ],
+      "seo_keywords": ["gemini helium", "gemini helium vs hydrogen", "what is gemini helium", "gemini helium price"],
+      "sources": [
+        {"title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen", "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"},
+        {"title": "Google announces 'Gemini Helium' to replace one-month-old Hydrogen", "url": "https://9to5google.com/2026/12/18/gemini-helium/"}
+      ],
+      "notes_for_writer": "Routine model update, so keep it short. Use only prices and availability from the sources, and skip it if the writers are over the AI weekly cap. If anyone can try Helium in the Gemini app, add first-hand notes."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c06", "c08", "c04"],
+      "working_title": "Anthropic wants to restrict Claude in AI pretraining research: what's happening and why critics object",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 61,
+      "why_now": "TechCrunch ran 'Anthropic wants to pace AI development. Wall Street is betting on acceleration' on Dec 18. Nathan Lambert (Interconnects AI) published a critique of the plan to block Claude from LLM pretraining research, via Techmeme on Dec 19. Several other critical posts on the same subject are in today's crawl.",
+      "angle": "Explainer of what is actually being restricted and why, with the main arguments for and against laid out. The added value is a clear summary of a debate that's scattered across blog posts.",
+      "format": "explainer",
+      "est_words": 800,
+      "headline_options": [
+        "Why Anthropic wants to block Claude from AI pretraining research, and what critics say",
+        "Anthropic's pretraining research limits explained",
+        "Anthropic wants to pace AI development: what it means for researchers and users"
+      ],
+      "seo_keywords": ["anthropic claude pretraining research", "anthropic ai safety policy", "anthropic pace ai development"],
+      "sources": [
+        {"title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.", "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"},
+        {"title": "Anthropic's plan to block Claude from LLM pretraining research (Nathan Lambert/Interconnects AI)", "url": "https://www.techmeme.com/261219/p12#a261219p12"}
+      ],
+      "notes_for_writer": "Read the TechCrunch piece in full first and attribute every claim to it; I only saw headlines. Keep to reported facts and don't add speculation. Skip this if the AI weekly cap is already used."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c53"],
+      "working_title": "Googlebooks can now run Chrome and Linux apps, fixing one of their biggest problems",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 56,
+      "why_now": "The Verge and Android Authority both cover Apps Lab bringing Linux app support and desktop Chrome to Googlebooks. Memeburn has nothing on it.",
+      "angle": "Short practical piece on what works now, what's still missing and who should care, ideally with the writer's own test if they have access.",
+      "format": "explainer",
+      "est_words": 600,
+      "headline_options": [
+        "Googlebooks get Linux app and desktop Chrome support: what you can run now",
+        "Googlebooks Apps Lab explained: Chrome and Linux apps",
+        "Linux apps on Googlebooks: does it fix their biggest problem?"
+      ],
+      "seo_keywords": ["googlebooks linux apps", "googlebooks chrome", "googlebooks apps lab"],
+      "sources": [
+        {"title": "Linux app support fixes one of the Googlebooks' biggest problems", "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"},
+        {"title": "Chrome for desktop now works on Googlebooks thanks to Apps Lab", "url": "https://www.androidauthority.com/googlebooks-desktop-chrome-linux-apps-lab-3748296/"}
+      ],
+      "notes_for_writer": "Borderline pick: tech has the lowest pickup rate and this risks being a rewrite. Only take it if you can add your own testing. Otherwise drop it."
+    }
+  ],
+  "watchlist": [
+    "Google DeepMind safety researcher resigns and warns of an 'AI Chernobyl' (TechRadar, The Decoder): check whether more outlets pick it up",
+    "Starlink 1Gbps for US users (PCMag) and SpaceX arguing Starlink could replace the $42B BEAD program: check for a consumer angle",
+    "Crypto: nothing worth a pick. Bitcoin is -1.0% and Solana -0.3% over 24h, and the only big mover is the micro-cap JELLYJELLY at -63%, so skip it",
+    "Pixel 11a: check lunchtime for pricing or a release date, which would justify a follow-up"
+  ]
+}

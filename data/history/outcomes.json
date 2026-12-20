@@ -1,115 +1,5 @@
 [
   {
-    "brief_date": "2026-12-05",
-    "rank": 1,
-    "working_title": "Bitcoin Crashes Below $42K as Quantum-Security Fears Spark $8.3B in Liquidations",
-    "category": "crypto",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 85,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 2,
-    "working_title": "Pixel 11 Pro XL vs iPhone 18 Pro Max: Which Flagship Takes the Better Photo?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 79,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 3,
-    "working_title": "Galaxy S26 FE vs Galaxy S26 Plus: Is the Price Gap Worth It?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 72,
-    "published": true,
-    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-iphone-17e/",
-    "article_title": "Galaxy S26 FE vs iPhone 17e: Both Launched at $699, but Only Samsung’s Price Has Moved",
-    "author": "Vincee Cole",
-    "hours_to_publish": 285.9,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 4,
-    "working_title": "Google Quietly Cuts Gemini AI Ultra Usage Limits by 40%",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 71,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 5,
-    "working_title": "Update Chrome Now: A Patched Flaw Let Hackers Steal Android Users' Saved Passwords",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 6,
-    "working_title": "Eight US Banks Were Sharing Applicants' Social Security Numbers With Advertisers",
-    "category": "tech",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 7,
-    "working_title": "Qualcomm Is Building a Dedicated AI Chip for Phones and Tablets",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 64,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 8,
-    "working_title": "WhatsApp Is Telling iPhone Users to Update iOS Right Now — Here's Why",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 9,
-    "working_title": "Android 18 Beta 1 Is Out Early — Here's What's New and Who Gets It",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 58,
-    "published": true,
-    "article_url": "https://memeburn.com/android-18-beta-1-coming-soon/",
-    "article_title": "Android 18 Beta 1 Came 10 Weeks Early. If You Own a Pixel 6a, It Already Left You Behind",
-    "author": "Vincee Cole",
-    "hours_to_publish": 70.6,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-05",
-    "rank": 10,
-    "working_title": "Here's Why iPhone 18 Production Keeps Getting Delayed",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 56,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-06",
     "rank": 1,
     "working_title": "OpenAI and Anthropic Found Cryptography Weaknesses Threatening the Internet — Here's What That Means",
@@ -937,7 +827,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 68,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/apksim-android-apps-mac/",
+    "article_title": "Google’s apksim Opens Android Apps on a Mac in a Second. It’s Built for Developers, Not Your App Library",
+    "author": "Vincee Cole",
+    "hours_to_publish": 128.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-14",
@@ -1299,6 +1194,76 @@
     "rank": 8,
     "working_title": "Galaxy Z Fold 9 and Z Fold 9 Ultra: what we know so far, and what to expect from the thinner design",
     "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 1,
+    "working_title": "Gemini Helium vs Hydrogen: what changed in Google's new fast model and what it costs",
+    "category": "ai",
+    "urgency": "today",
+    "format": "comparison",
+    "score": 82,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 2,
+    "working_title": "Pixel 11a vs Pixel 10a: what the leaked specs say changes",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "comparison",
+    "score": 78,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 3,
+    "working_title": "Apple's $250 million Siri AI settlement: how to claim before the deadline",
+    "category": "tech",
+    "urgency": "breaking",
+    "format": "how-to",
+    "score": 72,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 4,
+    "working_title": "Last-minute Christmas tech deals that will still arrive in time: Apple and Samsung picks worth buying",
+    "category": "phone",
+    "urgency": "today",
+    "format": "listicle",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 5,
+    "working_title": "iPhone 18, iPhone 18e and iPhone Air 2 dummy units: what the leaked designs show",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 6,
+    "working_title": "ChatGPT's new live video voice mode: what GPT-Live-1.2 does, who gets it and how to try it",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 65,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-19",
+    "rank": 7,
+    "working_title": "Bitcoin's 'Waystone' quantum proposal: what it would change for holders",
+    "category": "crypto",
     "urgency": "evergreen",
     "format": "explainer",
     "score": 58,

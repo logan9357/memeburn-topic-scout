@@ -1,0 +1,3183 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T03:55:06.647293+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Starknet (STRK) trending on CoinGecko (-0.4% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "ethereum",
+          "eth",
+          "solana"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Starknet (STRK) trending on CoinGecko (-0.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/starknet",
+          "published": "2026-12-20T03:54:47.782085+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": -0.4008117405988623,
+            "market_cap_rank": 109
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Solana (SOL) trending on CoinGecko (-0.3% 24h)",
+          "url": "https://www.coingecko.com/en/coins/solana",
+          "published": "2026-12-20T03:54:47.782112+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": -0.277379833733177,
+            "market_cap_rank": 7
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Jelly-My-Jelly (JELLYJELLY) trending on CoinGecko (-63.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/jelly-my-jelly",
+          "published": "2026-12-20T03:54:47.782120+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": -62.95102457571895,
+            "market_cap_rank": 562
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "NATIX Network (NATIX) trending on CoinGecko (-15.2% 24h)",
+          "url": "https://www.coingecko.com/en/coins/natix-network",
+          "published": "2026-12-20T03:54:47.782127+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": -15.198506324754968,
+            "market_cap_rank": 843
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ethena (ENA) trending on CoinGecko (+6.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ethena",
+          "published": "2026-12-20T03:54:47.782133+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": 6.543678147455166,
+            "market_cap_rank": 46
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (-1.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-20T03:54:47.782138+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": -1.028764166208159,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bittensor (TAO) trending on CoinGecko (+2.9% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bittensor",
+          "published": "2026-12-20T03:54:47.782142+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 2.9462237572825907,
+            "market_cap_rank": 40
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bonk (BONK) trending on CoinGecko (+1.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bonk",
+          "published": "2026-12-20T03:54:47.782147+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 1.5215731079898307,
+            "market_cap_rank": 157
+          }
+        }
+      ],
+      "id": "c01"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "category": "ai",
+      "prescore": 41.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 9.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 542,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "published": "2026-12-19T22:47:07+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 542,
+            "hn_comments": 248
+          }
+        }
+      ],
+      "id": "c02",
+      "informational_keywords": {
+        "how_to": [
+          "claude api how to use",
+          "claude api how to get",
+          "claude api how to use promotional credits",
+          "claude api how to buy",
+          "claude api how to pay"
+        ],
+        "what_is": [
+          "what is claude api credits",
+          "what is claude api used for",
+          "what is claude api key",
+          "what is claude api key used for",
+          "what is claude api organization"
+        ]
+      }
+    },
+    {
+      "title": "We're heading towards an 'AI Chernobyl' says a leading Google researcher",
+      "category": "tech",
+      "prescore": 41.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "We're heading towards an 'AI Chernobyl' says a leading Google researcher",
+          "url": "https://www.techradar.com/ai-platforms-assistants/were-heading-towards-an-ai-chernobyl-according-to-a-leading-google-deepmind-researcher-who-just-resigned-over-the-unchecked-pace-of-ai-development",
+          "published": "2026-12-19T20:30:00+00:00",
+          "summary": "Ex-DeepMind engineer Neel Nanda says that we need to slow down the pace of AI development before it's too late.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+          "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+          "published": "2026-12-19T11:09:35+00:00",
+          "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI. The article Google De",
+          "signal": {}
+        }
+      ],
+      "id": "c03",
+      "informational_keywords": {
+        "how_to": [
+          "google how to disable ai overview",
+          "google how to change default account",
+          "google how to clear cache and cookies",
+          "google how to clear cache",
+          "google how to pronounce"
+        ],
+        "what_is": [
+          "what is google gemini",
+          "what is google antigravity",
+          "what is google one",
+          "what is google play",
+          "what is google tv",
+          "what is google workspace"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "category": "ai",
+      "prescore": 40.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+          "url": "https://www.techmeme.com/261219/p13#a261219p13",
+          "published": "2026-12-19T17:55:00+00:00",
+          "summary": "Amanda Caswell / The New Stack : Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain — Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process …",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+          "published": "2026-12-19T14:17:14+00:00",
+          "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code d",
+          "signal": {}
+        }
+      ],
+      "id": "c04",
+      "informational_keywords": {
+        "how_to": [
+          "anthropic how to pronounce",
+          "anthropic how to build agents",
+          "anthropic how to buy stock",
+          "anthropic how to invest",
+          "anthropic how to prompt",
+          "anthropic how to use claude code"
+        ],
+        "what_is": [
+          "what is anthropic ai",
+          "what is anthropic ipo",
+          "what is anthropic company",
+          "what is anthropic rattle",
+          "what is anthropic stock"
+        ]
+      }
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "category": "ai",
+      "prescore": 39.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 9.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 1751,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "published": "2026-12-19T16:14:51+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 1751,
+            "hn_comments": 417
+          }
+        }
+      ],
+      "id": "c05"
+    },
+    {
+      "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "category": "ai",
+      "prescore": 39.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic",
+          "llm"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+          "url": "https://www.techmeme.com/261219/p12#a261219p12",
+          "published": "2026-12-19T16:20:01+00:00",
+          "summary": "Nathan Lambert / Interconnects AI : Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+          "published": "2026-12-19T12:04:45+00:00",
+          "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The arti",
+          "signal": {}
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "anthropic how to pronounce",
+          "anthropic how to build agents",
+          "anthropic how to buy stock",
+          "anthropic how to invest",
+          "anthropic how to prompt",
+          "anthropic how to use claude code"
+        ],
+        "what_is": [
+          "what is anthropic ai",
+          "what is anthropic ipo",
+          "what is anthropic company",
+          "what is anthropic rattle",
+          "what is anthropic stock"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "category": "ai",
+      "prescore": 38.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 8.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 2143,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "published": "2026-12-19T14:06:24+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 2143,
+            "hn_comments": 749
+          }
+        }
+      ],
+      "id": "c07",
+      "informational_keywords": {
+        "how_to": [
+          "anthropic how to pronounce",
+          "anthropic how to build agents",
+          "anthropic how to buy stock",
+          "anthropic how to invest",
+          "anthropic how to prompt",
+          "anthropic how to use claude code"
+        ],
+        "what_is": [
+          "what is anthropic ai",
+          "what is anthropic ipo",
+          "what is anthropic company",
+          "what is anthropic rattle",
+          "what is anthropic stock"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "category": "ai",
+      "prescore": 37.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gpt",
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "published": "2026-12-18T20:48:26+00:00",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+          "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+          "published": "2026-12-19T12:31:48+00:00",
+          "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safe",
+          "signal": {}
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "category": "ai",
+      "prescore": 36.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.4,
+        "crypto_trending": 0,
+        "freshness": 14.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 142,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "chatbot"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Claudnt: A chatbot that refuses every request",
+          "url": "https://www.daniellitt.com/research-preview/",
+          "published": "2026-12-20T02:16:33+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 142,
+            "hn_comments": 24
+          }
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+      "category": "phone",
+      "prescore": 35.2,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel",
+          "smartphone"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-19",
+          "title": "Pixel 11a vs Pixel 10a: what the leaked specs say changes"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google Pixel 11a leak reveals Tensor G6, brighter display, and better battery life",
+          "url": "https://www.androidauthority.com/google-pixel-11a-retail-leak-specs-3748143/",
+          "published": "2026-12-18T11:22:26+00:00",
+          "summary": "Google's next mid-ranger is shaping up to be a substantial upgrade.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Pixel 11a leak reveals one surprisingly big upgrade",
+          "url": "https://www.phonearena.com/news/Pixel-11a-leak-reveals-one-surprisingly-big-upgrade_id185679",
+          "published": "2026-12-18T14:24:05+00:00",
+          "summary": "Pixel 11a might be coming sooner than we expect as promo materials leak out in a store.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Google Pixel 11 vs Pixel 10: Should You Upgrade?",
+          "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11-vs-pixel-10/",
+          "published": "2026-12-19T18:17:06+00:00",
+          "summary": "The Google Pixel 11 arrives as the successor to a phone that still has plenty of life left in it. While both devices share several familiar features, the newer model brings some interesting hardware changes. But are those improvements enough to make Pixel 10 owners consider switching? Major Features: Category Pixel 11 Pixel 10 Winner […] The post Google Pixel 11 vs Pixel 10: Should You Upgrade? ap",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Google Pixel 11a Is Getting a Major Upgrade, and Pixel 10a Users May Feel Jealous",
+          "url": "https://www.gizmochina.com/2026/12/19/google-pixel-11a-leak-tensor-g6-specs/",
+          "published": "2026-12-19T10:20:45+00:00",
+          "summary": "Google’s next mid-range smartphone, the Pixel 11a, has surfaced in an unexpected retail leak ahead of its expected 2027 launch. Promotional material for the unannounced phone was reportedly spotted on an interactive display at JB Hi-Fi, an electronics retailer in Australia. A Reddit user shared the discovery, revealing several potential upgrades over the Pixel 10a. […] The post Google Pixel 11a Is",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Google Pixel 11 Pro now available for $529 in pre-Christmas deal",
+          "url": "https://www.gizmochina.com/2026/12/18/google-pixel-11-pro-now-available-for-529-in-pre-christmas-deal/",
+          "published": "2026-12-18T20:23:38+00:00",
+          "summary": "US Mobile has the Google Pixel 11 Pro available at $529 when purchased with a new 12- or 18-month service plan, or $679 without a plan. The post Google Pixel 11 Pro now available for $529 in pre-Christmas deal appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c10",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "what is pixel 11 pro",
+          "what is pixel 11",
+          "what is pixel 11 pro xl",
+          "what is pixel 11 glow",
+          "what is pixel 11 release date",
+          "what is pixel 11 price"
+        ]
+      }
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "category": "ai",
+      "prescore": 35.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.6,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 33,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "deepseek"
+        ],
+        "crypto": [
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "published": "2026-12-20T02:44:21+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 33,
+            "hn_comments": 13
+          }
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+      "category": "tech",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+          "url": "https://www.techmeme.com/261219/p17#a261219p17",
+          "published": "2026-12-20T03:20:00+00:00",
+          "summary": "Reuters : At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one — BENGALURU/LONDON/PARIS - For three decades, an IT job provided a path to a better life in India.",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.1,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 7,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+          "url": "https://github.com/gianklug/esp-dect",
+          "published": "2026-12-20T02:43:03+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 7,
+            "hn_comments": 0
+          }
+        }
+      ],
+      "id": "c13",
+      "informational_keywords": {
+        "how_to": [
+          "chip how to qualify",
+          "chip how to transfer isa",
+          "chip how to pronounce",
+          "chip how to apply",
+          "how to make chips",
+          "chip how to use"
+        ],
+        "what_is": [
+          "what is chipotle",
+          "what is chipotle sauce",
+          "what is chip bap",
+          "what is chipped beef",
+          "what is chipotle pollo asado"
+        ]
+      }
+    },
+    {
+      "title": "What do the different lines mean on Google Maps?",
+      "category": "tech",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "What do the different lines mean on Google Maps?",
+          "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+          "published": "2026-12-20T01:30:00+00:00",
+          "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
+          "signal": {}
+        }
+      ],
+      "id": "c14",
+      "informational_keywords": {
+        "how_to": [
+          "google maps how to change home",
+          "google maps how to change voice",
+          "google maps how to download offline maps",
+          "google maps how to change work location",
+          "google maps how to drop a pin",
+          "google maps how to measure distance"
+        ],
+        "what_is": [
+          "what is google maps timeline",
+          "what is google maps walking speed",
+          "what is google maps go",
+          "what is google maps api",
+          "what is google maps api key",
+          "what is google maps live activities"
+        ]
+      }
+    },
+    {
+      "title": "Sophie Cunningham drops candid take on Fever firing Stephanie White - Lyndy's Sports Annuals",
+      "category": "ai",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Lindy",
+          "title": "Sophie Cunningham drops candid take on Fever firing Stephanie White - Lyndy's Sports Annuals",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOFU0M1I3aG5ZNGE5RlBOTkFyZ3lvUmQ0OVdRQUhiMGZ1bC12ekZYNkJjakc2VDlZZlJ0aTBDVERicXp3dDE5cWdrVWwtaGE0eXdmOTVaT0tYLWdlXzU3bmNBWFktUEtjNDFpYlZfS3ozcnA0X191NEM4M1kwcWlsaElPSWVCVFNSQURXQWVtRlNXbGQ1aUU3TzY0QjR1dw?oc=5",
+          "published": "2026-12-20T01:21:00+00:00",
+          "summary": "Sophie Cunningham drops candid take on Fever firing Stephanie White Lyndy's Sports Annuals",
+          "signal": {}
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Compare Honor Magic8 Lite vs. Samsung Galaxy A27 - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "pixel",
+          "oppo",
+          "honor"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Honor Magic8 Lite vs. Samsung Galaxy A27 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PMHVYY1V0cG5HMW5Md2YxbFRpN3VTT3RSQXZvSE5hbV9xWktuMHB1eWNzWnZNZFlBMTZJSGE1c0dCRmh5WFJBSENWMFNXQjVOQlJvcE9VNGxyS01FZUFtWnNfV3RVWEdrMExNRTNXQ2pNMXYyR3c?oc=5",
+          "published": "2026-12-20T00:56:20+00:00",
+          "summary": "Compare Honor Magic8 Lite vs. Samsung Galaxy A27 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Samsung Galaxy A70 vs. Nokia 2360 Flip - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJdE1tdDdkd2VFcU5GUGY4WWV0M0hPcW1LbnRSWnJYVUhCSmhlZG1EWTREaHJQeU5vU1VTUlRzeG80bTQxeHBQRG1QbEE2Njh3Zy1DNGRkcVcxektiNUhlRFJTQ204V1VOT3VEZWV4c0JjUy10?oc=5",
+          "published": "2026-12-19T14:49:00+00:00",
+          "summary": "Compare Samsung Galaxy A70 vs. Nokia 2360 Flip GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Google Pixel 5 vs. Samsung Galaxy A27 vs. Oppo A12 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzRUNlJhWlpxQXBJS2VqdkFEaFZjVWItcURPbVZYTjlremd2bm9RNWUxb1RpY2dNOTJzV0ZUNHRJR1NRdGZmM3Zkc2pJZ3hMczlzcGgyMGxsb08weTB3V29TRkxTQzJhOVJ3UE1VYmdJSjJTRXRSN0Z1d2xULXR1dUpYQXJiZXRjNEE?oc=5",
+          "published": "2026-12-19T15:20:12+00:00",
+          "summary": "Compare Google Pixel 5 vs. Samsung Galaxy A27 vs. Oppo A12 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c16",
+      "informational_keywords": {
+        "how_to": [
+          "samsung galaxy a27 where to buy",
+          "samsung galaxy a27 5g where to buy",
+          "galaxy a27 how to screenshot",
+          "how to turn off samsung galaxy a27",
+          "samsung galaxy a27 tok",
+          "samsung galaxy a27 5g tok"
+        ],
+        "what_is": [
+          "what year is samsung galaxy a27",
+          "what mobile samsung galaxy a27",
+          "what is the price of samsung galaxy a27",
+          "what is the price of samsung galaxy a27 5g",
+          "what is the difference between samsung galaxy a27 and a37",
+          "what is the cost of samsung galaxy a27"
+        ]
+      }
+    },
+    {
+      "title": "Bose Lifestyle Ultra Soundbar review: one-box spatial sound so dynamic it’ll blow your socks off",
+      "category": "tech",
+      "prescore": 33.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Bose Lifestyle Ultra Soundbar review: one-box spatial sound so dynamic it’ll blow your socks off",
+          "url": "https://www.techradar.com/televisions/soundbars/bose-lifestyle-ultra-soundbar-review",
+          "published": "2026-12-20T01:00:00+00:00",
+          "summary": "The Lifestyle Ultra Soundbar represents your latest opportunity to spend a grand on a spatial audio soundbar that promises sonic fireworks — does the Bose deliver?",
+          "signal": {}
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.4,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "samsung",
+          "galaxy",
+          "vivo",
+          "motorola",
+          "foldable"
+        ],
+        "tech": [
+          "apple",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Motorola Razr Flex Leaks in Its Best Images Yet. Is It Really the Cheaper iPhone Duo?",
+          "url": "https://memeburn.com/motorola-razr-flex-leaks/",
+          "date": "2026-11-21T17:24:26+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-19",
+          "title": "Last-minute Christmas tech deals that will still arrive in time: Apple and Samsung picks worth buying"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVdsSm4yYUJMU3VXOGJUMnJPN3RiMGlWWk5NMkJGTzNYZEJPQXpkU1FPeTktazNVc2w5eFVFbDE1SWtMNGpQZmRPbWMzbW1MdVZ6YWFEWWVVdUR6c2drNkQ1SUN3YWRWSTVJVGZNMU5QS3RlTmxzckVoaUoyMThUcjJSTWJLU3YxYUEw0gGHAUFVX3lxTE9Ddmp2RDA2ekVFb0lrejlVcUd1dlUzTzF5bHRrNXNfS1N1YnJ4R2NEWkpNal93Tno0Ukp4bm9pZ3UzQlp0Q2NhRlJvME44SVg3X3RDSXl0QS1kSFUzVkFWZlFHX3NzNC1vVTVMd3FPRmN5VlRKTG10YWxydC1xTkFCMFRpX2haVQ?oc=5",
+          "published": "2026-12-19T13:09:02+00:00",
+          "summary": "Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZW9XWWpXbVhWcGM3eW5QcEYtWUJwQm5qWFhWcnExSUo1eFVwUlNGRTlyTVhuaFBpVm1Fb0I4ZzVNXzZYYUo0MDgzV2dUbzYtNDgtQ09YNzRVSk5yS3NtQWxOcDhCRUdmSkNqbUlwbmt0eHZvZ2RqWGhZRVVoT2EtVGtWS2czR2thUnc3UGdFU2dLd1U2S3ZNazE5WVd3SEpBZHk3Tmk0MGdhR1M5cEw4Z0NFS0NmMTB30gG0AUFVX3lxTFB1WHdFanRkY09TV1pkMzVpcHZZekQxNVpjMk0zSEF1SC1ObGo3cFhUWlNOX3pmQmxTV1ZRdFBlcFJCVzMzTXdXeExkTEh1ZUlnRUoyOTRJdmpRbEkyT1g4azdaekFCM1VWaUJpejdIZUJ5QjF1M0J2Zk5pNElIQWxLUm8yVERpX1NDMlgwbkZ6Um9oa1dsV3dWdFdPZEtyd3VBc1BlU3dlZWQ1N0hkSlQxZXNfUw?oc=5",
+          "published": "2026-12-19T14:42:41+00:00",
+          "summary": "Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Motorola’s Razr Flex 27 stars in its best real-life images yet",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
+          "published": "2026-12-18T18:31:37+00:00",
+          "summary": "Motorola might even throw in a matching protective case.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-27-us-price-leak-3748132/",
+          "published": "2026-12-18T11:20:06+00:00",
+          "summary": "The Razr Flex 27 could undercut both Samsung and Apple's Wide Folds.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Motorola Razr Flex 27 could have a crucial advantage over the Galaxy Z Fold 8 and iPhone Duo",
+          "url": "https://www.phonearena.com/news/motorola-razr-flex-27-could-have-a-crucial-advantage-over-the-galaxy-z-fold-8-and-iphone-duo_id185681",
+          "published": "2026-12-18T22:44:28+00:00",
+          "summary": "Leaked Razr Flex 27 prices suggest it could be the most important wide foldable yet.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Motorola's Galaxy Z Fold 8 competitor may launch with a year-old chip, but with a twist",
+          "url": "https://www.phonearena.com/news/motorolas-galaxy-z-fold-8-competitor-may-launch-with-a-year-old-chip-but-with-a-twist_id185677",
+          "published": "2026-12-18T14:11:51+00:00",
+          "summary": "Motorola might be onto something, opting for a old but gold chip for the Razr Flex 27.",
+          "signal": {}
+        }
+      ],
+      "id": "c18",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "motorola razr flex 27 official renders",
+          "motorola razr flex 27 price",
+          "motorola razr flex a27 renders",
+          "motorola razr flex 27 leak",
+          "motorola razr flex 27 price in india",
+          "motorola razr flex 27 release date"
+        ]
+      }
+    },
+    {
+      "title": "vivo iQOO Neo9S Pro+ - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "vivo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "vivo iQOO Neo9S Pro+ - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCZVBCRF9tRzNlcHpOTjhBNGdFNzl0eTVqY2MzcTF0THE5ckFTMWxEaUV5ZVpTak9qd3VTbkpKakFfMnZyZXhsU0E4LWhZMzZhd1FRd1FZMldKYzVWMVoxN2gwRlUzRjMzajVKOGl0M3RxNUtvbXc?oc=5",
+          "published": "2026-12-20T00:48:29+00:00",
+          "summary": "vivo iQOO Neo9S Pro+ GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c19",
+      "informational_keywords": {
+        "how_to": [
+          "vivo how to switch off",
+          "vivo how to restart",
+          "vivo how to screenshot",
+          "vivo how to factory reset",
+          "vivo how to check model",
+          "vivo how to reset phone"
+        ],
+        "what_is": [
+          "what is vivo animal",
+          "what is vivo in the movie",
+          "what is vivotif",
+          "what is vivo infusion",
+          "what is vivor"
+        ]
+      }
+    },
+    {
+      "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+      "category": "tech",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "hack"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+          "url": "https://www.techmeme.com/261219/p16#a261219p16",
+          "published": "2026-12-20T00:20:00+00:00",
+          "summary": "Ionut Arghire / SecurityWeek : A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe — Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+          "signal": {}
+        }
+      ],
+      "id": "c20",
+      "informational_keywords": {
+        "how_to": [
+          "hack how to hang a picture",
+          "hack how to tie a tie",
+          "hack how to remove a splinter",
+          "hack how to hang wreath on door",
+          "hacks how to watch",
+          "mod how to download"
+        ],
+        "what_is": [
+          "what is hacksaw ridge about",
+          "what is hacks about",
+          "what is hacksaw ridge streaming on",
+          "what is hackathon",
+          "what is hackerrank",
+          "what is hacky sack"
+        ]
+      }
+    },
+    {
+      "title": "Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project",
+      "category": "tech",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Over 10,000 metric tons of data center gear have arrived from China for a disputed Ohio site — even after its owner sold the startup behind the project",
+          "url": "https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project",
+          "published": "2026-12-20T00:10:00+00:00",
+          "summary": "A disputed Lordstown development continues receiving Chinese equipment despite SoftBank's withdrawal, local construction restrictions, and questions about its suppliers.",
+          "signal": {}
+        }
+      ],
+      "id": "c21",
+      "informational_keywords": {
+        "how_to": [
+          "startup how to start",
+          "startup how to watch",
+          "launch how to pronounce",
+          "boot how to draw",
+          "fast startup how to disable",
+          "startup apps how to disable"
+        ],
+        "what_is": [
+          "what is startup show app",
+          "what is startup capital",
+          "what is startup show",
+          "what is startup example",
+          "what is startup environment"
+        ]
+      }
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "category": "ai",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.7,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 42,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "agent"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "SSHush – a policy-aware SSH agent",
+          "url": "https://sshu.sh/",
+          "published": "2026-12-19T22:27:57+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 42,
+            "hn_comments": 11
+          }
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "category": "ai",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+          "url": "https://www.techmeme.com/261219/p15#a261219p15",
+          "published": "2026-12-20T00:00:14+00:00",
+          "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China — Fully automated underground wastewater plant highlights the country's advances in water technology",
+          "signal": {}
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "Blancpain unveils luxury Year of the Fire Goat watch with one of the most complex calendar mechanisms",
+      "category": "phone",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Blancpain unveils luxury Year of the Fire Goat watch with one of the most complex calendar mechanisms",
+          "url": "https://www.gizmochina.com/2026/12/19/blancpain-2027-year-of-the-fire-goat-watch-unveiled-specs-price/",
+          "published": "2026-12-19T23:53:02+00:00",
+          "summary": "Blancpain has unveiled the 2027 edition of its Villeret Traditional Chinese Calendar watch to celebrate the upcoming Year of the Fire Goat. The new timepiece is priced at CHF 81,000 ($93,151) and is limited to just 50 pieces worldwide. Design Details The watch features a 45.2mm platinum case that measures 15.1mm in thickness. It sports […] The post Blancpain unveils luxury Year of the Fire Goat wa",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Klipsch Flexus Core 200 review: this Dolby Atmos soundbar is a bass beast",
+      "category": "tech",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Klipsch Flexus Core 200 review: this Dolby Atmos soundbar is a bass beast",
+          "url": "https://www.techradar.com/televisions/soundbars/klipsch-flexus-core-200-review",
+          "published": "2026-12-20T00:00:00+00:00",
+          "summary": "The Klipsch Flexus Core 200 is a great 3.1.2 channel soundbar, and although it leaves out one crucial connectivity option, I still think it’s well worth picking up.",
+          "signal": {}
+        }
+      ],
+      "id": "c25"
+    },
+    {
+      "title": "Quordle hints and answers for Sunday, December 20 (game #1791)",
+      "category": "tech",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Sunday, December 20 (game #1791)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-20-december-2026",
+          "published": "2026-12-20T00:00:00+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Sunday, December 20 (game #1288)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-20-december-2026",
+          "published": "2026-12-20T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Sunday, December 20 (game #1022)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-20-december-2026",
+          "published": "2026-12-20T00:00:00+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Saturday, December 19 (game #1287)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-19-december-2026",
+          "published": "2026-12-19T08:26:24+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Saturday, December 19 (game #1021)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-19-december-2026",
+          "published": "2026-12-19T08:23:06+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Saturday, December 19 (game #1790)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-19-december-2026",
+          "published": "2026-12-19T08:21:51+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Friday, December 18 (game #1286)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-18-december-2026",
+          "published": "2026-12-19T08:16:19+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Friday, December 18 (game #1020)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-18-december-2026",
+          "published": "2026-12-19T08:13:42+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "category": "tech",
+      "prescore": 32.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "tesla",
+          "ev"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+          "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+          "published": "2026-12-19T23:30:00+00:00",
+          "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "Compare Xiaomi 13T vs. OnePlus 16 vs. Xiaomi 13 Ultra - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi",
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi 13T vs. OnePlus 16 vs. Xiaomi 13 Ultra - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeWQzLWJTaFBKZWdjS3VFREJqQWFZdmF0N19kMUt4QU81cXNIc3l5M1hyNFN6SVB1T2xiQS1xT0ROVVM0ZkJVZ0FNZ3NOTWxWRG1KZTk3clFDSFVLR09qR1drdHY2a1JiMDZMeGM2eXI5OXlCNDNETUIybDhnMmRud2tNTy1DeEM4UGc?oc=5",
+          "published": "2026-12-19T23:15:14+00:00",
+          "summary": "Compare Xiaomi 13T vs. OnePlus 16 vs. Xiaomi 13 Ultra GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c28",
+      "informational_keywords": {
+        "how_to": [
+          "oneplus 16 how to buy",
+          "oneplus 16 to europe",
+          "oneplus 16 to",
+          "oneplus 16 to india",
+          "oneplus 16 coming to india",
+          "oneplus 16 coming to us"
+        ],
+        "what_is": [
+          "what is price of oneplus 16",
+          "what is the price of oneplus 16 in india",
+          "what is the price of oneplus 16 in china",
+          "what is the price of oneplus 16r",
+          "what is the expected price of oneplus 16"
+        ]
+      }
+    },
+    {
+      "title": "Seiko launches new multifunctional clock with USB-C, hand-crank charging & built-in radio",
+      "category": "phone",
+      "prescore": 32.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Seiko launches new multifunctional clock with USB-C, hand-crank charging & built-in radio",
+          "url": "https://www.gizmochina.com/2026/12/19/seiko-kr526w-multifunctional-disaster-prevention-clock-refreshed-specs-price/",
+          "published": "2026-12-19T23:10:14+00:00",
+          "summary": "Seiko is refreshing its line of disaster preparedness clocks with a new model aimed at blending into your home rather than sitting in a storage closet. The idea behind the third-generation clock, model KR526W, is straightforward: if you use it as your daily alarm clock, you will actually know where it is and how it […] The post Seiko launches new multifunctional clock with USB-C, hand-crank chargi",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.4,
+        "crypto_trending": 0,
+        "freshness": 10.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 146,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Brilliant computer chip Diné weaving",
+          "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+          "published": "2026-12-19T17:58:06+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 146,
+            "hn_comments": 19
+          }
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+          "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+          "published": "2026-12-19T23:00:00+00:00",
+          "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+          "signal": {}
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "OnePlus Turbo 7 - Full phone specifications - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "OnePlus Turbo 7 - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lVkFncUNFM21RR25KaHh0c1A5cEtMN1o5cWdhcmc3dlozMkdtdHRWNjVSQ2hoTXZHRzZPblQ3Q283REhPTlQzT0d0RWhkVVgwVUd5UTNCNDkxWk9UcXdYUDFKUQ?oc=5",
+          "published": "2026-12-19T13:45:01+00:00",
+          "summary": "OnePlus Turbo 7 - Full phone specifications GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare NEC DB2000 vs. OnePlus Turbo 7 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hMW56eEh2UU1Pc0c5cERfeUZqTmU1aVZDVW5iQ1VpNW9kZ0t6ZWpKUEMtcnl6M2pMU2VtbGtJdlptNTZnY3RaN01YN2FuQjdNbHM0dGs4TXc4ZUFaMjh0UHhkOWJPMllqbnBoRl9BbkVqczA?oc=5",
+          "published": "2026-12-19T22:48:19+00:00",
+          "summary": "Compare NEC DB2000 vs. OnePlus Turbo 7 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "category": "ai",
+      "prescore": 32.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gpt"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+          "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+          "published": "2026-12-19T22:30:00+00:00",
+          "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Judge drastically cuts damages award made against Apple for infringing on connectivity patent",
+      "category": "tech",
+      "prescore": 32.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Judge drastically cuts damages award made against Apple for infringing on connectivity patent",
+          "url": "https://www.phonearena.com/news/judge-drastically-cuts-damages-award-against-apple_id185685",
+          "published": "2026-12-19T22:25:37+00:00",
+          "summary": "A judge reduces the size of the damages Apple has to pay for infringing on an important connectivity patent.",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYTdwOXk5eFBfQWFpLWZhaWl4eDgzck0yVHVidzNhdmhmNHdlYkZldDV6Wmt4emdYanhHZUd0emRxREpFbkpGbTBad1YzcnNkTVY2VVU5UXVDN0trUmlNRXhGY05DRkdEdm1nZjhuYXdJb29icTh6SzdaM1M0Q0JzSl9NSm1va1FEYzRBV2xUa2ROX2tRRm4zLTBpUFZmT2djNWlqODJ4OHA2QTFxY2toQTByYmZRWEwzY0NoRWNLa0TSAbwBQVVfeXFMTnlxUnJmaEZESG9PWTktazhSRUM1Vjl5Q2kzRDFBTW1BWGVubTVFelMxZklZSGhmQjFzbE5TdHlrbGctYVBDSVJVaXR1Wm1SdGdBUklEa3JqRDVEN3lBZ2dNUjZBaHFHZmd2T2duZ0pFYUNvSFZnYnRHT29XWXRyaXNndnJzWVBXYm51Y2J4TnVJMWZSeHdZT0VubW44SlZXaXBqdXhzU1lRakg0YmRTWi11dTA2Q3ZJNWZUMEg?oc=5",
+          "published": "2026-12-19T22:21:02+00:00",
+          "summary": "Google Pixel 11a makes a surprising appearance in an electronics store in Australia - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "Well, that's a relief — Anthropic CEO and Time Man of the Year Dario Amodei says the chance of AI causing human extinction is actually ‘much lower’ than 10%",
+      "category": "ai",
+      "prescore": 32.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Well, that's a relief — Anthropic CEO and Time Man of the Year Dario Amodei says the chance of AI causing human extinction is actually ‘much lower’ than 10%",
+          "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
+          "published": "2026-12-19T22:05:00+00:00",
+          "summary": "Anthropic CEO Dario Amodei rejects a 10% AI extinction estimate, arguing developers must keep catastrophic risks near zero throughout development.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "'This is one of the defining moments in human history': Anthropic co-founder on how what's coming in AI might feel like '10 times this year'",
+          "url": "https://www.techradar.com/ai-platforms-assistants/claude/this-is-one-of-the-defining-moments-in-human-history-anthropic-cofounder-on-how-whats-coming-in-ai-might-feel-like-10-times-this-year",
+          "published": "2026-12-18T23:45:00+00:00",
+          "summary": "Anthropic unveils Claude Conjectures to the scientific community as its cofounder predicts a year of unprecedented AI-driven change.",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Redmi Turbo 6 Max may not be called that after all - Reader comments - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Redmi Turbo 6 Max may not be called that after all - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmN1NSa1dlRTJwdVpiUVBwR09VWVY1bkNXZGZUOTNnMTNxMUJNSXFoZXF1Sks1ZjU4czNldmRYRGlqQVFhaUwwVGZ6dzhhWHBkZHgtdE9B?oc=5",
+          "published": "2026-12-19T21:57:29+00:00",
+          "summary": "Redmi Turbo 6 Max may not be called that after all - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "DayReaver - user account - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "DayReaver - user account - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PSlRqN20wN1VOZTREMzJJM2FQTWhsbVdkVFJaODlBMkQ4c2tacHgweThfRmIxbHpqTlRGWHIxR1VFZTZ5STgtZkJlNmFQS082SlJrSjZEY1hodGs?oc=5",
+          "published": "2026-12-19T10:45:09+00:00",
+          "summary": "DayReaver - user account GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "samienemy - user account - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZVjNiOW9TUVNJQ3BDdU9vN0tBM0phdjRCMDF3S0R4alpwLVo1ZF85bExhZXg5aE1SdlN2LXBhMmI2SVhDSkdkVVRLU09nRHRwRmFDXzF3VXpQSWM?oc=5",
+          "published": "2026-12-19T21:14:17+00:00",
+          "summary": "samienemy - user account GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "category": "tech",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+          "url": "https://www.techmeme.com/261219/p14#a261219p14",
+          "published": "2026-12-19T21:00:50+00:00",
+          "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+      "category": "phone",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "wearable"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
+          "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+          "published": "2026-12-19T21:00:00+00:00",
+          "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+      "category": "phone",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+          "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+          "published": "2026-12-19T20:55:20+00:00",
+          "summary": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "ai",
+      "prescore": 31.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "published": "2026-12-19T20:43:28+00:00",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+      "category": "phone",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+          "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+          "published": "2026-12-19T20:30:00+00:00",
+          "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+      "category": "tech",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple",
+          "spotify"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+          "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+          "published": "2026-12-19T20:30:00+00:00",
+          "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . At the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives you that, but for your activity data in Apple Health. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "Compare ZTE nubia Z9 vs. LG G4 - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "vivo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare ZTE nubia Z9 vs. LG G4 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05Z000cTg1MVRGWmdaWmlLNUtxdDZfMGZnZjRPU0pTc2k4aUpkeF9rWUhTTDZndmR2N2JXSHFVRjJ3a292bXdyQTZwc09MaURNLXFobElwNU5LcmltczJfWVRaZy1aTHpsWUJaTXpkMjE0Q0U?oc=5",
+          "published": "2026-12-19T19:19:51+00:00",
+          "summary": "Compare ZTE nubia Z9 vs. LG G4 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare vivo Y11s - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TSHRuWkNBUlh6bVNDdW4xSUZic2RpR3ZWcDJXTmM1MkJDOGZNV3M5dDBUazY1andQdWo4a0VwSlAwNklzWWV0dUs5bUJOSXR3RG1GdU5ncHFGQ2Q0SGJFb3hR?oc=5",
+          "published": "2026-12-19T20:18:58+00:00",
+          "summary": "Compare vivo Y11s GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare vivo Y05s - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QMEdSVTlZN2pGdWpBbDdmTy1kRGRKX3daT3ZIVDZ6V1M1c2V3dVRLVHdEd0dxNnl6R3RGVkxpWEdVU192czVUMkRLZm5ZS3YzbVVtc1NiZVhyQ3NhaUlvcnpn?oc=5",
+          "published": "2026-12-19T12:17:47+00:00",
+          "summary": "Compare vivo Y05s GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.2,
+        "crypto_trending": 0,
+        "freshness": 9.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 74,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+          "published": "2026-12-19T17:41:33+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 74,
+            "hn_comments": 8
+          }
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "published": "2026-12-19T20:05:57+00:00",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads - GSMArena.com news - GSMArena.com",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 6.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 17.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-19",
+          "title": "Gemini Helium vs Hydrogen: what changed in Google's new fast model and what it costs"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTGk3RFdnTFdrYzAyT1JsckoycTBGQnZkQ3o3UW5EcnRoZDdsN21VUFFNYnlXU0lZRUhNTlJ4bkhwTWR0VldDTlhGbV9yTDh4cmdRY0RWMEcxZjlRWFhxN2p0UDdoalJfUEpIdWJwU1JWcDZJZ25xUkVZUHlFV2NKRS1jRm5vVXhUcVVHdTBZeThBeG5PeVQtdDNSYTNDTU8tcS1RV1RoX0k4Wi02RnVMemRwTVBqb1UyMXfSAbYBQVVfeXFMTVRFRDllei1lTGpUUVJqVktCX3dmU09QV054U01UQmxocjBVZEFhY1ZiQ3k2RTVGUDd0VmtZeG1fWjNiTTMyZWUyNGpFVHlKaEJyQlFJb09XTmxjUFFHZU5Ja1EtcjM2RGNiTmJ1Y0hwanRraGdnTmJxaEVhVWZyMnc1UW5MTHpXRFZ4OGZVaVdaSmt3Z081dVBpSUYwbExIZktXYWhfeE5ZQkNncTBoSTVVZDJWb1E?oc=5",
+          "published": "2026-12-19T10:09:02+00:00",
+          "summary": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "News - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MTWRTcXlCWjZyQWx6cl9wZjdHTXQydjFWcktGdDVDUDJzcF9FSWd2Z0g4bHl0WGRkMlpaYzBFdVMxd1VPbXFieDl3MFgxT05xb2tUZ2E5TnNlYzNCTWN2bkhieGE1dEtKaVAzZGxTRQ?oc=5",
+          "published": "2026-12-19T04:57:40+00:00",
+          "summary": "News GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+          "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+          "published": "2026-12-18T19:38:56+00:00",
+          "summary": "Gemini Helium offers lower costs and better performance compared to Hydrogen.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+          "published": "2026-12-18T16:10:54+00:00",
+          "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "You can measure your yard with Google Maps - here's how",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "You can measure your yard with Google Maps - here's how",
+          "url": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
+          "published": "2026-12-19T20:00:00+00:00",
+          "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "Even 7 years on, Tom Clancy’s The Division 2 still has its claws deep in me and was my most played game of 2026 — here’s how the looter shooter re-grabbed me this year more than others",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Even 7 years on, Tom Clancy’s The Division 2 still has its claws deep in me and was my most played game of 2026 — here’s how the looter shooter re-grabbed me this year more than others",
+          "url": "https://www.techradar.com/gaming/even-7-years-on-tom-clancys-the-division-2-still-has-its-claws-deep-in-me-and-was-my-most-played-game-of-2026-heres-how-the-looter-shooter-re-grabbed-me-this-year-more-than-others",
+          "published": "2026-12-19T20:00:00+00:00",
+          "summary": "The Division 2 has always been one of my favorite games of recent years, but this year I recommitted to the grind, and it became one of my all-timers.",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "US Starlink Users Will See 1Gbps Speeds, But Not Until 2029 (Or Is It 2027?) - PCMag",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "US Starlink Users Will See 1Gbps Speeds, But Not Until 2029 (Or Is It 2027?) - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa09MQ0R2eEJ6WThLeTgxdnFhWUc4a2ppYTNjZVR4clYwRGFvMGhnSlhCRlp6WHZscjllUlRCT3V5cENWS1V2VDM5MS1idXN2RXFWYUV4ZjBtQzBqcWpNYV9tTTloQWxmNVkta1Rhd29QYWNkcHhLbXdTSEZwRW9kdHFQaVNCR0E?oc=5",
+          "published": "2026-12-19T19:56:27+00:00",
+          "summary": "US Starlink Users Will See 1Gbps Speeds, But Not Until 2029 (Or Is It 2027?) PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It - PCMag",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXMyMnlMbkpjQ0JRQXFING1OZVNfbXpOcWhxSnBjSDBTdVhHc09wVURXTzl4cVh2ZVZpaXFOVEkzcFNLaXZDenhrZDgzSTVUWWNkZmVTZlAwTUJyLW5MWmIxbWVHZ25mT09qN0VPemVFSjYwa2wyNVNDT3F0YmRwMFdoQ3dWNUJkMU1RbVBnOFRwc2QwVThPVFZkTQ?oc=5",
+          "published": "2026-12-19T19:56:27+00:00",
+          "summary": "SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "category": "phone",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 28.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "published": "2026-12-18T23:47:42+00:00",
+          "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Chrome for desktop now works on Googlebooks thanks to Apps Lab",
+          "url": "https://www.androidauthority.com/googlebooks-desktop-chrome-linux-apps-lab-3748296/",
+          "published": "2026-12-18T14:39:16+00:00",
+          "summary": "Googlebook owners can now sideload the proper desktop version of Chrome, thanks to Google's Apps Lab tool.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "6 Windows security settings you should check immediately",
+      "category": "tech",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "6 Windows security settings you should check immediately",
+          "url": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
+          "published": "2026-12-19T19:15:00+00:00",
+          "summary": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "I went to visit one of Amazon's mega-warehouses to see how it stops from ever running out of stock, even in the lead-up to Christmas",
+      "category": "tech",
+      "prescore": 30.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "I went to visit one of Amazon's mega-warehouses to see how it stops from ever running out of stock, even in the lead-up to Christmas",
+          "url": "https://www.techradar.com/pro/i-went-to-visit-one-of-amazons-mega-warehouses-to-see-how-it-stops-from-ever-running-out-of-stock-even-in-the-lead-up-to-christmas",
+          "published": "2026-12-19T19:05:00+00:00",
+          "summary": "I see how a product goes from item to package at one of Amazon's mega fulfilment centers.",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "These Android apps can stop video playback when you accidentally fall asleep",
+      "category": "phone",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "These Android apps can stop video playback when you accidentally fall asleep",
+          "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
+          "published": "2026-12-19T18:45:00+00:00",
+          "summary": "Drifted off mid-video and woke up to a dead battery? See how Android apps like SleepGuard and StillAsleep pause playback when you fall asleep.",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "Compare Motorola Moto G100 (2021) vs. Motorola Signature 27 - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "motorola"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Motorola Moto G100 (2021) vs. Motorola Signature 27 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yVFdSaEthM211Q1ZDUXQtMTRaSzhmaHZxRUxOTVpsV094bFZiQ1l5Qi1BRXp3TVhmTVBVVE5IY2daOUQzRlNmb0pNMkFic09TM01TdG1CSFpvQlBlZ0pnb3VSNGxocDJPdm1nMHVRdTluOVdMSHc?oc=5",
+          "published": "2026-12-19T18:46:57+00:00",
+          "summary": "Compare Motorola Moto G100 (2021) vs. Motorola Signature 27 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "category": "ai",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "agents"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+          "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+          "published": "2026-12-19T18:46:58+00:00",
+          "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lo",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+      "category": "phone",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "smartwatch"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+          "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
+          "published": "2026-12-19T18:30:00+00:00",
+          "summary": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
+      "category": "phone",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 29.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "The OnePlus Turbo 7 Pro’s Fan Clips On, Not In. OnePlus Says That Beats a Built-In Fan Like the One in Its Own Ace 7 Pro",
+          "url": "https://memeburn.com/oneplus-turbo-7-pro-wind-god-armor/",
+          "date": "2026-12-11T04:40:58+00:00"
+        },
+        {
+          "title": "The OnePlus Turbo 7 Pro Just Borrowed the OnePlus 16’s Chargers",
+          "url": "https://memeburn.com/oneplus-turbo-7-pro-100w/",
+          "date": "2026-11-20T14:33:11+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "OnePlus 16R may be how the rest of the world meets China’s OnePlus Turbo 7 Pro",
+          "url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
+          "published": "2026-12-18T22:17:42+00:00",
+          "summary": "The rest of the world, minus North America and Europe, of course.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "The insane OnePlus Turbo 7 and 7 Pro specs make me even sadder about the brand's US retirement",
+          "url": "https://www.phonearena.com/news/oneplus-turbo-7-turbo-7-pro-insane-specs-huge-batteries-reasonable-prices-china_id185660",
+          "published": "2026-12-18T07:50:52+00:00",
+          "summary": "OnePlus has taken the wraps off two mind-blowing new high-end handsets with remarkably low prices in China, and the odds of ever seeing these devices released in Europe or the US are zero.",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}
