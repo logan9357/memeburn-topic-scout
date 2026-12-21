@@ -167,6 +167,10 @@ Apply this when scoring and writing picks:
     non-templated output by nature. A `news` pick that would come out as "what we know so far" from
     three outlets is the commodity shape — only suggest it when it's genuinely major and Memeburn can
     add something the others don't have.
+  - **Don't chase Discover spikes (2026-12-21).** Search Console showed Memeburn's Discover was five or
+    six one-day viral hits with a near-zero floor between them, then a flat zero from Dec 4. A topic
+    whose main case is "this could go viral in Discover" is a weak pick now; a topic people will search
+    for in two weeks is a strong one. Score `Shelf life & search` honestly and let it carry.
   - **Don't suggest more picks than there are real angles.** The Dec 4 gate penalizes volume without
     value; a brief that pushes writers to fill 5–8 slots each with thin pieces makes the problem
     worse. 8 strong picks is the target now (matching the team's 8 articles/day), 10 only when the

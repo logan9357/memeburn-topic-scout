@@ -205,10 +205,12 @@ depth over count; concentrate on phone where Memeburn's expertise reads; lean on
   existing Memeburn articles can win Discover slots. The brief now suggests "refresh" picks when a new
   development lands on a subject Memeburn covered in the last 30 days (`memeburn_older_similar` in
   candidates; CI now fetches 30 days of Memeburn posts instead of 7).
-- **December core update — ruled out.** As of Dec 8 the Search Status Dashboard shows only the Nov 24
-  preannouncement; a Google spokesperson called the rollout "not imminent". It did not cause the Dec 4
-  drop. When it does start, expect more Discover volatility (Google: Discover uses many of the same
-  systems as Search).
+- **December core update — CORRECTION 2026-12-21: it was running.** On Dec 16 Google's dashboard
+  entry gave the actual release date as **Dec 2** ("may take up to 3 weeks", so through ~Dec 23), i.e.
+  it started 14 days before Google said so, and the Dec 8–9 spam update ran inside it. The Dec 8
+  "not started" reports were wrong. So the Dec 4 collapse sits inside the core update's first days,
+  the same week as the Discover AI-slop gate slide — most likely the core update applying Discover's
+  new quality/eligibility classification to the site.
 
 **Volume — decided (Logan, 2026-12-09): 8 articles/day for the team**, down from 10–16. The brief now
 targets 8 picks (`topics_per_brief: 8`), 10 only on a genuinely strong day.
@@ -225,6 +227,53 @@ Discover — the GA4 sheet (Organic Search column) and Search Console should be 
 (a) whether Discover recovers and (b) how much Search traffic the pause costs. The `memeburn_older_similar`
 refresh mechanism still applies to existing comparison URLs — updating a strong old head-to-head with
 new facts is allowed; writing a new one is not.
+
+### 2026-12-21: what the Search Console Discover chart shows (3 months, Sep 20 – Dec 20)
+Logan shared the GSC Discover performance chart. Reading it:
+- **Binary cutoff, not a slide.** Clicks and impressions go to a flat zero from ~Dec 4–5 and stay there
+  through Dec 20 (~17 days). Impressions at zero means Discover stopped *serving* the site, not that
+  readers stopped clicking — clicks and impressions overlap the whole period, so CTR never broke. That
+  shape is an eligibility/classification threshold (the Dec 4 slide's "Safe & Trusted → Discover
+  Eligible" gate), not a ranking demotion, which would taper. Kling Digital's analysis of the Nov 2026
+  collapses draws the same cliff-vs-taper distinction (as a hypothesis — Google hasn't confirmed one).
+- **Discover was never a floor, it was spikes.** Peaks of ~110K clicks/day (Oct 9–10, Oct 18–19, ~3.5M
+  impressions), ~80K (Oct 4), ~60K (Oct 25–26), then ~45–50K (Nov 15, 19, 24) — with troughs of
+  5–15K between them even in October. Those spikes line up with the viral budget-phone head-to-heads
+  in the GA4 exports. A channel made of 5–6 one-day hits is exactly the kind that disappears when a
+  classifier changes.
+- **Discover was most of the site.** GA4 showed 52.7K total pageviews on Nov 18 while GSC shows
+  ~45–50K Discover clicks on the adjacent days — Discover was plausibly 60–90% of all traffic. The
+  earlier research threshold applies: above ~60% Discover share is a single point of failure, and it
+  failed. Barry Adams (Dec 3, "Discover Zero"): treat Discover as bonus traffic, plan as if it doesn't
+  exist, build loyalty (Favorites, newsletters, app).
+- **Not alone.** Nov–Dec 2026 reports (Search Central Help Community, Reddit, Search Engine
+  Roundtable) show news, food and lifestyle publishers in several countries going from 25K–200K
+  daily Discover clicks to near zero within 24–48 hours. Some saw Discover return in week two; one had
+  a partial rebound then relapsed; "many aren't back to where they were". Google's Discover trust &
+  safety manager's only public line: publishers "need to adapt". No official recovery path exists.
+
+**Remediation — in priority order**
+1. *Diagnose in Search Console (Logan — can't be done from here):* (a) **Security & Manual Actions** —
+   if there's a Discover content-policy action, that's the one case with a formal reconsideration path;
+   (b) **Discover → Pages, dates Nov 20–Dec 4** — which URLs got the last impressions; if it's the "vs"
+   pages, the density hypothesis is confirmed; (c) **Indexing → Pages** — did indexed count drop
+   around Dec 2–4 (Discover needs indexed pages); (d) **Countries** — was Discover traffic US, or
+   SA/India/elsewhere (decides where recovery is realistic under the Feb locality rule); (e) **Google
+   News performance** — if Google News still serves the site, this isn't a policy ban, it's the
+   Discover quality classifier; (f) export Discover → Pages (16 months available) into
+   `knowledge/performance/` so outcomes can carry Discover clicks per URL.
+2. *Site-level signals (a site-level gate needs site-level fixes):* done — volume 8/day, comparisons
+   paused, information-gain required. Still needed — de-template (FAQ/glossary optional), author pages
+   with real bios/photos/expertise and linked bylines, visible About/editorial-policy pages, ad density
+   review, images ≥1,200 px 16:9 with `max-image-preview:large`, and **pruning**: consolidate the
+   dozens of near-identical head-to-heads into fewer, deeper, updated ones (noindex or merge the thin
+   ones). Pruning templated inventory is the fastest way to change what the classifier sees of the
+   site as a whole; it's also where the spikes came from, so it's the hardest call.
+3. *Distribution:* "Add to favorites" CTA; newsletter; keep Google News eligibility healthy.
+4. *Expectations:* recovery, where reported, took weeks and was partial; US Discover is also
+   structurally shrinking (YouTube, X, AI cards). The target is a stable Discover floor plus a Search
+   base, not the 100K spike days. The brief already leans Search-durable; it must not drift back to
+   chasing Discover virality.
 
 **Still open:**
 - Comparison pause exit criteria: what Discover level, and by when, re-enables comparisons — and whether
