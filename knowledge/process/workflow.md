@@ -15,7 +15,7 @@ _Last confirmed: 2026-11-02, via interview with Logan. Source for the writing/so
   count). Writing only begins after outline approval.~~ *(as confirmed 2026-11-02; superseded above)*
 - Daily output: **8 articles/day for the team** (about 4 each for **Huy** and **Duy**), covering all four beats interchangeably — set by Logan on 2026-12-09 after the Discover review, down from 5–8 each. The point is depth per piece, not throughput.
 - Category cap: **AI News** and **Crypto News** are capped at **5 published articles/week** combined (team-wide, not per writer).
-- Priority: **phone comparison** pieces currently get the most resourcing — they're the best traffic driver.
+- ~~Priority: **phone comparison** pieces currently get the most resourcing — they're the best traffic driver.~~ **Paused 2026-12-21** (Discover near zero; suspected "vs" density) — see `beats.md`. Phone share now goes to updates/how-tos, launches, leaks, deals and single-device buying guidance.
 - Workday starts **08:00 GMT+7**.
 
 ## Writing

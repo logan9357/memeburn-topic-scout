@@ -5,7 +5,8 @@ _Last confirmed: 2026-11-02, via interview with Logan._
 ## Who covers what
 - **Huy** and **Duy** both cover all four beats equally (phone, tech, AI, crypto) — no fixed beat ownership between them.
 - **AI News** and **Crypto News**: capped at a **max of 5 published articles/week** (team-wide cap per category, not per writer).
-- **Phone comparisons**: currently the priority format — extra effort is being directed here because it's driving the best traffic right now. Treat phone-comparison-shaped topics (spec battles, "X vs Y", buying guides) as high-value picks.
+- **Phone comparisons — PAUSED from 2026-12-21 (Logan).** Discover traffic fell to near zero in December and the suspected cause is the density of "X vs Y" articles on the site (Google's Dec 4 Discover gate filters scaled, templated output, and dozens of near-identical head-to-heads read as exactly that). Until Logan lifts it, the brief suggests no `comparison` format and no "vs" headlines; `paused_formats` in `config/settings.yaml` enforces it. Comparisons earned mainly via Search ("X vs Y" queries), so watch Search traffic to existing comparison URLs while paused, not just Discover.
+- ~~Phone comparisons: currently the priority format — extra effort is being directed here because it's driving the best traffic right now.~~ *(2026-11-02; superseded above)*
 - **Phone allocation (confirmed by Logan, 2026-11-04)**: phone should make up roughly **70% of each day's brief** — a sharp increase from the earlier "~2 per beat" default. Comparison-style phone pieces specifically (X vs Y, buying guides, deal comparisons) are showing very strong traffic signal right now, so actively favor them over other phone formats when candidates allow. AI/crypto/tech fill the remaining ~30%, still respecting AI/crypto's weekly published-article cap. On a day with genuinely thin phone news, don't force weak phone filler just to hit 70% — but actively widen the net (include phone deals, software-update how-tos, spec leaks, buying guides) before conceding the slot to another beat.
 
 ## Annual calendar hooks & upcoming launches (confirmed by Logan, 2026-11-11)
@@ -36,7 +37,7 @@ African content track, even though Google's Feb 2026 Discover update favors site
 country. The locality headwind is accepted; the brief compensates with originality and demonstrated
 expertise (see the skill's "Discover-safe picks").
 
-**Exception, confirmed by Logan 2026-12-08**: phone *comparison* picks are exempt from the US-relevance
+**Exception, confirmed by Logan 2026-12-08 — moot while comparisons are paused (2026-12-21)**: phone *comparison* picks are exempt from the US-relevance
 requirement. A 2026-12-08 traffic review found the site's highest-traffic content by far is budget/
 mid-range phone "X vs Y" comparisons (Honor, POCO, Redmi, Realme, Galaxy A-series, Moto G/Edge) — most of
 which aren't sold in the US at all. Logan chose to chase this traffic rather than stay US-only here, so

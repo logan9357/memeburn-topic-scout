@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 
 import requests
@@ -37,8 +38,17 @@ def validate(brief: dict, candidates: dict | None) -> list[str]:
     known_urls = set()
     if candidates:
         known_urls = {i["url"] for c in candidates["candidates"] for i in c["items"]}
+    paused = set(SETTINGS.get("paused_formats") or [])
+    vs_pattern = re.compile(r"\bvs\.?\b|\bversus\b", re.IGNORECASE)
     for t in topics:
         p = f"topic #{t.get('rank', '?')}"
+        if t.get("format") in paused:
+            errs.append(f"{p}: format `{t['format']}` is paused (config/settings.yaml paused_formats)")
+        if "comparison" in paused:
+            for s in [t.get("working_title", "")] + list(t.get("headline_options") or []):
+                if vs_pattern.search(s or ""):
+                    errs.append(f"{p}: 'vs' headline while comparisons are paused: {s[:70]}")
+                    break
         for field in ("rank", "working_title", "category", "urgency", "traffic_potential", "score",
                       "why_now", "angle", "format", "headline_options", "seo_keywords", "sources"):
             if field not in t or t[field] in ("", None, []):

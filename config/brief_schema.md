@@ -37,7 +37,9 @@ Allowed values
 - category: phone | tech | ai | crypto
 - urgency: breaking (publish within ~2h) | today | evergreen (any day this week)
 - traffic_potential: high | medium
-- format: news | explainer | how-to | listicle | comparison | review-roundup | opinion
+- format: news | explainer | how-to | listicle | comparison | review-roundup | opinion — any format listed
+  under `paused_formats` in `config/settings.yaml` is rejected by the validator (and while `comparison`
+  is paused, so is any "vs"/"versus" working_title or headline)
 - score: integer 0–100 (Claude's final editorial score, not the prescore)
 - sources: 1–4 entries, every URL must appear in that day's candidates file
 - headline_options: 2–3 entries; seo_keywords: 2–5 entries

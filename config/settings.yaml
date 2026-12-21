@@ -12,6 +12,12 @@ memeburn:
 
 dedupe_lookback_days: 3              # don't re-suggest the same topic within N days (unless new development)
 
+# Formats the brief must not suggest right now. post_slack.py --validate rejects them (and, while
+# "comparison" is listed, any "X vs Y" working_title/headline too). Logan 2026-12-21: Discover traffic is
+# near zero and the suspected cause is the density of "vs" content -- pause comparisons until Discover
+# recovers, then remove the entry to re-enable.
+paused_formats: [comparison]
+
 # Optional: Slack user IDs per beat so the brief can @mention the right writer.
 # Find an ID in Slack: profile -> ⋮ -> Copy member ID
 writers:

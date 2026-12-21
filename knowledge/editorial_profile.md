@@ -213,7 +213,23 @@ depth over count; concentrate on phone where Memeburn's expertise reads; lean on
 **Volume — decided (Logan, 2026-12-09): 8 articles/day for the team**, down from 10–16. The brief now
 targets 8 picks (`topics_per_brief: 8`), 10 only on a genuinely strong day.
 
+**2026-12-21 (Logan): comparisons paused.** Discover traffic is now near zero (down from "sharply
+reduced" on Dec 8) and Logan's hypothesis is the density of "vs" content — plausible under the Dec 4
+gate, which filters scaled, templated output: the 28-day export showed the top 20 articles were 18
+head-to-heads built on the same scaffold. Actions: `paused_formats: [comparison]` in
+`config/settings.yaml`; `post_slack.py --validate` rejects the format and any "vs"/"versus"
+working_title or headline; the skill's comparison-pairing and US-relevance-waiver guidance is marked
+suspended; the phone ~70% share is filled with updates/how-tos, launches, leaks, deals and single-device
+buying guidance instead. **Trade-off to watch**: comparisons earned mainly via Search intent, not
+Discover — the GA4 sheet (Organic Search column) and Search Console should be checked in 2–3 weeks for
+(a) whether Discover recovers and (b) how much Search traffic the pause costs. The `memeburn_older_similar`
+refresh mechanism still applies to existing comparison URLs — updating a strong old head-to-head with
+new facts is allowed; writing a new one is not.
+
 **Still open:**
+- Comparison pause exit criteria: what Discover level, and by when, re-enables comparisons — and whether
+  they come back at a lower cadence (e.g. 1–2/day, each with first-hand testing) rather than as the
+  default phone format.
 - Template: the mandatory 15-part structure (TL;DR, glossary, 5-question FAQ on every piece) is the
   other half of the "scaled, templated" signature the Dec 4 gate filters. Lower volume helps; identical
   scaffolding on every article still reads as a template. Whether the FAQ/glossary blocks can become

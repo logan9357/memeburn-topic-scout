@@ -13,6 +13,16 @@ and **a writer can ship it in the time it stays hot**. Memeburn's editorial targ
 Read `knowledge/editorial_profile.md` first — it encodes how this newsroom actually works. Where the profile
 and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) wins.
 
+> **PAUSED FROM 2026-12-21 (Logan): no `comparison` picks and no "X vs Y" working titles or headlines,
+> in any beat.** Discover traffic has fallen to near zero and the suspected cause is the sheer density
+> of "vs" articles on the site. `config/settings.yaml` → `paused_formats` enforces this in the validator;
+> a brief containing one won't post. Everything below that favors comparisons, pairs standalone phones
+> into "X vs Y", or waives US-relevance for comparisons is **suspended** until that entry is removed.
+> Phone still carries ~70% of the brief — through updates/how-tos, leaks, launches, deals, buying
+> guidance *without* a head-to-head framing. Re-evaluation: Discover clicks in Search Console after
+> 2–3 weeks; Search traffic to existing comparison URLs should be watched too, since that's where they
+> earned.
+
 ## Scoring rubric (final `score`, 0–100)
 
 | Factor | Points | What earns them |
@@ -41,7 +51,7 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
   one of these is real news even though they're small; coverage is thin most days, so don't force a pick
   when there's nothing there.
 - Crypto moves → "why is X up/down", USD price context, Coinbase/Kraken availability, SEC/regulatory angle. Never price predictions or investment advice.
-- Phone comparisons are the current priority format — extra resourcing goes here (best traffic driver per `knowledge/process/beats.md`).
+- ~~Phone comparisons are the current priority format — extra resourcing goes here (best traffic driver per `knowledge/process/beats.md`).~~ **Paused 2026-12-21** — see the notice at the top.
 
 **Confirmed 2026-11-20, 14-day outcome review (140 suggested topics, see `knowledge/editorial_profile.md` "What wins"):**
 - Comparison format is the strongest performer on both traffic (~1,900 avg pageviews, 1.8–7x every other
@@ -58,7 +68,8 @@ and this rubric disagree, the profile (and the SOPs in `knowledge/process/`) win
   sharper tech picks over padding the brief with tech news writers are unlikely to choose.
 
 **Confirmed 2026-12-08, traffic-decline investigation (see `knowledge/editorial_profile.md` "What wins"
-for the full writeup):** the biggest traffic winners on Memeburn right now are **budget/mid-range phone
+for the full writeup) — the comparison-pairing guidance in this block is PAUSED from 2026-12-21 (top
+notice); kept for when comparisons are re-enabled:** the biggest traffic winners on Memeburn were **budget/mid-range phone
 "X vs Y" comparisons** (Honor 600/700 series, Galaxy A-series, Moto G/Edge series, POCO, Redmi, Realme,
 Vivo V/Y-series) — several pulled 11,000-65,000 views each, far above flagship comparisons or any other
 content. Critically, **these are not reactive/breaking news** — they're an evergreen format Memeburn's
@@ -151,8 +162,8 @@ Apply this when scoring and writing picks:
     actually try, an app they can run, a deal they can verify live. Put "test this on [device]" in
     `notes_for_writer` whenever it's possible, and prefer those picks over ones that can only be
     written from other outlets' reporting.
-  - **Rebalance formats toward natural originality.** Comparison (with a reasoned verdict, not a
-    spec table), hands-on how-to, data/statistics pieces and price/availability checks produce
+  - **Rebalance formats toward natural originality.** Hands-on how-to, data/statistics pieces,
+    price/availability checks, and explainers with a first-hand element produce
     non-templated output by nature. A `news` pick that would come out as "what we know so far" from
     three outlets is the commodity shape — only suggest it when it's genuinely major and Memeburn can
     add something the others don't have.
@@ -209,7 +220,7 @@ angles the reactive-news scoring (Demand/Shelf life) would otherwise undervalue.
   candidate/source behind it; the keyword data justifies the *angle*, not the facts in the piece.
 
 ## Mix for the brief
-**Phone should be ~70% of the brief** (confirmed by Logan, 2026-11-04 — see `knowledge/process/beats.md`), with comparison-style phone pieces (X vs Y, buying guides, deal comparisons) especially favored — they're showing the strongest traffic signal right now. AI/crypto/tech split the remaining ~30%, still capped by AI/crypto's weekly published-article limit. On a thin phone-news day, widen the net (deals, software how-tos, spec leaks) before giving the slot to another beat — but still don't force weak filler just to hit the ratio.
+**Phone should be ~70% of the brief** (confirmed by Logan, 2026-11-04 — see `knowledge/process/beats.md`). ~~With comparison-style phone pieces (X vs Y, buying guides, deal comparisons) especially favored.~~ **Comparisons are paused from 2026-12-21** — fill the phone share with software updates and how-tos the team can test first-hand, launches and credible leaks with a price/availability angle, deals, and single-device buying guidance ("is the X worth it", "who should buy the X") that doesn't frame as a head-to-head. AI/crypto/tech split the remaining ~30%, still capped by AI/crypto's weekly published-article limit. On a thin phone-news day, widen the net before giving the slot to another beat — but still don't force weak filler just to hit the ratio.
 Put the single best pick at rank 1. Add 2–5 developing stories to `watchlist`.
 
 See `references/examples.md` for worked good/bad picks.
