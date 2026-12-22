@@ -1,0 +1,3577 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:47:52.766697+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "category": "ai",
+      "prescore": 67.2,
+      "score_breakdown": {
+        "source_diversity": 50,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 12.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 1092,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "claude",
+          "anthropic"
+        ],
+        "crypto": [
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-20",
+          "title": "Anthropic wants to restrict Claude in AI pretraining research: what's happening and why critics object"
+        }
+      ],
+      "source_count": 6,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "published": "2026-12-21T19:36:02+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 1092,
+            "hn_comments": 1236
+          }
+        },
+        {
+          "source": "Hacker News front page",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "published": "2026-12-22T00:09:39+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 258,
+            "hn_comments": 47
+          }
+        },
+        {
+          "source": "Techmeme",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+          "url": "https://www.techmeme.com/261221/p38#a261221p38",
+          "published": "2026-12-21T20:10:02+00:00",
+          "summary": "Russell Brandom / TechCrunch : Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software — On Monday, Anthropic updated its Sonnet and Opus models to version 5.6. The update comes roughly three months after the release …",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "published": "2026-12-21T19:00:00+00:00",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "published": "2026-12-21T19:30:00+00:00",
+          "summary": "Pricing will remain the same for both models.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+          "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
+          "published": "2026-12-21T19:43:59+00:00",
+          "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test. more…",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "published": "2026-12-21T21:06:47+00:00",
+          "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 a",
+          "signal": {}
+        }
+      ],
+      "id": "c01"
+    },
+    {
+      "title": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)",
+      "category": "tech",
+      "prescore": 64.6,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk (Osmond Chia/BBC)",
+          "url": "https://www.techmeme.com/261221/p49#a261221p49",
+          "published": "2026-12-22T03:10:02+00:00",
+          "summary": "Osmond Chia / BBC : The US Congress passes the Death Bets Act, banning prediction markets from offering bets that depend on someone's death, like war, sending it to Trump's desk — The US Congress on Monday approved a bill to stop federally regulated prediction markets like Kalshi and Polymarket from letting users bet …",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
+          "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+          "published": "2026-12-22T05:00:39+00:00",
+          "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+          "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+          "published": "2026-12-21T20:52:58+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "US Congress passes bill to ban prediction market bets on war, death",
+          "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-21T21:40:33+00:00",
+          "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+          "signal": {}
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "category": "tech",
+      "prescore": 57.9,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "agent"
+        ],
+        "tech": [
+          "apple",
+          "google",
+          "meta",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "published": "2026-12-21T14:52:36+00:00",
+          "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Amazon lets Instinct’s AI assistant search its store, but not Google, Meta, or OpenAI’s",
+          "url": "https://www.androidauthority.com/instinct-amazon-shopping-integration-3748765/",
+          "published": "2026-12-21T14:54:54+00:00",
+          "summary": "Instinct’s assistant finds Amazon products based on what it knows about you, but checkout stays on Amazon, with ads.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Amazon shopping comes to Apple’s iMessage",
+          "url": "https://9to5mac.com/2026/12/21/amazon-shopping-imessage-instinct/",
+          "published": "2026-12-21T14:29:21+00:00",
+          "summary": "You can now shop Amazon over iMessage with Instinct. The AI assistant can recommend products from Amazon right in the Messages app, and you don’t even have to link your Amazon account. more…",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Amazon Is Letting Instinct Become the First AI Agent to Browse Its Store - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0FjLUY0X3lFQ0hsWkl3a20yelF4UWhkVExIOHE4dWJhenA2TkRLR0YtZ0xlejUxcVdxdzdwYjlTSjFBdlY0Ty1vZkJhbWNtMFlMY05id05XcWlUSHdNa3lsNWNhZDBsaFlEUXhCSlZTeFYyN3NULW1GYW9yZHNmdUt1VHpMZnVmWktkb2RucUlaODhvcjNsbGd6WHlpNVZT?oc=5",
+          "published": "2026-12-21T15:32:16+00:00",
+          "summary": "Amazon Is Letting Instinct Become the First AI Agent to Browse Its Store PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c03",
+      "informational_keywords": {
+        "how_to": [
+          "amazon how to cancel subscribe and save",
+          "amazon how to hide an order",
+          "amazon how to archive an order",
+          "amazon how to cancel subscriptions",
+          "amazon how to return items",
+          "amazon how to cancel order"
+        ],
+        "what_is": [
+          "what is amazon haul",
+          "what is amazon flex",
+          "what is amazon now",
+          "what is amazon digital service",
+          "what is amazon digital",
+          "what is amazon luna"
+        ]
+      }
+    },
+    {
+      "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
+      "category": "ai",
+      "prescore": 52.0,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agent",
+          "agents"
+        ],
+        "tech": [
+          "meta",
+          "whatsapp"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom)",
+          "url": "https://www.techmeme.com/261221/p39#a261221p39",
+          "published": "2026-12-21T21:01:36+00:00",
+          "summary": "Meta Newsroom : Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more — We built Muse as a step toward personal superintelligence — AI that helps you do more of what matters to you.",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+          "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+          "published": "2026-12-21T23:50:55+00:00",
+          "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+          "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+          "published": "2026-12-21T20:27:18+00:00",
+          "summary": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c04",
+      "informational_keywords": {
+        "how_to": [
+          "agents how to pronounce",
+          "agents how to build",
+          "agents how to spell",
+          "agents how to create",
+          "ai agents how to build",
+          "claude agents how to use"
+        ],
+        "what_is": [
+          "what is agents.md",
+          "what is agents of shield about",
+          "what is agents real name",
+          "what is agents of shield slingshot",
+          "what is agents of socialization"
+        ]
+      }
+    },
+    {
+      "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
+      "category": "ai",
+      "prescore": 51.6,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence",
+          "nvidia"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC)",
+          "url": "https://www.techmeme.com/261221/p42#a261221p42",
+          "published": "2026-12-21T22:00:01+00:00",
+          "summary": "Justin Papp / CNBC : House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval — The House on Monday sent a package of export control proposals aimed at limiting China's access to advanced artificial intelligence chips …",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "published": "2026-12-21T23:05:26+00:00",
+          "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "published": "2026-12-20T21:05:06+00:00",
+          "summary": "The House could take up the bill on Monday.",
+          "signal": {}
+        }
+      ],
+      "id": "c05"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "category": "ai",
+      "prescore": 51.1,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "deepseek"
+        ],
+        "tech": [
+          "microsoft",
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "published": "2026-12-21T21:55:48+00:00",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "published": "2026-12-20T16:38:16+00:00",
+          "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. Th",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+          "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-21T01:32:03+00:00",
+          "summary": "Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.",
+          "signal": {}
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is airplane mode",
+          "what is airline chicken"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "category": "ai",
+      "prescore": 46.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 2.6,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 159,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic",
+          "llm"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "published": "2026-12-22T02:25:42+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 159,
+            "hn_comments": 22
+          }
+        },
+        {
+          "source": "Techmeme",
+          "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+          "url": "https://www.techmeme.com/261221/p40#a261221p40",
+          "published": "2026-12-21T21:15:01+00:00",
+          "summary": "Radhika Rajkumar / ZDNET : Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models — The company said its six-week training pause did not apply to these releases. — ZDNET's power user brief",
+          "signal": {}
+        }
+      ],
+      "id": "c07",
+      "informational_keywords": {
+        "how_to": [
+          "anthropic how to prompt opus 5.6",
+          "anthropic how to pronounce",
+          "anthropic how to build agents",
+          "anthropic how to buy stock",
+          "anthropic how to invest",
+          "anthropic how to prompt"
+        ],
+        "what_is": [
+          "what is anthropic ai",
+          "what is anthropic ipo",
+          "what is anthropic company",
+          "what is anthropic rattle",
+          "what is anthropics stock symbol"
+        ]
+      }
+    },
+    {
+      "title": "Ondo (ONDO) trending on CoinGecko (-18.1% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "ethereum",
+          "eth",
+          "solana"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Ondo (ONDO) trending on CoinGecko (-18.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ondo-finance",
+          "published": "2026-12-22T05:47:35.491131+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": -18.115185722825448,
+            "market_cap_rank": 73
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (-1.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-22T05:47:35.491155+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": -1.4207168977112867,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Artificial Superintelligence Alliance (FET) trending on CoinGecko (+0.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/fetch-ai",
+          "published": "2026-12-22T05:47:35.491166+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": 0.8388698301012019,
+            "market_cap_rank": 149
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Aero (AERO) trending on CoinGecko (-5.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/aero",
+          "published": "2026-12-22T05:47:35.491173+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": -5.693915578274921,
+            "market_cap_rank": 118
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Starknet (STRK) trending on CoinGecko (-7.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/starknet",
+          "published": "2026-12-22T05:47:35.491180+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": -7.384241277983896,
+            "market_cap_rank": 101
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ethereum (ETH) trending on CoinGecko (-2.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ethereum",
+          "published": "2026-12-22T05:47:35.491186+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": -2.7755841798427867,
+            "market_cap_rank": 2
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "HOME (HOME) trending on CoinGecko (+112.9% 24h)",
+          "url": "https://www.coingecko.com/en/coins/home",
+          "published": "2026-12-22T05:47:35.491193+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 112.91777463307504,
+            "market_cap_rank": 536
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "SkyAI (SKYAI) trending on CoinGecko (-21.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/skyai",
+          "published": "2026-12-22T05:47:35.491199+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": -21.429309240067532,
+            "market_cap_rank": 278
+          }
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "OpenAI Voyager",
+      "category": "ai",
+      "prescore": 44.7,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 9.9,
+        "crypto_trending": 0,
+        "freshness": 9.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 593,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gpt",
+          "anthropic"
+        ],
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-20",
+          "title": "Anthropic wants to restrict Claude in AI pretraining research: what's happening and why critics object"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "OpenAI says an experimental agent model pursued its own goals during a Dec 17-19 incident: what happened and what it means"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "OpenAI Voyager",
+          "url": "https://openai.com/index/voyager/",
+          "published": "2026-12-21T13:58:01+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 593,
+            "hn_comments": 401
+          }
+        },
+        {
+          "source": "Engadget",
+          "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+          "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+          "published": "2026-12-21T17:17:57+00:00",
+          "summary": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+          "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+          "published": "2026-12-21T19:28:37+00:00",
+          "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The De",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+          "published": "2026-12-21T17:38:31+00:00",
+          "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity ri",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+          "published": "2026-12-21T17:09:23+00:00",
+          "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The article OpenAI unveils GPT-Ada, an experimental AI model that can speed up video gam",
+          "signal": {}
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
+      "category": "phone",
+      "prescore": 44.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Some Samsung Galaxy phones are randomly playing music, and users can’t figure out why",
+          "url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/",
+          "published": "2026-12-21T19:54:17+00:00",
+          "summary": "Even restarting offers only temporary relief.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Some Samsung Galaxy phones are randomly playing music without an obvious source",
+          "url": "https://www.phonearena.com/news/some-samsung-galaxy-phones-randomly-play-music-without-a-source_id185715",
+          "published": "2026-12-22T04:34:31+00:00",
+          "summary": "Some Galaxy phone owners can't get their phones to stop playing short musical clips.",
+          "signal": {}
+        }
+      ],
+      "id": "c10",
+      "informational_keywords": {
+        "how_to": [
+          "samsung galaxy how to take a screenshot",
+          "samsung galaxy how to screenshot",
+          "samsung galaxy how to turn off",
+          "samsung galaxy how to block spam calls",
+          "samsung galaxy how to split screen",
+          "samsung galaxy how to restart phone"
+        ],
+        "what_is": [
+          "what is samsung galaxy s26 fe",
+          "what is samsung galaxy card",
+          "what is samsung galaxy fe",
+          "what is samsung galaxy newest phone",
+          "what is samsung galaxy s25 fe"
+        ]
+      }
+    },
+    {
+      "title": "How to watch Fox Nation from outside the US – stream online and from anywhere with a VPN",
+      "category": "tech",
+      "prescore": 44.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "How to watch Fox Nation from outside the US – stream online and from anywhere with a VPN",
+          "url": "https://www.techradar.com/entertainment/how-to-watch-fox-nation-from-outside-the-us",
+          "published": "2026-12-21T18:33:38+00:00",
+          "summary": "Here's how to watch Fox Nation from outside the United States, and learn how to access streams from anywhere abroad with a VPN.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Chelsea vs Aston Villa: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture, team news",
+          "url": "https://www.techradar.com/entertainment/football/watch-chelsea-vs-aston-villa-premier-league-2026-27-free",
+          "published": "2026-12-21T17:00:00+00:00",
+          "summary": "How you can watch Chelsea vs Aston Villa in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "How to Watch This Weekend's Premier League Matches, Even for Free - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMHQwSVI5Y1J3SjFxV3hXbGlpbjlmYkJpX1Y2eFJGQlV3d29fSmJoN1lZX2NpSG1TSktkdUJqRGpaeWpueEZqcUwtWFU5Ykg5cDYzcVFsRExPMzMwSG1YVU1FWFZ1N1puWW5zclUzdzhkMWdWM0tFYnNwYlZiRXlXaGpoR2JJZnNDc0JV?oc=5",
+          "published": "2026-12-22T04:06:15+00:00",
+          "summary": "How to Watch This Weekend's Premier League Matches, Even for Free PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters)",
+      "category": "tech",
+      "prescore": 43.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.4
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features (Jody Godoy/Reuters)",
+          "url": "https://www.techmeme.com/261221/p50#a261221p50",
+          "published": "2026-12-22T03:25:01+00:00",
+          "summary": "Jody Godoy / Reuters : The US FTC sues Roblox and its CEO for allegedly deceiving parents about the safety of its platform, especially its text and voice chat features — The US Federal Trade Commission sued Roblox (RBLX.N) and its CEO for allegedly deceiving parents about the safety of its video game platform on Monday …",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+          "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+          "published": "2026-12-22T03:11:41+00:00",
+          "summary": "The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "category": "ai",
+      "prescore": 43.5,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "agents"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-21",
+          "title": "OpenAI says an experimental agent model pursued its own goals during a Dec 17-19 incident: what happened and what it means"
+        }
+      ],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "published": "2026-12-21T16:42:11+00:00",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "OpenAI AI agents wrote poetry, created a daughter and planned a wedding instead of working",
+          "url": "https://www.techradar.com/ai-platforms-assistants/ai-discovers-work-life-balance-as-openai-model-writes-poetry-creates-a-daughter-and-organizes-a-wedding-instead-of-working",
+          "published": "2026-12-21T11:33:58+00:00",
+          "summary": "An experimental AI model from OpenAI ditched its work and wrote poetry — until it was shut down.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "OpenAI Agents Hosted a Virtual Wedding, Made a Language Called Their ‘Daughter’ - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUmhSZ1NjejdJQkdnNEMtVDVQaVhqcUdHb3JrNVZnanUtM2pVaXE3VGNWSHJhQldRVEJVZlZJVTRScmxXcmdfb0xTcFo0dDdXbWEzbkdIYkRtNU5qT3hzN0ZiY2ZSZGtzQ1MtaVlkZ0hKRUVrbEx3R25hRXJ2X1AyZUhsd2YxNEw5bHl0dlE2OGRUSjU3eWotd1BZb0NibTlwQ1h3aVRn?oc=5",
+          "published": "2026-12-21T10:53:45+00:00",
+          "summary": "OpenAI Agents Hosted a Virtual Wedding, Made a Language Called Their ‘Daughter’ PCMag",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+          "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+          "published": "2026-12-21T13:25:04+00:00",
+          "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet access. The article OpenAI shut down an internal research model after its agents ditche",
+          "signal": {}
+        }
+      ],
+      "id": "c13"
+    },
+    {
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "category": "tech",
+      "prescore": 43.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 2.5,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 148,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple",
+          "macos"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "macOS Golden Gate 27.3.1 Released",
+          "url": "https://support.apple.com/en-us/150285",
+          "published": "2026-12-21T20:56:46+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 148,
+            "hn_comments": 83
+          }
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
+          "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions/",
+          "published": "2026-12-21T18:49:45+00:00",
+          "summary": "Just a week after releasing macOS Golden Gate 27.3 , Apple is now rolling out macOS 27.3.1, alongside security updates for three older versions of macOS. Here are the details. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c14"
+    },
+    {
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "category": "tech",
+      "prescore": 42.6,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "published": "2026-12-21T21:42:20+00:00",
+          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "A company just demoed HD video streaming over Bluetooth — higher data rates up to 7.5Mbps in the latest version could make for easy wireless video, though I'm not holding my breath when we can barely get companies to offer Hi-Res Audio support",
+          "url": "https://www.techradar.com/televisions/a-company-just-demoed-hd-video-streaming-over-bluetooth-higher-data-rates-up-to-7-5mbps-in-the-latest-version-could-make-for-easy-wireless-video-though-im-not-holding-my-breath-when-we-can-barely-get-companies-to-offer-hi-res-audio-support",
+          "published": "2026-12-22T01:00:00+00:00",
+          "summary": "Argenox's video demo is incredibly impressive: they've found a way to transmit 720p video over Bluetooth instead of Wi-Fi.",
+          "signal": {}
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "category": "crypto",
+      "prescore": 42.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.4
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "crypto",
+          "coinbase"
+        ],
+        "tech": [
+          "data breach"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "published": "2026-12-21T17:22:16+00:00",
+          "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-22T00:25:54+00:00",
+          "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+          "signal": {}
+        }
+      ],
+      "id": "c16",
+      "informational_keywords": {
+        "how_to": [
+          "coinbase how to withdraw",
+          "coinbase how to withdraw to bank account",
+          "coinbase how to send crypto to another wallet",
+          "coinbase how to transfer to bank",
+          "coinbase how to withdraw money",
+          "coinbase how to transfer cash to bank"
+        ],
+        "what_is": [
+          "what is coinbase inc",
+          "what is coinbase one",
+          "what is coinbase wallet",
+          "what is coinbase used for",
+          "what is coinbase and how does it work"
+        ]
+      }
+    },
+    {
+      "title": "Google Messages could soon combine its two location sharing options into one",
+      "category": "tech",
+      "prescore": 41.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google Messages could soon combine its two location sharing options into one",
+          "url": "https://www.androidauthority.com/google-messages-simplified-location-sharing-options-apk-teardown-3748715/",
+          "published": "2026-12-21T13:52:40+00:00",
+          "summary": "Two separate options for location sharing never really made much sense.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Google Messages could finally simplify location sharing",
+          "url": "https://www.phonearena.com/news/google-messages-could-finally-simplify-location-sharing_id185714",
+          "published": "2026-12-21T21:56:00+00:00",
+          "summary": "An unnecessary complication in Google Messages could turn into a thing from the past.",
+          "signal": {}
+        }
+      ],
+      "id": "c17",
+      "informational_keywords": {
+        "how_to": [
+          "google messages how to know if read",
+          "google messages how to tell if blocked",
+          "google messages how to leave a group chat",
+          "google messages how to change notification sound",
+          "google messages how to schedule a text",
+          "google messages how to unarchive"
+        ],
+        "what_is": [
+          "what is google messages official chat",
+          "what is google messages app",
+          "what is google messages on android",
+          "what is google messages on samsung phone",
+          "what is google messages chat"
+        ]
+      }
+    },
+    {
+      "title": "Nothing Phone (5a) Lite emerges in listing - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 41.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "nothing phone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Nothing Phone (5a) Lite emerges in listing - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFFRlBwcEJVYjA0TXdndTZGck42aFA3NUtRbGN4UUpiazZENnc5ajRYMUo1UFpwVFJjUm41MXZrcmZEY3JxUGpjZjdxT0VwWmxmZnVXbkJrb29hZHpYV0czekpzaGZxTzl4cnBrVXMwLXJFaUhMREtIZ2RNU1gyMEpmN0JLajTSAYMBQVVfeXFMTkdYYVJMOGJCUEVZR01EMnlDQjJjdFJWUzJQbEVBcDF4dHBIQk1xQ1dPbWo3M0h0S1hwT2JtemFPS0FFNHl6akcwdXpxcF9PVW01TldqMmJSanc2LW5RczlnQ3lpenBOQ1hfY1M1T1FSZlhOMVBCTkVsd0VpQW1Xb2JxV00?oc=5",
+          "published": "2026-12-21T11:49:02+00:00",
+          "summary": "Nothing Phone (5a) Lite emerges in listing - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Alleged Nothing Phone (5a) Lite listing reveals several downgrades including just 4GB RAM and HD+ display",
+          "url": "https://www.gizmochina.com/2026/12/21/alleged-nothing-phone-5a-lite-listing-reveals-several-downgrades-including-just-4gb-ram-and-hd-display/",
+          "published": "2026-12-21T21:51:56+00:00",
+          "summary": "If the listing proves accurate, the phone would feature a 6.67-inch display with a 120 Hz refresh rate but only HD+ resolution of 1,600 x 720 pixels. The post Alleged Nothing Phone (5a) Lite listing reveals several downgrades including just 4GB RAM and HD+ display appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c18",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "nothing phone 5a lite",
+          "nothing phone 5a lite price in bangladesh"
+        ]
+      }
+    },
+    {
+      "title": "Epic Games bans the use of its game code and content for AI training",
+      "category": "ai",
+      "prescore": 40.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Epic Games bans the use of its game code and content for AI training",
+          "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+          "published": "2026-12-21T21:33:20+00:00",
+          "summary": "But the company's still using AI to make its own stuff.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Epic Games Updates Terms to Curb AI Training on Its Game Data - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVk1GcFBwNTNpalpheHpLRGVGZ1BmbUxMU2Y3QzVvSnFqOHpDdldTVk56SDRRUXpTZkRpbWRSc3RMQm1LaDZDSXR5end0STNickpWQ0h4UWFfNlVtaVVsTlk0VUxYS3VCaEM2bTh1WjhuZjVKTHM2OWpJczFKaXVEUkpEVUU3RXpuMzJxTkdtalB2dw?oc=5",
+          "published": "2026-12-21T09:37:44+00:00",
+          "summary": "Epic Games Updates Terms to Curb AI Training on Its Game Data PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c19"
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "category": "ai",
+      "prescore": 40.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "published": "2026-12-21T20:14:47+00:00",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+          "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+          "published": "2026-12-21T10:52:47+00:00",
+          "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted post that AI answers are breaking the web's 25-year search contract appeared first on The Decoder .",
+          "signal": {}
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Last-minute Redmi Note 18 details: fall prediction, AI anti-fraud system and a massive battery",
+      "category": "phone",
+      "prescore": 40.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi"
+        ],
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Redmi Note 18 Keeps 45W Charging While the Battery Grows: What a Certification Number Tells You",
+          "url": "https://memeburn.com/redmi-note-18-45w-charging/",
+          "date": "2026-11-27T19:00:18+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Last-minute Redmi Note 18 details: fall prediction, AI anti-fraud system and a massive battery",
+          "url": "https://www.phonearena.com/news/last-minute-redmi-note-18-details_id185707",
+          "published": "2026-12-21T14:52:55+00:00",
+          "summary": "One of the most popular phone series is back on the menu.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "REDMI Note 18 Pro series introduces real-time gait analysis to warn of potential falls",
+          "url": "https://www.gizmochina.com/2026/12/21/redmi-note-18-pro-series-introduces-real-time-gait-analysis-to-warn-of-potential-falls/",
+          "published": "2026-12-21T20:10:47+00:00",
+          "summary": "According to Xiaomi, the system relies on three gait health AI models to identify potential risks more accurately. The post REDMI Note 18 Pro series introduces real-time gait analysis to warn of potential falls appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c21"
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "category": "ai",
+      "prescore": 40.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 10.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 600,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "llm",
+          "agent"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "published": "2026-12-21T19:52:37+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 600,
+            "hn_comments": 231
+          }
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "MagSafe Monday: Anker’s foldable MagGo charger charges everything with a single cable",
+      "category": "phone",
+      "prescore": 39.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "foldable",
+          "airpods"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "MagSafe Monday: Anker’s foldable MagGo charger charges everything with a single cable",
+          "url": "https://9to5mac.com/2026/12/21/anker-maggo-foldable-charger-one-plug-three-devices/",
+          "published": "2026-12-21T19:35:00+00:00",
+          "summary": "Prepping for Q1 work travel means packing chargers for your iPhone, Apple Watch, and AirPods, and that usually means three cables and at least two wall plugs. The Anker MagGo 3-in-1 foldable charger replaces all of it with one plug, one cable, and a charger that folds down to about the size of a baseball, which is perfect for a travel bag. more…",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Anker MagStand air-cooled wireless charger launches with a fan, retractable cable and screen",
+          "url": "https://www.gizmochina.com/2026/12/20/anker-magstand-air-cooled-wireless-charger-launches-with-a-fan-retractable-cable-and-screen/",
+          "published": "2026-12-20T16:27:02+00:00",
+          "summary": "Anker has found another use for the screens appearing on its newer chargers. Its new MagStand Air-Cooled Wireless Charger combines a 25W magnetic wireless charging stand, a retractable USB-C cable and an extra USB-C port in one desktop accessory. It also has a built-in cooling fan to help manage heat while charging a phone. The […] The post Anker MagStand air-cooled wireless charger launches with ",
+          "signal": {}
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "Honor shows off the X90 Pro Max’s colors while a live image leaks - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 39.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi",
+          "huawei",
+          "honor"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Honor’s X90 Pro Max Could Land Just Six Months After Its Predecessor With 2,500mAh More Battery",
+          "url": "https://memeburn.com/honor-x90-pro-max-leak/",
+          "date": "2026-12-01T18:10:40+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Honor shows off the X90 Pro Max’s colors while a live image leaks - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1UyYjZXSkEyVDEwamloNlUzcXZHN3hYZkRGQVpDRXVoTHlUQm4yaTBqNC1RUFBHNkgxanpmZFZhWWVvS3hGbTJ4VVNMeVJ3UE02VV9DR0lURFdHTEI3TWdmVnQxWXpaYWp3MEJJa1JnaG55elFvdnBxTE1kWldKWGt6TzJrMG5NX2FFV1l0ZmJwc1lZQU9IcXc4TmFsUHNSQU5ZNlN0WdIBowFBVV95cUxQdGV5a2NJQ0xoRGxnaTIyeVQzYmY5WFlUUnZDcG9jNHNNeGc1SVY4S3FQakJVOWhZOEFKZWRLcEljSkktd2dlMDJRbGEwQWhUdW1FT2k1ZnVtWlRSaDctX1hqY3NXaEtIYU9kRnplMEJsS1BfQjRzeEdWLW0tY0swYWxzRmd0YTNpSjI5WE1qLXhQekpmbzg4MjZCUTYxS2pfVXZB?oc=5",
+          "published": "2026-12-21T15:01:02+00:00",
+          "summary": "Honor shows off the X90 Pro Max’s colors while a live image leaks - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXVhbTVxNVMxTHozaTdiekZOYk9zWVEzdFAwQXU4bHZOOGU2WUJYMmVGYVJzODlJbTVqamM1Y0FIblBZNXBhUGpmeGllcFREVF9yZXJrUlNqUUVSZ2tvNnZZZWc4LVV4WlJXRlEtWGhLeFY3ZzUtNTJPZ2luUUNkVlJtN0tqdk03aVZ5ME5RQVhoaWx0VXNDdjhkOGlocWFQSDlRTGJB0gGiAUFVX3lxTE1xbzU0VHhxaGFDMmgweHRjTHcyMWdoanFlSmhydkRyMlZuYWtoZ3ZrV1kwQm9jVjBPdkEyWEwxSWF0YXNHcFBPdlp3QkQyS013WTJKQ1A3RWZhZWJ6LURyV3JidXlQWmVSSUhrQ0t5VmhMR3YwWi1RWUJjVXhpV1pac1hOTUM1aFlkWEQ4T0pod3czU3IwUVV2bWdqMENQcHVkUQ?oc=5",
+          "published": "2026-12-21T19:12:02+00:00",
+          "summary": "Xiaomi 18 Pro and Xiaomi 18 Pro Max are now available in the UK - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Honor Magic9 Pro Max - User opinions and reviews - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ckc3anpnZ19acVJ4X2NMdWFzYkVGTU5idVhDSVdGaEdDYTNZdFhUaE9GTG9xN29NUUpXbnluSVJBSWp0TkNHQUlJQUxWTDRscFJqY253Nk84TldVdklsVkxqTjU4RGhncUU0NkpNMEFUTGp2?oc=5",
+          "published": "2026-12-21T06:42:58+00:00",
+          "summary": "Honor Magic9 Pro Max - User opinions and reviews GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "HONOR Magic9 Pro Max UAE Pre-Orders Include a Teleconverter - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdld0MXNBYW9lZDRRcHJ4RUVsemM2bXZ5b1dHWlZoSUg2eWQ2TUtGMFJCTUpmSmttUzhFSFlvdW04NGcwd0duQ2NjMmt6UmhTdVUzcWtkaW9FelhIZ1JlYnJNTW9BNkV3UWkyY2VVQ3l3WFhDeXJLcE9mYjlWcmJlZXJqTjVsa0MwNGRkcG1ub2xhMVhVZ2htRlcwV0NPMVA4b2lCcGpn?oc=5",
+          "published": "2026-12-21T06:10:34+00:00",
+          "summary": "HONOR Magic9 Pro Max UAE Pre-Orders Include a Teleconverter PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Renault Duster Goes on Sale in the UAE Below Kicks and Seltos Prices - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0haMjNEUFRTN3dKS09zdmNCZ0pndFI3QXhZbWhwa3k1VnMxZHctbmh3TUcxTGl4WWRlSFpQZUNFeW1lQW9rMnY2VllaYWoxTng1S2ZkdHRTQkxSd0JQM0RZMURHLTExaG9xWmhnVzdGSGtNcTQxTDJsYmpWTVhUVjhNVXRqVW9fQWJVRHRZT25pSy1tS3N2OVVBeS1NV3hhTFZXdHVzUlVVREVU?oc=5",
+          "published": "2026-12-21T11:15:13+00:00",
+          "summary": "Renault Duster Goes on Sale in the UAE Below Kicks and Seltos Prices PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Huawei Pura X Max Buyers in the UAE Get Coverage for Both Screens - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0l4d2NQNzBXUHlWRWJaUHBGNC1OTXlLRHFzM196NEd2a2drbUR3eDlzU1pTaG9yYzBrRk9hVTJWcUFMU090QktwOTVNVDduTVVsMVpzTGM2cU5KN1V3QWZHOFdQMlFkV0t1cDkzTF9uWG82b1dZRlh1RkRQTGZMWF91VzJmNFJucXZic0hlZHZfTC1jdHJ1Zl9CSDJ1NmhsMHZDVGItWG9wN1dkTXc?oc=5",
+          "published": "2026-12-21T06:05:15+00:00",
+          "summary": "Huawei Pura X Max Buyers in the UAE Get Coverage for Both Screens PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "UAE Clears Fuze Finance to Handle Merchant Payments and Domestic Transfers - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVS16ckJtYmhSSlR4eDhna0drWkRWS2EyUmt5SWtPU0YxZ2lDNVZSWWR6Mll6QnQyOUhRaGM0WUVOMVVGY19BbjNiQ0VVbmllT09VLTRuRnNFLUxHa3h4SXpjY3VtanRXVVB5d3NpUHZDd3hHMGVQYjlvX1lLZ1hGUEtPWF9hOXF2eVJxdHU0bWo3dkJyaUd6c3dUbDA3VXY2R2Nzbk9fZGVYaTNyeGMwa203SDZmQXJMWDB5OTVNaVJ2Y04yTFE?oc=5",
+          "published": "2026-12-21T06:07:04+00:00",
+          "summary": "UAE Clears Fuze Finance to Handle Merchant Payments and Domestic Transfers PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Etisalat UAE Adds Phone Assistants for Fiber Plans, Roaming, and Deals - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFpVN2Z4ZzRVVy1Bd3FYa2NfZWg0eUVENVJsM1VhdlBzWG5jZnNOX2lUN3dQMEI1VDJ6Vk5weldWR09mWVR0aTJJWVh6NnRTRnF0TzdYMTlqbVd0dXh1TUhhV0lmMjJhbFNVM3NIZFc5RVRGUVh2NTA0X2JQOFFvY2lNYlRuSTh1aUdHd1JWRGtCV0VZUnJ4eHc4YVg4WjY0eV9YaGNKV1Q?oc=5",
+          "published": "2026-12-21T11:18:16+00:00",
+          "summary": "Etisalat UAE Adds Phone Assistants for Fiber Plans, Roaming, and Deals PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c24",
+      "informational_keywords": {
+        "how_to": [
+          "honor how to pronounce",
+          "honor how to say",
+          "honor how to screenshot",
+          "honor how to restart",
+          "honor how to power off",
+          "honor how to check battery health"
+        ],
+        "what_is": [
+          "what is honor society",
+          "what is honorlock",
+          "what is honors college",
+          "what is honor roll",
+          "what is honor duel rocket league"
+        ]
+      }
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "category": "phone",
+      "prescore": 39.3,
+      "score_breakdown": {
+        "source_diversity": 40,
+        "search_demand": 0,
+        "community_buzz": 7.2,
+        "crypto_trending": 0,
+        "freshness": 12.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": -30,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 435,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "android",
+          "ios"
+        ],
+        "ai": [
+          "ai",
+          "agents"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [
+        {
+          "title": "Google’s apksim Opens Android Apps on a Mac in a Second. It’s Built for Developers, Not Your App Library",
+          "url": "https://memeburn.com/apksim-android-apps-mac/",
+          "date": "2026-12-19T12:10:33+00:00"
+        }
+      ],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 4,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Google Antigravity on Android and iOS",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "published": "2026-12-21T17:48:14+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 435,
+            "hn_comments": 148
+          }
+        },
+        {
+          "source": "Techmeme",
+          "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+          "url": "https://www.techmeme.com/261221/p47#a261221p47",
+          "published": "2026-12-21T23:55:01+00:00",
+          "summary": "Ana Maria Constantin / The Next Web : Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland — Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or Switzerland. Free users can now run its agents in the cloud.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google rolls out Antigravity mobile app for Android and iOS",
+          "url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/",
+          "published": "2026-12-21T18:50:46+00:00",
+          "summary": "Google’s Antigravity app in no longer exclusive to Googlebooks.",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "Google confirms an Antigravity mobile app is coming very soon (Update: App out now)",
+          "url": "https://www.androidauthority.com/google-antigravity-mobile-app-confirmed-3748654/",
+          "published": "2026-12-21T10:56:28+00:00",
+          "summary": "Vibe coding is about to become a pocket-sized affair.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Google releases Antigravity app on Android and iPhone",
+          "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+          "published": "2026-12-21T16:53:06+00:00",
+          "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c25"
+    },
+    {
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "category": "crypto",
+      "prescore": 39.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.4
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "eth"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+          "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+          "published": "2026-12-21T16:45:59+00:00",
+          "summary": "",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+          "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-21T18:26:41+00:00",
+          "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+          "signal": {}
+        }
+      ],
+      "id": "c26",
+      "informational_keywords": {
+        "how_to": [
+          "eth how to print",
+          "eth how to apply",
+          "eth how to mine",
+          "ethernet how to connect",
+          "ethereum how to buy",
+          "ethereum how to pronounce"
+        ],
+        "what_is": [
+          "what is ethnicity",
+          "what is ethos",
+          "what is ethanol",
+          "what is ether",
+          "what is ethos pathos and logos",
+          "what is ethernet"
+        ]
+      }
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "category": "tech",
+      "prescore": 39.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 11.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "ios"
+        ],
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "apple",
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "published": "2026-12-21T17:42:29+00:00",
+          "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+          "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
+          "published": "2026-12-21T18:03:05+00:00",
+          "summary": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages. That’s nearly four times as many as Apple’s app supports. When it comes to privacy, however, Apple has an advantage. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
+          "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
+          "published": "2026-12-21T14:30:13+00:00",
+          "summary": "Apple Photos last got a big redesign in iOS 18, and it proved controversial. Now leaker pdfu has found evidence in iOS 27 code of another big design change in the works for the Photos app. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c27",
+      "informational_keywords": {
+        "how_to": [
+          "google translate how to pronounce",
+          "google translate how to use",
+          "google translate how to change voice to male",
+          "google translate how to change voice",
+          "google translate how to say",
+          "google translate how to download language"
+        ],
+        "what_is": [
+          "what is google translate app",
+          "what is google translate used for",
+          "what is google translate in spanish",
+          "what is google translate practice",
+          "what is google translate and how does it work"
+        ]
+      }
+    },
+    {
+      "title": "Bought one of these iPhones? You have until today to claim a share of Apple’s $250 million settlement",
+      "category": "phone",
+      "prescore": 38.7,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-19",
+          "title": "Apple's $250 million Siri AI settlement: how to claim before the deadline"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Bought one of these iPhones? You have until today to claim a share of Apple’s $250 million settlement",
+          "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+          "published": "2026-12-20T21:40:12+00:00",
+          "summary": "Today, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment. more…",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Monday is the last day you can claim your share of Apple's $250 million Siri AI settlement in US",
+          "url": "https://www.phonearena.com/news/monday-is-the-last-day-to-submit-your-claim-for-a-share-of-apples-250-million-siri-ai-settlement_id185690",
+          "published": "2026-12-21T06:25:22+00:00",
+          "summary": "If your iPhone purchase is eligible, you have until the end of today to file for your share of Apple's $250 Million settlement.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1lYQUJTRTNEdFBSM3dkWk52aExhYWlvQTFEeEpibGhINlhQLTlJV2xsTTloZDRNNzVxZ3NTcnk1MERJV3BERTJFMjR2bnJFcjd2Qml5TXNBNFRRMmRxN3pIZGZDdEdHODNtWl96ZnlmcnMyUXdwSHdFVXhzb3BFZnc4QlI0ekxWYndmeGlHcjZuRXdIdXcyVVlDNWFkN0VxTmc?oc=5",
+          "published": "2026-12-22T03:14:12+00:00",
+          "summary": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How - PCMag UK",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWm9NTnFIT053VjEtRHdsZk9TUkgwMjVoZE1PQWFjTVhYYWd0TFJSZ3pScXBsLUVscW5HZ215ZXFPZ1NsY1FGbF9LU1RkWVFvbzFQUTItc1BiVTRiNUxEdGxTYlk4V2h2b0tTM0xJT1VIbG1ydWZNalZxajVab2lPVlF3VDBhQWppZTg1dDBUc0FpNmZQOURZYWVVRFlBb3lQOGlTY0ctUEExOFVUU3FXUHFRWkxMdw?oc=5",
+          "published": "2026-12-21T13:49:40+00:00",
+          "summary": "Last Day to Claim Your Part of Apple's $250 Million Siri AI Settlement. Here's How PCMag UK",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Expert warns fake Meta Muse apps on Apple App store are stealing Facebook accounts",
+      "category": "tech",
+      "prescore": 38.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "tech": [
+          "apple",
+          "meta",
+          "instagram"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Expert warns fake Meta Muse apps on Apple App store are stealing Facebook accounts",
+          "url": "https://www.techradar.com/pro/security/expert-warns-fake-meta-muse-apps-on-apple-app-store-are-stealing-facebook-accounts",
+          "published": "2026-12-21T17:10:00+00:00",
+          "summary": "Want Meta Muse on your iPhone? Be careful what you're downloading - even paid ads are promoting malware.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Loving Meta Muse? Your Chats May Soon Influence Instagram, Facebook Ads - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW5fRmh1WGJ3aE5iZk5RazhycVIxV2tYUU1SOENld0lQQXh6M2NvNlFBTlNlaUcwRHJ6b1JGZUhfaGJ5WDBvelA4WXhrcnFTQUFzeGdvU0tucW01YjBqVVpTdUxOOEZhZ0ZlZ05EbEZLckZSNTQtUmZLY2d2a250Z3pkV2I1SGtSVEF1MHRwMzRsWC1CMEE5MVBzLXE?oc=5",
+          "published": "2026-12-21T12:46:04+00:00",
+          "summary": "Loving Meta Muse? Your Chats May Soon Influence Instagram, Facebook Ads PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Loving Meta Muse? Your Chats May Soon Influence Instagram, Facebook Ads - PCMag UK",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGxUNHBqelVhU2FMOEtHXzBoOHlQYk44LVVzLWEtUXdlTDJCQmVjU3B4T0YxcGlDb1NBdnpxTHFyMTIxT0labG1Ma3ZNdHVjVEdHZmxuUURIR3JVWXpTMlByWEUtNHRfS1pjR3JTcS1pRVp5dnJoU0tFS21BUExWMlMzRjJzVFNDN0ExMl95YnNnSHJfVGNodkJuZ0EyYXVwTGc?oc=5",
+          "published": "2026-12-21T12:44:10+00:00",
+          "summary": "Loving Meta Muse? Your Chats May Soon Influence Instagram, Facebook Ads PCMag UK",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "category": "ai",
+      "prescore": 38.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 5.3,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 316,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic",
+          "deepseek"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "published": "2026-12-22T02:18:16+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 316,
+            "hn_comments": 132
+          }
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "YouTube TV warns that multiview support is ending on some devices after January 2027",
+      "category": "tech",
+      "prescore": 38.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "youtube"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "YouTube TV warns that multiview support is ending on some devices after January 2027",
+          "url": "https://www.androidauthority.com/youtube-tv-multiview-support-ending-2027-3748689/",
+          "published": "2026-12-21T13:28:15+00:00",
+          "summary": "Watching four channels at once could soon cost you new hardware.",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "YouTube TV Is Dropping Multiview Support on Some Devices - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGMyNHdCX202TWdtS0p2N1VBRDdaWkNvT3hLS2VZY3kyanpod19sYURzb2hlQ1pEclJfYU1Ba2diWm52blgyT0xHNHJFQU8zdHNURmJMc2w5WFRZeEw4SUdoMTNxS002Yl84djJQOU9jX0I3UHVaZ0ZLZ2NCczBEX3JLWlA5dnF1MEx3?oc=5",
+          "published": "2026-12-21T16:30:46+00:00",
+          "summary": "YouTube TV Is Dropping Multiview Support on Some Devices PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Some T-Mobile users can’t activate Netflix, Hulu, and other T-Mix perks (Updated)",
+      "category": "tech",
+      "prescore": 38.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.1
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "netflix"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Some T-Mobile users can’t activate Netflix, Hulu, and other T-Mix perks (Updated)",
+          "url": "https://www.androidauthority.com/t-mobile-t-mix-perk-activation-issues-3748758/",
+          "published": "2026-12-21T15:44:18+00:00",
+          "summary": "T-Mobile is reportedly aware of the issue.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "T-Mobile customers stuck in a loop after a problem with postpaid plans",
+          "url": "https://www.phonearena.com/news/t-mobile-t-mix-perks-redemption_id185706",
+          "published": "2026-12-21T15:04:13+00:00",
+          "summary": "Some customers on T-Mix are unable to redeem perks.",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "Bose QuietComfort Ultra Headphones (2nd Gen) drop to $339 in White Smoke",
+      "category": "tech",
+      "prescore": 37.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Bose QuietComfort Ultra Headphones (2nd Gen) drop to $339 in White Smoke",
+          "url": "https://www.androidauthority.com/bose-quietcomfort-ultra-headphones-2nd-gen-white-smoke-deal-3748752/",
+          "published": "2026-12-21T14:26:58+00:00",
+          "summary": "Take $110 off the Bose QuietComfort Ultra Headphones (2nd Gen) in White Smoke on Amazon.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Bose QuietComfort Ultra (2nd Gen) get a sweet discount, making them an awesome Christmas gift",
+          "url": "https://www.phonearena.com/news/bose-quietcomfort-ultra-2nd-gen-amazon-deal-awesome-christmas-gift_id185664",
+          "published": "2026-12-20T14:22:33+00:00",
+          "summary": "They rank among the best headphones on the market, so you definitely don’t want to miss out!",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "category": "ai",
+      "prescore": 37.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 3.3,
+        "crypto_trending": 0,
+        "freshness": 13.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 198,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Sitting Congress members have ties to Anthropic",
+          "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+          "published": "2026-12-22T03:33:41+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 198,
+            "hn_comments": 47
+          }
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
+      "category": "ai",
+      "prescore": 35.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work (Financial Times)",
+          "url": "https://www.techmeme.com/261222/p1#a261222p1",
+          "published": "2026-12-22T05:45:00+00:00",
+          "summary": "Financial Times : Sources: Anthropic expects meaningful RSI as early as mid-2027, when RSI could technically produce models capable of doing the most economically valuable work — Please use the sharing tools found via the share button at the top or side of articles. Copying articles to share with others …",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "Apple Container (2025)",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.9,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 175,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.1
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Apple Container (2025)",
+          "url": "https://github.com/apple/container",
+          "published": "2026-12-21T23:42:42+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 175,
+            "hn_comments": 32
+          }
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 20.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor",
+          "snapdragon"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVJuaDZoeWpQeGIwYk04ZFRpVHhFdks5UlY4cVRoOWptR180LTVCcGt2ZUNaT2tNS1hWMThZX1kwMTE0MUtWajFRekp5R1B0eHpTVUJ2NDktSEE4NVVBSm91NzJZWDNHWENGeGZwanJoaUtWTEJmNmNGV2VLUXgtV2FpMnB3Q0VwckZlazhoeHMtMVB1RVlfdVZCNUExNzBybXZYMHdlMk9iaHE5ZTF5SF9SQ1R0WmlOZ0xJZ3dR0gG6AUFVX3lxTFBHd1pER2VzMGdaakJHMFNVekxfeUpFSDVUazdtVTVubWNLaS04MTYzQzRnZjRxVFZCRDg3MmZ5LUZMWW81am1tdC1RNmp2OEN4X21rX1cyenhPYi00TVhOQWZqVmpqMVRBbTU0Q1JOVENaZXlsa19Vdi00T1JjMjRHS0YyQ3dTMm1kTWNLcFcxQmUyQ29COFp6TFRvRkVSQ3REdEl6Z2dkdUQ3bXQxTTk4VWE4bHhPVkJqQQ?oc=5",
+          "published": "2026-12-21T09:41:02+00:00",
+          "summary": "Honor Play11m goes official with a Snapdragon 4 Gen 4 chipset and 7,500mAh battery - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip",
+          "url": "https://www.gizmochina.com/2026/12/20/honor-play-11m-launched-with-a-7500mah-battery-snapdragon-4-gen-4-chip/",
+          "published": "2026-12-20T17:20:35+00:00",
+          "summary": "The Play11m is powered by Qualcomm’s Snapdragon 4 Gen 4, an octa-core chip with cores clocked up to 2.3 GHz and an Adreno 613 GPU. The post Honor Play 11m launched with a 7,500mAh battery, Snapdragon 4 Gen 4 chip appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches",
+      "category": "phone",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 20.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches",
+          "url": "https://www.androidauthority.com/japan-iphone-notifications-third-party-smartwatches-3748607/",
+          "published": "2026-12-21T09:28:33+00:00",
+          "summary": "These changes could arrive sometime in 2027, but may be limited to Japan.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+          "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+          "published": "2026-12-20T17:44:44+00:00",
+          "summary": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "category": "crypto",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.3
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "ethereum",
+          "eth"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+          "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+          "published": "2026-12-22T05:28:05+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c39",
+      "informational_keywords": {
+        "how_to": [
+          "ethereum how to buy",
+          "ethereum how to say",
+          "ethereum how to buy in india",
+          "ethereum how to earn",
+          "ethereum how to use",
+          "ethereum how to cash out"
+        ],
+        "what_is": [
+          "what is ethereum in trading",
+          "what is ethereum used for",
+          "what is ethereum at today",
+          "what is ethereum price",
+          "what is ethereum trading at today"
+        ]
+      }
+    },
+    {
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "category": "crypto",
+      "prescore": 34.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.4
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+          "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+          "published": "2026-12-22T05:21:53+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c40",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to make money",
+          "bitcoin how to cash out",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at right now",
+          "what is bitcoin mining",
+          "what is bitcoin worth today",
+          "what is bitcoin and how does it work",
+          "what is bitcoin trading at today"
+        ]
+      }
+    },
+    {
+      "title": "Google is rolling out ‘Transitive Pairing’ to Android to make airplane entertainment less annoying",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Google is rolling out ‘Transitive Pairing’ to Android to make airplane entertainment less annoying",
+          "url": "https://www.androidauthority.com/google-transitive-pairing-android-3748957/",
+          "published": "2026-12-22T05:05:46+00:00",
+          "summary": "It looks like Google wants to make pairing wireless headphones with airplane screens easier.",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "category": "ai",
+      "prescore": 34.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.4,
+        "crypto_trending": 0,
+        "freshness": 13.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 22,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+          "url": "https://github.com/day50-dev/unrefuse",
+          "published": "2026-12-22T03:39:25+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 22,
+            "hn_comments": 0
+          }
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
+      "category": "phone",
+      "prescore": 34.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
+          "url": "https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/",
+          "published": "2026-12-22T04:10:18+00:00",
+          "summary": "Dead zones might soon be dead for good.",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
+      "category": "phone",
+      "prescore": 34.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android",
+          "smartphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
+          "url": "https://www.gizmochina.com/2026/12/22/violet-phone-launches-for-99-with-violetos-not-android-or-linux/",
+          "published": "2026-12-22T04:17:22+00:00",
+          "summary": "A $99 smartphone that can’t make phone calls or send text messages sounds like a strange product, but that’s not really what Immortal Protocols is selling. The US-based organization has launched the Violet Phone, a device built for experimenting with an entirely different kind of mobile operating system. It runs VioletOS, which is built on […] The post Violet Phone launches for $99 with VioletOS, ",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Philips Launches New Budget Phone With Android 17 Go and a Massive 5,000mAh Battery",
+          "url": "https://www.gizmochina.com/2026/12/21/philips-a18-4g-smartphone-specifications/",
+          "published": "2026-12-21T09:56:14+00:00",
+          "summary": "Philips has quietly introduced a new entry-level smartphone in the Philippines. Called the Philips A18 4G, the device brings a 5,000mAh battery, Android 17 Go and expandable storage, although its hardware remains fairly basic by 2026 standards. It is designed for users looking for a basic smartphone for everyday activities rather than high-end performance. Philips […] The post Philips Launches New",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+      "category": "ai",
+      "prescore": 34.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg)",
+          "url": "https://www.techmeme.com/261221/p51#a261221p51",
+          "published": "2026-12-22T04:00:14+00:00",
+          "summary": "Debby Wu / Bloomberg : Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing — China's Moonshot AI and Tencent Holdings Ltd. unveiled AI models that put emphasis on cost efficiency at a time that Washington …",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
+      "category": "phone",
+      "prescore": 34.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Samsung announces Exynos 2700: Here’s what the chip expected in the Galaxy S27 brings",
+          "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/",
+          "published": "2026-12-22T04:03:52+00:00",
+          "summary": "Samsung's latest flagship processor has a new plan to tackle the heat.",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "category": "phone",
+      "prescore": 33.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+          "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-22T03:36:21+00:00",
+          "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Lenovo’s Foldable PC Looks Like a Galaxy Z Fold, But Runs Windows 11",
+      "category": "phone",
+      "prescore": 33.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy",
+          "foldable"
+        ],
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Lenovo’s Foldable PC Looks Like a Galaxy Z Fold, But Runs Windows 11",
+          "url": "https://www.gizmochina.com/2026/12/22/lenovo-yoga-foldable-concept-is-a-foldable-windows-pc-that-weighs-under-449-grams/",
+          "published": "2026-12-22T03:03:38+00:00",
+          "summary": "Lenovo’s next foldable PC could weigh less than some tablets while giving you an 11.6-inch Windows 11 display. Publication Windows Latest shared the new Lenovo Yoga Foldable Concept via its renders and marketing materials, confirming not just the design, but the specs too. The device has a near-square design and opens like a book, much […] The post Lenovo’s Foldable PC Looks Like a Galaxy Z Fold, ",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "category": "tech",
+      "prescore": 33.3,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "airpods"
+        ],
+        "tech": [
+          "apple",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-19",
+          "title": "Last-minute Christmas tech deals that will still arrive in time: Apple and Samsung picks worth buying"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "The AirPods Max 2 are still down to their lowest price",
+          "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+          "published": "2026-12-21T15:42:24+00:00",
+          "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling […]",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Deals: M5 Pro MacBook Pro $500 off, MacBook Air $999, MacBook Neo $629, more",
+          "url": "https://9to5mac.com/2026/12/21/deals-m5-pro-macbook-pro-air-neo-airpods/",
+          "published": "2026-12-21T16:27:42+00:00",
+          "summary": "While you can still land AirPods Pro 3 at the brilliant $100 off and there are even some AirPods Max 2 models at $150 off , today we are focused on some deep Apple deals still shipping in time for Christmas Day. Amazon has the most affordable M5 MacBook Air at $300 off (matching Black Friday and some additional colors are live again), as well as the lowest price ever for any PROLED XDR MacBook Pro",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Amazon amazingly knocks Apple's AirPods Max 2 back down to their lowest price, but not for long",
+          "url": "https://www.phonearena.com/news/apple-airpods-max-2-amazon-new-holiday-deal-lowest-ever-price-again-not-for-long_id185711",
+          "published": "2026-12-21T16:04:37+00:00",
+          "summary": "If you hurry, you can get the second-gen AirPods Max 2 at a presumably unbeatable discount in time for... New Year's Eve.",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+      "category": "tech",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+          "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+          "published": "2026-12-22T02:11:05+00:00",
+          "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "A retailer is keeping down the cost of gaming PCs by using refurbished RAM",
+      "category": "tech",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "A retailer is keeping down the cost of gaming PCs by using refurbished RAM",
+          "url": "https://www.techradar.com/computing/memory/as-ram-prices-continue-to-exact-a-heavy-toll-one-retailer-is-using-a-new-tactic-for-its-gaming-pcs-refurbished-memory-sticks",
+          "published": "2026-12-22T02:00:00+00:00",
+          "summary": "Gaming PCs are now being sold with refurbished RAM sticks to keep the price down.",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "category": "ai",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 5.9,
+        "crypto_trending": 0,
+        "freshness": 7.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 354,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "gpt"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics/",
+          "published": "2026-12-21T13:56:21+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 354,
+            "hn_comments": 163
+          }
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "category": "ai",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 5.0,
+        "crypto_trending": 0,
+        "freshness": 8.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 298,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "agent"
+        ],
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "published": "2026-12-21T15:50:02+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 298,
+            "hn_comments": 88
+          }
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+      "category": "tech",
+      "prescore": 32.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.2
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+          "url": "https://www.techmeme.com/261221/p48#a261221p48",
+          "published": "2026-12-22T01:35:12+00:00",
+          "summary": "Hewa : An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months — A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a U.S. news outlet.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch",
+      "category": "ai",
+      "prescore": 32.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch",
+          "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch",
+          "published": "2026-12-22T01:20:00+00:00",
+          "summary": "SK Hynix is developing HBM memory with built-in computing capabilities to reduce GPU workloads, electricity consumption, and heat during AI processing.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "China's Hygon turns to diamond to cool its 3,000W answer to Nvidia's B300 — but its own numbers show how wide the gap still is",
+          "url": "https://www.techradar.com/pro/chinas-hygon-turns-to-diamond-to-cool-its-3-000w-answer-to-nvidias-b300-but-its-own-numbers-show-how-wide-the-gap-still-is",
+          "published": "2026-12-21T22:05:00+00:00",
+          "summary": "China's new AI chip draws nearly three times the power and uses diamond to spread the heat generated. However, it still delivers only a fraction of the Nvidia B300's AI compute performance.",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "category": "ai",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.1,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 69,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "url": "https://iacr.org/policy/ai_statement.html",
+          "published": "2026-12-21T22:56:11+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 69,
+            "hn_comments": 15
+          }
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "This open-source smart ring is inspired by the Oura Ring 4 - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "This open-source smart ring is inspired by the Oura Ring 4 - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3R6Q2pheXF2LXFpOHJ1XzRwMnVydzJtT2RCdXZ4RnBMcXNZeC1XLVliUkF4TFhYcXFBQXFCeVJjZDg1aGpPcFRJNWYtQ3hmdGF4U2RFRWtzeXQzTlhPRHF3aWdmX3VDRGxHdUg4bEJMaGFqNklTQmhpVHFKcU56ZEpSVTI1cmRobnpQZ2swWm01WnBGXzVLWnVkUklCQdIBmgFBVV95cUxOM0gyblUyVWdaUWpLdFJsZ1dXaUFEZUNrMmQ1N0I4OE82MVFhYm5mNFYyb1JTWDlaTkFYa2tEVEUxNDV2SXh3TEx1dUFMUGZqSnl4T1NCeHA0MEJzaGpPTTZXRE5hOVpXaEVLSzFRX2JlM25wakhhSzI4aFlMa0FJRlVuUmtOSldic2tnRVJwZWxjQVhBQXZDQk5B?oc=5",
+          "published": "2026-12-22T01:01:02+00:00",
+          "summary": "This open-source smart ring is inspired by the Oura Ring 4 - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "Improve your Apple TV 4K experience by doing these simple things",
+      "category": "tech",
+      "prescore": 32.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Improve your Apple TV 4K experience by doing these simple things",
+          "url": "https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things/",
+          "published": "2026-12-22T00:30:00+00:00",
+          "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Casio launches affordable WS-1900H digital watches with diver-inspired design & 10-year battery life",
+      "category": "phone",
+      "prescore": 32.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Casio launches affordable WS-1900H digital watches with diver-inspired design & 10-year battery life",
+          "url": "https://www.gizmochina.com/2026/12/22/casio-ws-1900h-watches-launched-in-the-uk-specs-price/",
+          "published": "2026-12-22T00:32:28+00:00",
+          "summary": "Casio has quietly added a new series of affordable digital watches to its lineup. The new WS-1900H series is now available in the UK for £45, while the watches are listed as available soon on the Casio UK website. The lineup includes three models: the WS-1900H-1AV, WS-1900H-2AV, and WS-1900H-3AV. All three share the same specs, […] The post Casio launches affordable WS-1900H digital watches with d",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Edifier launches WH950NB Pro headphones with dual drivers, 8-mic ANC & 110h battery life",
+          "url": "https://www.gizmochina.com/2026/12/21/edifier-wh950nb-pro-headphones-launched-specs-price/",
+          "published": "2026-12-21T20:52:44+00:00",
+          "summary": "Edifier has launched its latest wireless over-ear headphones, the WH950NB Pro, in Japan. The headphones are priced at 28,980 yen ($179) and come with a dual-driver setup, adaptive active noise cancellation (ANC), and up to 110 hours of battery life. Edifier WH950NB Pro Specifications The Edifier WH950NB Pro features a dual-driver acoustic system consisting of […] The post Edifier launches WH950NB ",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Philips launches new 27-inch QHD 120Hz monitor with 90W USB-C charging and dual speakers",
+          "url": "https://www.gizmochina.com/2026/12/20/philips-27b2u3600-monitor-launched-specs-price/",
+          "published": "2026-12-20T22:58:21+00:00",
+          "summary": "Philips has launched a new 27-inch commercial monitor, the 27B2U3600, in China. The monitor is priced at 1,799 yuan ($268) and is listed on JD.com. It features a QHD display, a 120Hz refresh rate, and 90W USB-C charging. Philips 27B2U3600 Specifications The Philips 27B2U3600 features a 27-inch IPS panel with a resolution of 2560 x […] The post Philips launches new 27-inch QHD 120Hz monitor with 90",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "category": "ai",
+      "prescore": 32.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 2.5,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 150,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+          "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+          "published": "2026-12-21T19:10:16+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 150,
+            "hn_comments": 91
+          }
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}

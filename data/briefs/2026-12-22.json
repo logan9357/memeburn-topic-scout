@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-22",
+  "language": "en",
+  "summary": "Claude 5.6 leads overnight, with practical phone stories behind it (random Galaxy audio, carrier satellite plans). Phone news is thin, so 8 picks with 5 on phone. Comparisons remain paused. Reddit crawl failed (403). The editorial profile dates from Nov 13 and is over 30 days old.",
+  "topics": [
+    {
+      "candidate_ids": [
+        "c01",
+        "c07"
+      ],
+      "working_title": "Claude Opus 5.6 and Sonnet 5.6: what is new, what free users get and what gets blocked",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "6 sources and 1,092 Hacker News points on the launch post (Dec 21). No matching recent Memeburn story.",
+      "angle": "Test Sonnet 5.6 on the free plan, including 3D Builds if it is available there, and explain that some blocked requests are rerouted to older models.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "Claude Sonnet 5.6 is now the free default: what is new and how to try it",
+        "Claude Opus 5.6 and Sonnet 5.6: prices, 3D Builds and new safety blocks"
+      ],
+      "seo_keywords": [
+        "claude sonnet 5.6",
+        "claude opus 5.6",
+        "claude opus 5.6 price",
+        "claude 3d builds"
+      ],
+      "sources": [
+        {
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can be exported to standalone CAD software (Russell Brandom/TechCrunch)",
+          "url": "https://www.techmeme.com/261221/p38#a261221p38"
+        },
+        {
+          "title": "Anthropic says it delayed Opus 5.6 to strengthen biology safeguards; it will reroute some bio, cyber, cryptography, and LLM pretraining requests to older models (Radhika Rajkumar/ZDNET)",
+          "url": "https://www.techmeme.com/261221/p40#a261221p40"
+        }
+      ],
+      "notes_for_writer": "Anthropic lists API prices unchanged per million tokens: Opus 5.6 4 in / 20 out, Sonnet 5.6 2 in / 10 out (USD). Check which plans get 3D Builds before saying free users do. The announcement names different fallback models for biology blocks in different places, so verify. Counts toward the weekly AI News cap.",
+      "rank": 1
+    },
+    {
+      "candidate_ids": [
+        "c10"
+      ],
+      "working_title": "Some Samsung Galaxy phones are randomly playing music: what we know and what to try",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Android Authority and PhoneArena both report it; mostly Galaxy S26 Ultra owners, plus one Galaxy S23 Plus. No matching Memeburn story.",
+      "angle": "A practical checklist: restart (temporary relief only), check recent apps and notification history, and send error logs through Samsung Members, as Samsung has asked.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Galaxy phone playing random music? What to check and how to report it",
+        "Some Galaxy S26 Ultra owners hear music they never started"
+      ],
+      "seo_keywords": [
+        "samsung phone playing music randomly",
+        "galaxy s26 ultra random music",
+        "samsung random sound"
+      ],
+      "sources": [
+        {
+          "title": "Some Samsung Galaxy phones are randomly playing music, and users can\u2019t figure out why",
+          "url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/"
+        },
+        {
+          "title": "Some Samsung Galaxy phones are randomly playing music without an obvious source",
+          "url": "https://www.phonearena.com/news/some-samsung-galaxy-phones-randomly-play-music-without-a-source_id185715"
+        }
+      ],
+      "notes_for_writer": "No cause or permanent fix is confirmed. Do not call it malware or blame the One UI 9.5 beta: an S23 Plus, outside that beta, is also affected. Test on a Galaxy device if the team has one and check for a Samsung response before publishing.",
+      "rank": 2
+    },
+    {
+      "candidate_ids": [
+        "c43"
+      ],
+      "working_title": "AT&T, T-Mobile and Verizon pick AST SpaceMobile for satellite coverage: what phone owners get",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 74,
+      "why_now": "New carrier announcement affecting customers of all three major US carriers. Single outlet in the crawl; no matching Memeburn story.",
+      "angle": "Plain answers for US customers: no new phone expected, service expected in 2027, price not stated, and T-Mobile keeps its Starlink-based T-Satellite.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "AT&T, T-Mobile and Verizon plan satellite coverage for your current phone in 2027",
+        "What the carriers\u2019 AST SpaceMobile satellite deal means for dead zones"
+      ],
+      "seo_keywords": [
+        "att verizon t-mobile satellite",
+        "ast spacemobile carriers",
+        "satellite phone dead zones"
+      ],
+      "sources": [
+        {
+          "title": "AT&T, T-Mobile, and Verizon pick their first satellite partner to fight dead zones",
+          "url": "https://www.androidauthority.com/att-t-mobile-verizon-satellite-partner-3748960/"
+        }
+      ],
+      "notes_for_writer": "Definitive agreements are not signed yet; say so. The 2027 date depends on launches and approvals. Look for the official joint announcement and cross-check, since we have one source.",
+      "rank": 3
+    },
+    {
+      "candidate_ids": [
+        "c16"
+      ],
+      "working_title": "Coinbase ID verification data exposed at a vendor: how to protect yourself from phishing",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 73,
+      "why_now": "The Verge reports hackers accessed customer names, birth dates and government ID numbers held by a third-party verification provider. No matching Memeburn story.",
+      "angle": "A what-to-do-now guide: how to spot impersonation and targeted phishing that uses real ID details, and which account security settings to check.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Coinbase ID data exposed: how to spot the phishing that may follow",
+        "Coinbase vendor breach: what was exposed and what to do now"
+      ],
+      "seo_keywords": [
+        "coinbase data breach",
+        "coinbase phishing",
+        "au10tix breach coinbase"
+      ],
+      "sources": [
+        {
+          "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+          "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+        },
+        {
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "notes_for_writer": "The Verge page could not be fetched; facts here come from its feed summary. Verify against Coinbase\u2019s own statement, including when it happened and who is affected; no user count is confirmed. The Casa item is a separate breach, not part of this one. Counts toward the weekly Crypto News cap.",
+      "rank": 4
+    },
+    {
+      "candidate_ids": [
+        "c46"
+      ],
+      "working_title": "Samsung announces the Exynos 2700: will US Galaxy S27 models use it?",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Samsung has published the chip expected in the Galaxy S27 line. Single outlet in the crawl; no matching Memeburn story.",
+      "angle": "Answer the US question first: reports point to Snapdragon for US models. Then explain what Samsung claims for speed, efficiency and heat.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Exynos 2700 is official, but US Galaxy S27 phones are expected to use Snapdragon",
+        "Samsung Exynos 2700: claimed gains and which Galaxy S27 models may get it"
+      ],
+      "seo_keywords": [
+        "exynos 2700",
+        "galaxy s27 chip",
+        "galaxy s27 snapdragon or exynos"
+      ],
+      "sources": [
+        {
+          "title": "Samsung announces Exynos 2700: Here\u2019s what the chip expected in the Galaxy S27 brings",
+          "url": "https://www.androidauthority.com/samsung-exynos-2700-announced-3748958/"
+        }
+      ],
+      "notes_for_writer": "Samsung has not named any device. Regional split is from reports and trade listings, so label it. Performance figures are Samsung claims. Do not frame the headline or piece as a head-to-head. Link yesterday\u2019s Galaxy S27 storage pick if it was published.",
+      "rank": 5
+    },
+    {
+      "candidate_ids": [
+        "c41"
+      ],
+      "working_title": "Android may soon pair your headphones to airplane seat screens with a QR code",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Code in Google Play services v26.50 points to a feature called Transitive Pairing, timely for holiday travel. No matching Memeburn story.",
+      "angle": "Explain what you would need (Fast Pair headphones and a compatible seatback screen) and what travelers can actually do on flights today.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "Android could make airplane seat screens work with your own headphones",
+        "What is Android Transitive Pairing? A leaked feature for in-flight headphones"
+      ],
+      "seo_keywords": [
+        "android transitive pairing",
+        "bluetooth headphones airplane screen",
+        "fast pair airplane"
+      ],
+      "sources": [
+        {
+          "title": "Google is rolling out \u2018Transitive Pairing\u2019 to Android to make airplane entertainment less annoying",
+          "url": "https://www.androidauthority.com/google-transitive-pairing-android-3748957/"
+        }
+      ],
+      "notes_for_writer": "This is an APK teardown: the feature is off by default, may not ship, and no airline support is announced. Say so up top.",
+      "rank": 6
+    },
+    {
+      "candidate_ids": [
+        "c27"
+      ],
+      "working_title": "Proton Translate launches free with 75 languages and a no-retention privacy promise",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "TechCrunch and 9to5Mac cover the Dec 21 launch. Memeburn has no matching story.",
+      "angle": "Hands-on test: translate text, an image and a document, note any limits, and explain what Proton says it does and does not keep.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Proton Translate: a free private translator with 75 languages, tested",
+        "How to translate documents without your text being used to train AI"
+      ],
+      "seo_keywords": [
+        "proton translate",
+        "private translation app",
+        "google translate alternative"
+      ],
+      "sources": [
+        {
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+        },
+        {
+          "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+          "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/"
+        }
+      ],
+      "notes_for_writer": "Only say tested if you did. 9to5Mac notes Apple still has a privacy advantage; read why. No versus headline.",
+      "rank": 7
+    },
+    {
+      "candidate_ids": [
+        "c18"
+      ],
+      "working_title": "Nothing Phone (5a) Lite leak points to 4GB RAM and an HD+ screen",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "GSMArena and GizmoChina report a listing; autocomplete already shows the model name. No matching Memeburn story.",
+      "angle": "Set out what the listing claims and say who a 4GB, HD+ phone would suit, so readers know whether to wait.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Nothing Phone (5a) Lite leak: 6.67-inch 120Hz HD+ screen and 4GB RAM",
+        "Leaked Nothing Phone (5a) Lite specs show several downgrades"
+      ],
+      "seo_keywords": [
+        "nothing phone 5a lite",
+        "nothing phone 5a lite specs"
+      ],
+      "sources": [
+        {
+          "title": "Alleged Nothing Phone (5a) Lite listing reveals several downgrades including just 4GB RAM and HD+ display",
+          "url": "https://www.gizmochina.com/2026/12/21/alleged-nothing-phone-5a-lite-listing-reveals-several-downgrades-including-just-4gb-ram-and-hd-display/"
+        },
+        {
+          "title": "Nothing Phone (5a) Lite emerges in listing - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzFFRlBwcEJVYjA0TXdndTZGck42aFA3NUtRbGN4UUpiazZENnc5ajRYMUo1UFpwVFJjUm41MXZrcmZEY3JxUGpjZjdxT0VwWmxmZnVXbkJrb29hZHpYV0czekpzaGZxTzl4cnBrVXMwLXJFaUhMREtIZ2RNU1gyMEpmN0JLajTSAYMBQVVfeXFMTkdYYVJMOGJCUEVZR01EMnlDQjJjdFJWUzJQbEVBcDF4dHBIQk1xQ1dPbWo3M0h0S1hwT2JtemFPS0FFNHl6akcwdXpxcF9PVW01TldqMmJSanc2LW5RczlnQ3lpenBOQ1hfY1M1T1FSZlhOMVBCTkVsd0VpQW1Xb2JxV00?oc=5"
+        }
+      ],
+      "notes_for_writer": "Label it a leak. GizmoChina could not be fetched, so check the listing details at the source. No confirmed price or US availability.",
+      "rank": 8
+    }
+  ],
+  "watchlist": [
+    "FTC lawsuit against Roblox over child safety claims",
+    "Fake Meta Muse apps on the App Store stealing Facebook accounts",
+    "Chip export control package in Congress",
+    "House-passed ban on death-related prediction market bets",
+    "Redmi Note 18 Pro fall-risk warning feature: possible update to our Nov 27 Redmi Note 18 piece"
+  ]
+}

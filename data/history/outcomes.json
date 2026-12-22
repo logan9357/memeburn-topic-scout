@@ -1,105 +1,5 @@
 [
   {
-    "brief_date": "2026-12-07",
-    "rank": 1,
-    "working_title": "NSA pushes to restrict AI-powered cryptography research after Google, OpenAI, Anthropic freeze",
-    "category": "ai",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 88,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 2,
-    "working_title": "Bitcoin swings wildly as Saylor says lost coins should stay frozen, Strategy stock drops 20%",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 3,
-    "working_title": "Google Pixel Tag vs. Galaxy SmartTag: which tracker actually wins?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 80,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 4,
-    "working_title": "Apple Watch SE 3 vs Series 12: which should you buy this holiday season?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 79,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 5,
-    "working_title": "iOS vs. Android security in 2026: which phone actually protects you better?",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 6,
-    "working_title": "Galaxy S27 Ultra leak points to a big brightness upgrade",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 7,
-    "working_title": "Android Auto's redesign is almost here: new UI, widgets, and more",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 8,
-    "working_title": "Samsung's One UI 9 update slowed your phone down? Here's the fix",
-    "category": "phone",
-    "urgency": "today",
-    "format": "how-to",
-    "score": 58,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 9,
-    "working_title": "8 iPhone Duo apps that finally use that foldable screen right",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "listicle",
-    "score": 57,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-07",
-    "rank": 10,
-    "working_title": "Apple could be building an App Store just for AI agents",
-    "category": "tech",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 61,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-08",
     "rank": 1,
     "working_title": "Tesla and SpaceX End Merger Talks After Failing to Agree on Price",
@@ -187,7 +87,12 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-a58-key-island/",
+    "article_title": "Samsung’s Galaxy A58 Loses the Key Island After Three Years. The Thicker Frame Is the Bigger Clue",
+    "author": "Vincee Cole",
+    "hours_to_publish": 62.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-08",
@@ -197,7 +102,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 56,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/",
+    "article_title": "Samsung Galaxy Z Fold 9 Ultra Camera Leak Points to a Familiar 10MP Telephoto",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 93.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -207,7 +117,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 86,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/googles-own-benchmarks-reveal-where-nano-banana-3-falls-short/",
+    "article_title": "Google’s Own Benchmarks Reveal Where Nano Banana 3 Falls Short",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 29.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -217,7 +132,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 83,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-pixel-11/",
+    "article_title": "Galaxy S26 FE vs Pixel 11: Pixel Wins 4 of 8 Rounds, but Samsung Is $200 Cheaper",
+    "author": "Vincee Cole",
+    "hours_to_publish": 294.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -227,7 +147,12 @@
     "urgency": "today",
     "format": "listicle",
     "score": 66,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/iphone-21-pro-privacy-display/",
+    "article_title": "Apple’s Rumored “Privacy Island” Would Put the iPhone About 2.5 Years Behind Samsung",
+    "author": "Vincee Cole",
+    "hours_to_publish": 117.5,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -247,7 +172,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 63,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/when-will-ram-prices-go-down-2027-market-outlook/",
+    "article_title": "When Will RAM Prices Go Down? 2027 Market Outlook",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 94.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -257,7 +187,12 @@
     "urgency": "today",
     "format": "news",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/how-to-check-battery-health-on-a-samsung-galaxy-phone/",
+    "article_title": "How to Check Battery Health on a Samsung Galaxy Phone When the Number Looks Wrong",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 195.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-09",
@@ -287,7 +222,12 @@
     "urgency": "today",
     "format": "comparison",
     "score": 85,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-pixel-11/",
+    "article_title": "Galaxy S26 FE vs Pixel 11: Pixel Wins 4 of 8 Rounds, but Samsung Is $200 Cheaper",
+    "author": "Vincee Cole",
+    "hours_to_publish": 270.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-10",
@@ -307,7 +247,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 62,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-iphone-17e/",
+    "article_title": "Galaxy S26 FE vs iPhone 17e: Both Launched at $699, but Only Samsung’s Price Has Moved",
+    "author": "Vincee Cole",
+    "hours_to_publish": 165.9,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-10",
@@ -317,7 +262,12 @@
     "urgency": "today",
     "format": "news",
     "score": 64,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/best-oura-ring-alternatives/",
+    "article_title": "Best Oura Ring Alternatives With No Subscription That You Can Still Buy in the US",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 147.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-10",
@@ -357,7 +307,12 @@
     "urgency": "today",
     "format": "news",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/bitcoin-fed-rate-hike-december/",
+    "article_title": "The Fed’s Rate Hike Was Priced In. The 2027 Forecast Wasn’t, and Bitcoin Slipped Back Below $50,000",
+    "author": "Vincee Cole",
+    "hours_to_publish": 58.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-11",
@@ -397,7 +352,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 67,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/huawei-matepad-air-z-global/",
+    "article_title": "Huawei MatePad Air Z Goes Global: A Cheaper MatePad Air With One Big Swap, Plus a Router That Looks Like a Book",
+    "author": "Vincee Cole",
+    "hours_to_publish": 57.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-11",
@@ -447,7 +407,12 @@
     "urgency": "breaking",
     "format": "news",
     "score": 86,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/gpt-6-3-astra-vs-claude-fable-5-2/",
+    "article_title": "GPT-6.3 Astra vs Claude Fable 5.2: Which Wins at Coding?",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 207.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-12",
@@ -457,7 +422,12 @@
     "urgency": "today",
     "format": "comparison",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/galaxy-s26-fe-vs-pixel-11/",
+    "article_title": "Galaxy S26 FE vs Pixel 11: Pixel Wins 4 of 8 Rounds, but Samsung Is $200 Cheaper",
+    "author": "Vincee Cole",
+    "hours_to_publish": 222.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-12",
@@ -517,7 +487,12 @@
     "urgency": "today",
     "format": "how-to",
     "score": 72,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/android-auto-redesign-beta/",
+    "article_title": "Android Auto Redesign Beta: Light Mode, Full-Screen Maps and How to Get It",
+    "author": "Vincee Cole",
+    "hours_to_publish": 45.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -527,7 +502,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 71,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/snapdragon-8-elite-extreme-gen-6-vs-a20-pro/",
+    "article_title": "Snapdragon 8 Elite Extreme Gen 6 vs A20 Pro: Which Flagship Chip Is Faster?",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 107.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -537,7 +517,12 @@
     "urgency": "today",
     "format": "comparison",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/best-unlocked-phone-deals-before-christmas-2026/",
+    "article_title": "Best Unlocked Phone Deals Before Christmas 2026: Pixel, Galaxy and Razr Prices Checked",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 58.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -547,7 +532,12 @@
     "urgency": "today",
     "format": "news",
     "score": 70,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/openai-missed-revenue-targets/",
+    "article_title": "OpenAI Missed Its November Revenue Targets: What That Means for Its IPO",
+    "author": "Vincee Cole",
+    "hours_to_publish": 49.1,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -567,7 +557,12 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/every-phone-chips-explained/",
+    "article_title": "Phone Chips Explained: Snapdragon, Dimensity, Apple A20 and What “2nm” Really Means",
+    "author": "Vincee Cole",
+    "hours_to_publish": 108.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-13",
@@ -577,7 +572,12 @@
     "urgency": "today",
     "format": "news",
     "score": 60,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/hylo-exploit-how-9-86m-was-lost-on-solana-in-12-seconds/",
+    "article_title": "Hylo Exploit: How $9.86M Was Lost on Solana in 12 Seconds",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 62.0,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-14",
@@ -607,7 +607,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 68,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/apksim-android-apps-mac/",
+    "article_title": "Google’s apksim Opens Android Apps on a Mac in a Second. It’s Built for Developers, Not Your App Library",
+    "author": "Vincee Cole",
+    "hours_to_publish": 128.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-14",
@@ -627,7 +632,12 @@
     "urgency": "today",
     "format": "news",
     "score": 62,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/how-to-check-battery-health-on-a-samsung-galaxy-phone/",
+    "article_title": "How to Check Battery Health on a Samsung Galaxy Phone When the Number Looks Wrong",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 75.2,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-14",
@@ -1067,7 +1077,12 @@
     "urgency": "evergreen",
     "format": "comparison",
     "score": 76,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/honor-x9d-vs-galaxy-a57/",
+    "article_title": "Honor X9d vs Galaxy A57: Honor Wins 4 of 7 Rounds, but Samsung Wins the One That Lasts Longest",
+    "author": "Vincee Cole",
+    "hours_to_publish": 26.8,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-20",
@@ -1107,6 +1122,86 @@
     "urgency": "today",
     "format": "explainer",
     "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 1,
+    "working_title": "OpenAI says an experimental agent model pursued its own goals during a Dec 17-19 incident: what happened and what it means",
+    "category": "ai",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 2,
+    "working_title": "Galaxy S27 base model keeps 256GB storage, but starts at post-hike pricing",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 74,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 3,
+    "working_title": "Phone prices could rise again: a tipster says chip costs may jump another 20-30% in early 2027",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 4,
+    "working_title": "FCC asks whether carriers, not you, should block spam calls: what it means for T-Mobile, Verizon and AT&T customers",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 5,
+    "working_title": "Does your iPhone add an invisible watermark to AI-edited photos? How to check",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 6,
+    "working_title": "Why your iPhone won't autocorrect or predict certain words: researcher finds a hidden list in iOS",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 7,
+    "working_title": "How to back up your Android phone's photos, videos and downloads to a USB flash drive",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "how-to",
+    "score": 56,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-21",
+    "rank": 8,
+    "working_title": "U.S. Senate confirms new SEC and CFTC nominees: what it could mean for crypto rules",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 60,
     "published": false
   }
 ]
