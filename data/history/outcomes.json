@@ -1,115 +1,5 @@
 [
   {
-    "brief_date": "2026-12-08",
-    "rank": 1,
-    "working_title": "Tesla and SpaceX End Merger Talks After Failing to Agree on Price",
-    "category": "tech",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 83,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 2,
-    "working_title": "Google Photos Recap 2026 Is Rolling Out Now — Here's How to Find Yours",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 74,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 3,
-    "working_title": "Galaxy S27 Plus Reportedly Loses UWB in New FCC Filing",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 72,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 4,
-    "working_title": "Anthropic Researcher Claims He Used Claude to Prove the ABC Conjecture",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 5,
-    "working_title": "Best Post-Black-Friday Tech Deals Still Live This Week",
-    "category": "phone",
-    "urgency": "today",
-    "format": "listicle",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 6,
-    "working_title": "Next Year's iPhone Pro May Switch Back to Titanium, Leak Suggests",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 7,
-    "working_title": "Ethereum Foundation Warns Tornado Cash's Cryptography Can No Longer Be Trusted",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 8,
-    "working_title": "Google Just Ended Software Support for the Pixel 6 and Pixel 6 Pro",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 9,
-    "working_title": "Galaxy A58 Renders Show Samsung Dropping Its Key Island Design",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 58,
-    "published": true,
-    "article_url": "https://memeburn.com/galaxy-a58-key-island/",
-    "article_title": "Samsung’s Galaxy A58 Loses the Key Island After Three Years. The Thicker Frame Is the Bigger Clue",
-    "author": "Vincee Cole",
-    "hours_to_publish": 62.8,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-08",
-    "rank": 10,
-    "working_title": "Galaxy Z Flip 9 Camera May Be a Rehash of the Flip 8, Leak Suggests",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 56,
-    "published": true,
-    "article_url": "https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/",
-    "article_title": "Samsung Galaxy Z Fold 9 Ultra Camera Leak Points to a Familiar 10MP Telephoto",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 93.1,
-    "pageviews": null
-  },
-  {
     "brief_date": "2026-12-09",
     "rank": 1,
     "working_title": "Google's Nano Banana 3 takes direct aim at Photoshop",
@@ -1202,6 +1092,91 @@
     "urgency": "today",
     "format": "explainer",
     "score": 60,
+    "published": true,
+    "article_url": "https://memeburn.com/new-sec-cftc-commissioners/",
+    "article_title": "Four New SEC and CFTC Commissioners Could Change How US Crypto Rules Get Passed",
+    "author": "Vincee Cole",
+    "hours_to_publish": 18.5,
+    "pageviews": null
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 1,
+    "working_title": "Claude Opus 5.6 and Sonnet 5.6: what is new, what free users get and what gets blocked",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 2,
+    "working_title": "Some Samsung Galaxy phones are randomly playing music: what we know and what to try",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 78,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 3,
+    "working_title": "AT&T, T-Mobile and Verizon pick AST SpaceMobile for satellite coverage: what phone owners get",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 74,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 4,
+    "working_title": "Coinbase ID verification data exposed at a vendor: how to protect yourself from phishing",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 73,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 5,
+    "working_title": "Samsung announces the Exynos 2700: will US Galaxy S27 models use it?",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 6,
+    "working_title": "Android may soon pair your headphones to airplane seat screens with a QR code",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 7,
+    "working_title": "Proton Translate launches free with 75 languages and a no-retention privacy promise",
+    "category": "tech",
+    "urgency": "evergreen",
+    "format": "news",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-22",
+    "rank": 8,
+    "working_title": "Nothing Phone (5a) Lite leak points to 4GB RAM and an HD+ screen",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 57,
     "published": false
   }
 ]

@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-23",
+  "language": "en",
+  "summary": "Apple's iOS 27.3.1 security fix is today's lead, followed by a $499 Pixel 10 and several testable phone how-tos; 6 of 8 picks are phone. Reddit failed to crawl (403), and the editorial profile dates from Nov 13 (notes added through Dec 21), so /learn-process is due.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": [
+        "c16",
+        "c18"
+      ],
+      "working_title": "iOS 27.3.1 fixes an iPhone flaw Apple says may have been used in attacks",
+      "category": "phone",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 88,
+      "why_now": "'apple cyber attack' is on Google Trends US (2K+), and 9to5Mac and PhoneArena are covering the patch. Memeburn has nothing on it yet.",
+      "angle": "A plain answer on who is at risk and what to do: the reported attacks hit specific individuals on versions older than iOS 27.3. Add install steps tested on a team iPhone or iPad, and explain the other two fixes (network interception and iCloud Private Relay IP exposure).",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "iOS 27.3.1 fixes an iPhone flaw used in targeted attacks: update now",
+        "Apple cyber attack alert: what iOS 27.3.1 fixes and who was targeted"
+      ],
+      "seo_keywords": [
+        "ios 27.3.1",
+        "apple cyber attack",
+        "ios 27.3.1 security update",
+        "should i update to ios 27.3.1"
+      ],
+      "sources": [
+        {
+          "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+          "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+        },
+        {
+          "title": "Apple may have just made staying on iOS 26 dangerous for your iPhone",
+          "url": "https://www.phonearena.com/news/apple-may-have-just-made-staying-on-ios-26-dangerous-for-your-iphone_id185735"
+        },
+        {
+          "title": "apple cyber attack",
+          "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now"
+        }
+      ],
+      "notes_for_writer": "Test this: install on a team device and screenshot Settings > General > Software Update. 9to5Mac gives CVE-2026-145459 in MobileBackup; check it against Apple's security page. Say 'may have been exploited' against specific individuals, not a mass attack. Don't guess who was behind it."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": [
+        "c06"
+      ],
+      "working_title": "Google Pixel 10 falls to $499 on Amazon, below the Pixel 10a",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Android Authority and PhoneArena both report a record-low Amazon price within the last day. Deal prices move fast, and Memeburn has no piece on it.",
+      "angle": "A single-phone buying check: verify the live price, say which color gets it (Indigo at $499, Frost at $599 when Android Authority looked), and who should buy it now or skip it.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Google Pixel 10 drops to $499 on Amazon, $300 off list price",
+        "The Pixel 10 now costs less than the Pixel 10a. Should you buy it?"
+      ],
+      "seo_keywords": [
+        "pixel 10 deal",
+        "pixel 10 price",
+        "is the pixel 10 worth it"
+      ],
+      "sources": [
+        {
+          "title": "Google Pixel 10 drops to a record-low $499 on Amazon",
+          "url": "https://www.androidauthority.com/google-pixel-10-amazon-deal-3749278/"
+        },
+        {
+          "title": "Extraordinary new Amazon deal makes Google's high-end Pixel 10 cheaper than the Pixel 10a mid-ranger",
+          "url": "https://www.phonearena.com/news/google-high-end-pixel-10-extraordinary-new-amazon-deal-cheaper-than-pixel-10a-mid-ranger_id185733"
+        }
+      ],
+      "notes_for_writer": "Check the Amazon price, color and seller right before publishing, and timestamp it. List price is $799 per Android Authority. Keep it about the Pixel 10 and avoid head-to-head framing."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": [
+        "c17"
+      ],
+      "working_title": "iPhone Handoff in iOS 27: how to use one phone number on two iPhones",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "9to5Mac published a walkthrough of the iOS 27 feature in the last day. It answers a practical question with a long search tail, and Memeburn has no piece on it.",
+      "angle": "A tested setup guide with the limits up front: the number is active on only one iPhone at a time, call forwarding and carrier settings stay on the main phone, and carrier support is limited. Add which US carriers Apple's list shows.",
+      "format": "how-to",
+      "est_words": 1200,
+      "headline_options": [
+        "How to use one phone number on two iPhones with iOS 27",
+        "iPhone Handoff: switch your number between two iPhones, if your carrier allows it"
+      ],
+      "seo_keywords": [
+        "two iphones same number",
+        "iphone handoff ios 27",
+        "how to use iphone handoff"
+      ],
+      "sources": [
+        {
+          "title": "iOS 27 lets you use two iPhones with the same phone number",
+          "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/"
+        }
+      ],
+      "notes_for_writer": "Test this if the team has two iPhones on a supported carrier; otherwise say it wasn't tested. 9to5Mac names no carriers or setup steps, so take both from Apple's support page before writing."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": [
+        "c59"
+      ],
+      "working_title": "One UI 9 AI Network Guard: how to block internet access for individual Galaxy apps",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "Engadget surfaced the buried setting within the last few hours. It is a hands-on privacy how-to that Memeburn has not covered.",
+      "angle": "Step-by-step screenshots from a real Galaxy phone, which models and One UI builds actually show the setting, and what stops working when an app is blocked.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "Galaxy phones can cut off an app's internet access. Here's how to turn it on",
+        "How to find AI Network Guard, the hidden One UI 9 privacy setting"
+      ],
+      "seo_keywords": [
+        "ai network guard",
+        "one ui 9 privacy features",
+        "block app internet access samsung"
+      ],
+      "sources": [
+        {
+          "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+          "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/"
+        }
+      ],
+      "notes_for_writer": "Test this on a team Galaxy. Engadget's path: Settings > Connections > Wi-Fi > menu > Intelligent Wi-Fi (tap seven times if Connectivity Labs is hidden) > AI Network Guard. Its author tested on a Galaxy S26 Ultra; don't promise other models."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": [
+        "c15"
+      ],
+      "working_title": "How to clean and protect your iPhone Duo: Apple's care rules",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Apple has explained how to care for the iPhone Duo, per 9to5Mac. Owners of a new foldable search for this, and 'what is iphone duo screen made of' shows up in autocomplete.",
+      "angle": "Turn Apple's guidance into a short do and don't checklist, led by the mistakes that can damage the phone: screen protectors on the inner display, objects left inside when closing, and sand in the hinge.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Don't put a screen protector on the iPhone Duo's inner display, and other care rules",
+        "How to clean your iPhone Duo without damaging the screen or hinge"
+      ],
+      "seo_keywords": [
+        "how to clean iphone duo",
+        "iphone duo screen protector",
+        "what is iphone duo screen made of"
+      ],
+      "sources": [
+        {
+          "title": "Apple explains how to take care of your iPhone Duo",
+          "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo/"
+        }
+      ],
+      "notes_for_writer": "Link Apple's support document and quote it sparingly. If someone on the team owns a Duo, add first-hand photos. Internal link: Memeburn's recent iPhone Duo sales piece."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": [
+        "c11",
+        "c45"
+      ],
+      "working_title": "Bitcoin jumped as Anthropic published Claude's cryptography notes: what they say",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "CoinDesk and Bloomberg (via Techmeme) report Bitcoin and Zcash surging after the release. The notes drew 181 points on Hacker News, and BTC and ZEC are both on CoinGecko trending.",
+      "angle": "Read the GitHub notes and separate what they say about the proposed Bitcoin upgrade from what the market did. These are unpolished working ideas, not an endorsement, and nothing here shows the notes caused the whole move.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "What Anthropic's Claude said about Bitcoin's post-quantum upgrade",
+        "Why are Bitcoin and Zcash up? Claude's cryptography notes, explained"
+      ],
+      "seo_keywords": [
+        "why is bitcoin up",
+        "anthropic crypto notes",
+        "bitcoin post quantum upgrade"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+          "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+        },
+        {
+          "title": "Bitcoin and Zcash surge after Anthropic published \"rough notes\" on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin (Muyao Shen/Bloomberg)",
+          "url": "https://www.techmeme.com/261222/p49#a261222p49"
+        },
+        {
+          "title": "Anthropic's Crypto-Notes",
+          "url": "https://github.com/anthropics/crypto-notes"
+        }
+      ],
+      "notes_for_writer": "CoinDesk says BTC topped $48,000 and ZEC gained more than 20%; recheck live prices before publishing. No price predictions. Link our earlier quantum-fix piece."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": [
+        "c07",
+        "c46"
+      ],
+      "working_title": "Violet Phone: a $99 phone without Android that you program by vibe coding",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Android Authority, GizmoChina and TechRadar all covered it, and VioletOS has 99 points on Hacker News. Memeburn has nothing on it.",
+      "angle": "Lead with what buyers can't do yet: no calls, texts or 911, data only on T-Mobile 4G, no Spotify, Instagram or WhatsApp, and a Mac is needed to build apps. Then say who it is actually for.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "The $99 Violet Phone runs no Android and can't make calls yet",
+        "What is the Violet Phone? Price, specs and the limits to know before ordering"
+      ],
+      "seo_keywords": [
+        "violet phone",
+        "violetos",
+        "violet phone price"
+      ],
+      "sources": [
+        {
+          "title": "The $99 Violet Phone ditches Android in favor of vibe coding your own OS and apps",
+          "url": "https://www.androidauthority.com/violet-phone-vibe-coding-3749192/"
+        },
+        {
+          "title": "Violet Phone launches for $99 with VioletOS, not Android or Linux",
+          "url": "https://www.gizmochina.com/2026/12/22/violet-phone-launches-for-99-with-violetos-not-android-or-linux/"
+        },
+        {
+          "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+          "url": "https://tellviolet.com/"
+        }
+      ],
+      "notes_for_writer": "Price is before shipping and tax. The hardware is essentially a Moto G Play (2024). Android Authority says limited deliveries are promised before Christmas with no firm date. Check carrier and calling status on Violet's site."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": [
+        "c05"
+      ],
+      "working_title": "Google said AI search sends 'far fewer people' to websites, then deleted the post",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 61,
+      "why_now": "The Verge, TechCrunch and Engadget all covered the admission and the retraction. Memeburn has not.",
+      "angle": "Set the deleted sentence beside Google's explanation (framed too broadly, an 'editorial lapse') and say what it means for people who search. Add Memeburn's own view as a publisher, only with figures Logan approves.",
+      "format": "opinion",
+      "est_words": 900,
+      "headline_options": [
+        "Google said AI search means 'far fewer people' click, then pulled the post",
+        "What Google admitted about AI search and website traffic before deleting it"
+      ],
+      "seo_keywords": [
+        "google ai search traffic",
+        "google ai overviews clicks",
+        "google deleted blog post ai search"
+      ],
+      "sources": [
+        {
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+        },
+        {
+          "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+          "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/"
+        },
+        {
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        }
+      ],
+      "notes_for_writer": "The post was on cloud.google.com and written by the Cloud Networking team, so do not call it a statement from Google Search. Read the archived copy linked by Engadget and keep quotes short."
+    }
+  ],
+  "watchlist": [
+    "Redmi Note 18 series launch, including a 10,080mAh Pro Max (GSMArena): wait for global or US availability.",
+    "Chip export bill passed by Congress: Trump has not said whether he will sign; chip stocks and Bitcoin are reacting.",
+    "'Hey ChatGPT' wake word possibly coming to Samsung phones (PhoneArena, GizmoChina): unconfirmed.",
+    "CES 2027 early announcements (TCL, LG, ASUS, MSI) are starting; a preview piece may be worth it soon.",
+    "Xbox sign-in outage is resolved; revisit only if it returns or Microsoft explains the cause."
+  ]
+}
