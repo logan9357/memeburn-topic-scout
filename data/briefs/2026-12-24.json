@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-24",
+  "language": "en",
+  "summary": "A quiet Christmas Eve with no breaking story: the best bets are a Galaxy S26 Ultra deal and practical phone pieces. Check Memeburn for duplicates before writing, because the recent-posts fetch returned nothing today.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c24"],
+      "working_title": "Galaxy S26 Ultra drops below $1,000 with $400 off on Amazon",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "Android Authority reported $400 (29%) off on Amazon on Dec 23, in the last-minute holiday shopping window.",
+      "angle": "Single-device buying guide: who should buy at this price and who should wait for the S27. Add a live price check by storage size and color, plus delivery timing.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Galaxy S26 Ultra falls below $1,000: is it worth buying now?",
+        "Save $400 on the Galaxy S26 Ultra: who should grab it before the S27"
+      ],
+      "seo_keywords": ["galaxy s26 ultra deal", "galaxy s26 ultra price", "is galaxy s26 ultra worth it"],
+      "sources": [{"title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000", "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720/"}],
+      "notes_for_writer": "The article could not be fetched (403), so only its title and summary were checked. Verify the price, storage size, seller and stock live on Amazon before publishing."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c18"],
+      "working_title": "T-Mobile's app warns some customers not to switch to T-Mix plans",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 73,
+      "why_now": "Android Authority and PhoneArena both reported on Dec 23 that T-Life is advising some customers against the new plans because of promotions they could lose.",
+      "angle": "A checklist to run before switching: which promos and device credits to look for on your account. Check the warning on a team or reader T-Mobile line if possible.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Switching to T-Mobile's T-Mix? Check which promos you could lose first",
+        "Why T-Mobile's own app may tell you not to switch to T-Mix"
+      ],
+      "seo_keywords": ["t-mobile t-mix plan", "t-mix promotions lost", "should i switch to t-mix"],
+      "sources": [
+        {"title": "T-Mobile's own app is warning some customers against switching to its new T-Mix plans", "url": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/"},
+        {"title": "T-Mobile T-Life is being remarkably candid right now", "url": "https://www.phonearena.com/news/t-mobile-t-life-warning-against-t-mix_id185757"}
+      ],
+      "notes_for_writer": "Both sources returned 403, so only titles and summaries were checked. Confirm plan prices and terms on T-Mobile's site."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c33"],
+      "working_title": "Gemini in Google Messages can now search and summarize older texts",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "PhoneArena reported the new Gemini integration on Dec 24; it is a change Android users can try on their own phone.",
+      "angle": "Hands-on test: find an old address or plan with a prompt, record what works and what fails, and show what access Gemini asks for and how to turn it off.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "Gemini can now dig through your old texts in Google Messages: how to try it",
+        "How to search and summarize old Android texts with Gemini"
+      ],
+      "seo_keywords": ["gemini google messages", "search old texts android", "turn off gemini in messages"],
+      "sources": [{"title": "Gemini dives deeper into Google Messages", "url": "https://www.phonearena.com/news/google-messages-integration-with-gemini-allows-you-to-search-and-summarize-older-texts_id185764"}],
+      "notes_for_writer": "Source returned 403; only the headline and URL were checked. Test on a team Android phone and confirm availability, account requirements and privacy terms with Google before publishing."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c19"],
+      "working_title": "Siri AI on HomePod may leave some smart home accessories without Siri: how to switch back",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "9to5Mac reported Apple's warning about Siri AI, introduced with HomePod software 27.3; people setting up HomePods over Christmas could hit it.",
+      "angle": "The fix first: Home app > More > Home Settings > Siri, pick the HomePod and change Siri AI to Siri Classic. Test with third-party accessories the team owns.",
+      "format": "how-to",
+      "est_words": 1000,
+      "headline_options": [
+        "Smart home gear stopped working with Siri AI? Switch your HomePod back",
+        "Before you turn on Siri AI on HomePod, check your accessories"
+      ],
+      "seo_keywords": ["siri ai homepod", "switch back to siri classic", "homepod accessories not working"],
+      "sources": [{"title": "Siri AI on HomePod comes with a catch for some smart home accessories", "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"}],
+      "notes_for_writer": "Apple does not name the affected accessories, so don't guess. The source does not confirm that switching back fixes every case."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c24"],
+      "working_title": "Apple Music controls are missing for some Pixel and Galaxy Watch users",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "PhoneArena reported on Dec 23 that the watch feature suddenly stopped working for some users.",
+      "angle": "Reproduce it on a team watch, list affected software versions and any workaround that actually works, and say plainly if there is none yet.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Apple Music controls gone from your Pixel or Galaxy Watch? What we know",
+        "Some Android watch owners have lost Apple Music controls"
+      ],
+      "seo_keywords": ["apple music controls galaxy watch", "pixel watch apple music not working"],
+      "sources": [{"title": "Some Pixel and Galaxy Watch users have lost access to a useful feature", "url": "https://www.phonearena.com/news/apple-music-controls-missing-for-some-pixel-galaxy-watch-users_id185751"}],
+      "notes_for_writer": "Source returned 403; only the headline, summary and URL were checked. Confirm the symptom and look for a statement from Apple, Google or Samsung before writing."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c12"],
+      "working_title": "Apple's new age checks for California kids' accounts start January 1",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "Apple detailed the changes on Dec 23, days before the Jan 1, 2027 start in California. It has put its Alabama rollout on hold.",
+      "angle": "A parent's guide: what you must confirm when creating a child's Apple Account, what app developers receive (an age range, not a birth date) and which OS version is involved.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Setting up a child's iPhone in California? Apple will ask you to confirm their age",
+        "Apple age checks start January 1: what parents and apps will see"
+      ],
+      "seo_keywords": ["apple age verification california", "child apple account age", "declared age range api"],
+      "sources": [{"title": "Apple details age assurance requirements for California, Alabama rollout paused", "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"}],
+      "notes_for_writer": "Age-range sharing needs iOS 27.3, iPadOS 27.3 or macOS 27.3 or later. Link Apple's developer support page only if it is verified."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c07"],
+      "working_title": "Kindle for Android gets Recaps and Ask this Book: how to use them",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Android Authority and PhoneArena reported the rollout on Dec 23, just before holiday reading and new Kindle gifts.",
+      "angle": "Try both features on an Android phone, check how well they avoid spoilers and note what the iPhone and Kindle versions still have that Android lacks.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "How to use Kindle's spoiler-free Recaps on Android",
+        "Forgot the plot? Kindle for Android can now recap your book"
+      ],
+      "seo_keywords": ["kindle recaps android", "kindle ask this book", "how to use kindle recaps"],
+      "sources": [
+        {"title": "Kindle's Android app gets spoiler-free Recaps and a new reading assistant", "url": "https://www.androidauthority.com/amazon-kindle-recaps-feature-3749553/"},
+        {"title": "Amazon's Kindle app for Android gets Recaps and Ask this Book, but still lags behind iPhone version", "url": "https://www.phonearena.com/news/amazons-kindle-app-for-android-gets-recaps-and-ask-this-book-but-still-lags-behind-iphone-version_id185765"}
+      ],
+      "notes_for_writer": "Both sources returned 403; only titles and summaries were checked. Confirm US availability and supported books in the app."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c09"],
+      "working_title": "Sam Altman proposes a federal AI agency that could cap how smart AI gets",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "Altman posted the proposal on X on Dec 23, and TechCrunch and Techmeme picked it up.",
+      "angle": "Plain-English breakdown of who would be covered, what capability limits and safety cases mean, and what (if anything) changes for people who use ChatGPT now.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Sam Altman wants a federal AI agency: who it would cover and what it could limit",
+        "OpenAI's CEO proposes US limits on how smart AI can be"
+      ],
+      "seo_keywords": ["sam altman federal ai agency", "ai regulation 2026", "openai ai safety proposal"],
+      "sources": [
+        {"title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'", "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},
+        {"title": "Sam Altman outlines principles for a federal AI agency", "url": "https://www.techmeme.com/261223/p31#a261223p31"}
+      ],
+      "notes_for_writer": "This is a proposal, not a policy. Counts toward the AI/crypto cap of 5 published articles a week."
+    }
+  ],
+  "watchlist": [
+    "Roblox: FTC lawsuit plus a $75M Texas settlement. Worth a parents' guide only if someone can test the parental controls.",
+    "Galaxy Fit 4 retail leak with price and specs (Android Authority, GizmoChina): from an Azerbaijani retailer, so wait for confirmation.",
+    "Friend's AI pendant now costs $999 a month (TechCrunch, The Verge): a novelty story if the AI slot opens up.",
+    "CES 2027 teasers (Samsung, TCL, ASUS, MSI) are building; plan a preview once phone news appears.",
+    "Crypto: nothing worth a pick today. CoinGecko movers are smaller tokens, so skip them."
+  ]
+}
