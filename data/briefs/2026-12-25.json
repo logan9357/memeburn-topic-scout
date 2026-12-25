@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-25",
+  "language": "en",
+  "summary": "Thin Christmas Day: Meta's Dutch smart-glasses sales ban is the biggest story, and the phone picks are a holiday how-to plus leaks. Nothing qualifies as breaking; Reddit failed to crawl and the editorial profile is over 30 days old (built 2026-11-13).",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Dutch court halts Meta smart glasses sales: what it means for owners",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "6 source items including Reuters (via Hacker News, 733 points, 1,047 comments), The Verge, TechCrunch and Engadget; nothing on Memeburn yet.",
+      "angle": "Add a US owner's guide to the story: what the court ordered, what it did not say about glasses already sold, Meta's planned appeal, and the US state scrutiny TechCrunch notes. Include a checklist for recording people responsibly.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Meta smart glasses banned from sale in the Netherlands: what US owners should know",
+        "Why a Dutch court stopped Meta selling its smart glasses"
+      ],
+      "seo_keywords": ["meta smart glasses ban", "meta glasses netherlands", "are meta glasses legal"],
+      "sources": [
+        {"title": "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks", "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"},
+        {"title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands", "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"},
+        {"title": "Meta ordered to stop selling smart glasses in the Netherlands", "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"}
+      ],
+      "notes_for_writer": "The ban covers sales in the Netherlands, with fines of up to 100,000 euros a day. Don't imply a US ban or that owners must stop using them. Check US state recording-consent rules against primary sources before stating any."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c43"],
+      "working_title": "iOS 27 Sync Immediately: how to get holiday photos onto your iPad or Mac faster",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "Holiday photo-taking makes it timely today; 9to5Mac flagged the feature on Dec 24 and Memeburn has nothing. Single source.",
+      "angle": "Test it first-hand: time how long a photo takes to reach a second device with it on and off, and explain the catches (switches off after a day, only new photos, more battery and data use).",
+      "format": "how-to",
+      "est_words": 800,
+      "headline_options": [
+        "iPhone photos slow to sync? iOS 27 has a Sync Immediately switch",
+        "How to use Sync Immediately in iOS 27 for faster iCloud Photos"
+      ],
+      "seo_keywords": ["icloud photos not syncing", "ios 27 sync immediately", "sync iphone photos to mac"],
+      "sources": [
+        {"title": "iOS 27 added a handy iCloud Photos feature that's perfect for the holidays", "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"}
+      ],
+      "notes_for_writer": "Test this on two devices running version 27 or later. Path per 9to5Mac: Photos > Collections > profile icon > Sync Immediately > For Today. Low Power Mode and Low Data Mode may pause syncing."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c54"],
+      "working_title": "An iPhone 18 Pro Max you didn't order shows up: what to check",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "PhoneArena reports an AT&T iPhone 18 Pro Max arriving at a Verizon customer's door, unordered. Holiday delivery season; single source, not on Memeburn.",
+      "angle": "Turn one customer's report into a practical checklist: check your credit, confirm with the carrier through its official number, and don't hand the package to anyone who contacts you out of the blue. Confirm each step with AT&T and FTC guidance.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "Got an iPhone you never ordered? Check your credit first",
+        "Unordered iPhone 18 Pro Max from AT&T: what to do if one arrives"
+      ],
+      "seo_keywords": ["received iphone i didn't order", "att phone i didn't order", "phone delivery scam"],
+      "sources": [
+        {"title": "iPhone 18 Pro Max from AT&T shows up at a Verizon customer's door, unordered and unpaid for", "url": "https://www.phonearena.com/news/iphone-18-pro-max-from-at-t-shows-up-at-a-verizon-customers-door-unordered-and-unpaid-for_id185777"}
+      ],
+      "notes_for_writer": "Only the headline and summary were readable (the page blocked automated fetching). Read the article before writing. It is one forum-thread account, so don't call it confirmed fraud or a widespread scam."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c13"],
+      "working_title": "iPhone 18 and 18e dummy units show no raised camera plateau",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "New, higher-quality dummy photo from leaker Sonny Dickson, covered by 9to5Mac and PhoneArena on Dec 24. Memeburn's Dec 24 iPhone 18e piece was about the camera upgrade.",
+      "angle": "Explain what a flat back with bare lenses could change for buyers: wobble on a table and case fit, and which of the iPhone 18, 18e and Air 2 keeps a plateau. Link the Dec 24 piece.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "iPhone 18 and 18e leak shows a much plainer camera design",
+        "iPhone 18 design leak: no camera plateau on the cheaper models"
+      ],
+      "seo_keywords": ["iphone 18 design", "iphone 18e leak", "iphone 18 camera"],
+      "sources": [
+        {"title": "Our best look yet at the minimalist iPhone 18 and 18e designs", "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/"},
+        {"title": "Here's our best look yet at the iPhone 18, iPhone 18e, and iPhone Air 2 before launch", "url": "https://www.phonearena.com/news/iphone-18-iphone-18e-iphone-air-2-dummy-unit_id185771"}
+      ],
+      "notes_for_writer": "Label as a leak: these are dummy units, not Apple hardware. No confirmed date or price. Related: https://memeburn.com/iphone-18e-the-200-upgrade-could-come-down-to-one-camera/ (updating it is an option)."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c12"],
+      "working_title": "IKEA and Casio customer details exposed in Yotpo review-tool breach",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Casio and IKEA disclosures reported Dec 23 and 24, both tied to the reviews provider Yotpo; not on Memeburn.",
+      "angle": "Pull the affected brands into one place and tell anyone who left a product review how to spot follow-up phishing. TechRadar names IKEA, Casio, OtterBox, Patagonia, Barnes & Noble and others.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "Left a product review at IKEA or Casio? Your email may be exposed",
+        "Yotpo data breach: which brands are affected and what to do"
+      ],
+      "seo_keywords": ["yotpo data breach", "ikea data breach", "casio data breach"],
+      "sources": [
+        {"title": "IKEA confirms some customer details exposed following data breach at third-party provider", "url": "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider"},
+        {"title": "Casio hit by third-party data breach exposing customer details", "url": "https://www.gizmochina.com/2026/12/23/casio-confirms-data-breach-affecting-its-official-casio-and/"}
+      ],
+      "notes_for_writer": "IKEA data per TechRadar: names, nicknames and emails from reviews left before and during 2024. Casio says Yotpo was accessed on December 10. Verify each brand's own notice and whether US customers are affected."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c02"],
+      "working_title": "iPhone 20 Pro leak shows quad-curved cover glass",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "New images shared by Ice Universe, reported by 9to5Mac on Dec 25 UTC; autocomplete shows 'what will iphone 20 pro look like'.",
+      "angle": "Answer 'what will it look like' in one place: sort the new glass images from older rumors on 6.4 and 7-inch screens and a titanium body, and note Gurman's reported 'spec reduction'.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "What will the iPhone 20 Pro look like? New glass leak offers a clue",
+        "iPhone 20 Pro leak points to glass that curves on all four sides"
+      ],
+      "seo_keywords": ["what will iphone 20 pro look like", "iphone 20 pro design", "iphone 20 pro price"],
+      "sources": [
+        {"title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass", "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"},
+        {"title": "iPhone 20 Pro: Three new features coming next year", "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/"},
+        {"title": "Would a 'spec reduction' for the iPhone 20 Pro even matter?", "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/"}
+      ],
+      "notes_for_writer": "All rumor; attribute every claim. There is no price information, so don't offer one."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c35"],
+      "working_title": "Galaxy Fit 4 leak shows specs and a price of about $94",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Early retail listing reported by Android Authority and GizmoChina on Dec 23-24; not on Memeburn.",
+      "angle": "Single-device buyer view: what the listing shows (1.7-inch AMOLED, 237mAh, 5ATM, no Wi-Fi) and whether Fit 3 owners have a reason to wait.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "Galaxy Fit 4 leaks early with a bigger battery than the Fit 3",
+        "Samsung Galaxy Fit 4 price and specs surface in a retail listing"
+      ],
+      "seo_keywords": ["galaxy fit 4 price", "galaxy fit 4 release date", "galaxy fit 4 specs"],
+      "sources": [
+        {"title": "Galaxy Fit 4 retail leak shares images and spec details", "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/"},
+        {"title": "Samsung Galaxy Fit 4 price and full specs leak through early retail listing", "url": "https://www.gizmochina.com/2026/12/24/samsung-galaxy-fit-4-price-and-full-specs-leak-through-early-retail-listing/"}
+      ],
+      "notes_for_writer": "The $94 figure is a conversion of an Azerbaijani retailer's 159.99 manat listing, not a US price. No launch date announced."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c49"],
+      "working_title": "Researchers say hackers used AI agents against US government targets",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "SOCRadar research reported by CyberScoop (via Techmeme, Dec 24): 51 US government organizations attacked or probed and three defense suppliers breached.",
+      "angle": "Explain in plain English what the AI agents did and what humans still did, then what it means for smaller organizations. Read SOCRadar's report directly for detail the headline coverage lacks.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Hackers used AI agents to probe 51 US government groups, researchers say",
+        "How AI agents did much of the work in a hacking campaign"
+      ],
+      "seo_keywords": ["ai agent cyberattack", "artex hacking tool", "socradar ai report"],
+      "sources": [
+        {"title": "SOCRadar: hackers used AI agents to attack or probe 51 US government organizations", "url": "https://www.techmeme.com/261224/p24#a261224p24"}
+      ],
+      "notes_for_writer": "Only the Techmeme headline and summary were available. Read CyberScoop and SOCRadar first. Keep 'attack or probe' distinct from 'break into'. Counts toward the AI and crypto weekly cap of 5."
+    }
+  ],
+  "watchlist": [
+    "Nothing Phone (4c) launches in India on December 28; check for US availability before covering again",
+    "Jensen Huang's reported 'Nvidia will be a frontier model company' remark: single unfamiliar source, confirm with Nvidia or a major outlet",
+    "FTC lawsuit and $75M Texas settlement over Roblox child safety: possible parental-controls guide for holiday device setups",
+    "Galaxy S23 FE One UI 9 beta: reported open in South Korea and India, US not confirmed",
+    "Crypto: Starknet up 20% and Bitcoin up 4.6% on CoinGecko, with no clear news driver in today's crawl"
+  ]
+}

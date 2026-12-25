@@ -1,24 +1,12 @@
 {
-  "generated_at": "2026-12-24T05:08:54.231612+00:00",
+  "generated_at": "2026-12-25T04:54:44.053951+00:00",
   "topics_suggested": 107,
-  "topics_published": 0,
+  "topics_published": 19,
   "by_category": {
     "phone": {
-      "suggested": 67,
-      "published": 0,
-      "pickup_rate": 0.0,
-      "avg_pageviews": null
-    },
-    "ai": {
-      "suggested": 19,
-      "published": 0,
-      "pickup_rate": 0.0,
-      "avg_pageviews": null
-    },
-    "crypto": {
-      "suggested": 14,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 68,
+      "published": 13,
+      "pickup_rate": 0.19,
       "avg_pageviews": null
     },
     "tech": {
@@ -26,25 +14,37 @@
       "published": 0,
       "pickup_rate": 0.0,
       "avg_pageviews": null
+    },
+    "ai": {
+      "suggested": 19,
+      "published": 3,
+      "pickup_rate": 0.16,
+      "avg_pageviews": null
+    },
+    "crypto": {
+      "suggested": 13,
+      "published": 3,
+      "pickup_rate": 0.23,
+      "avg_pageviews": null
     }
   },
   "by_format": {
+    "explainer": {
+      "suggested": 50,
+      "published": 6,
+      "pickup_rate": 0.12,
+      "avg_pageviews": null
+    },
     "comparison": {
-      "suggested": 14,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 13,
+      "published": 6,
+      "pickup_rate": 0.46,
       "avg_pageviews": null
     },
     "news": {
-      "suggested": 31,
-      "published": 0,
-      "pickup_rate": 0.0,
-      "avg_pageviews": null
-    },
-    "explainer": {
-      "suggested": 49,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 28,
+      "published": 6,
+      "pickup_rate": 0.21,
       "avg_pageviews": null
     },
     "listicle": {
@@ -54,9 +54,9 @@
       "avg_pageviews": null
     },
     "how-to": {
-      "suggested": 10,
-      "published": 0,
-      "pickup_rate": 0.0,
+      "suggested": 13,
+      "published": 1,
+      "pickup_rate": 0.08,
       "avg_pageviews": null
     },
     "opinion": {

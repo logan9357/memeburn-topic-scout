@@ -1,0 +1,3235 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:54:44.178558+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "category": "tech",
+      "prescore": 77.4,
+      "score_breakdown": {
+        "source_diversity": 50,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 7.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 733,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 6,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "published": "2026-12-24T11:23:22+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 733,
+            "hn_comments": 1047
+          }
+        },
+        {
+          "source": "Techmeme",
+          "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
+          "url": "https://www.techmeme.com/261224/p16#a261224p16",
+          "published": "2026-12-24T12:05:06+00:00",
+          "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "published": "2026-12-24T12:34:55+00:00",
+          "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "published": "2026-12-24T13:45:26+00:00",
+          "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+          "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+          "published": "2026-12-24T12:44:45+00:00",
+          "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Meta's AI glasses are already banned in the world's lowest-lying country",
+          "url": "https://www.phonearena.com/news/meta-ai-glasses-are-already-banned_id185773",
+          "published": "2026-12-24T13:44:42+00:00",
+          "summary": "Yes, that's a Netherlands euphemism.",
+          "signal": {}
+        }
+      ],
+      "id": "c01",
+      "informational_keywords": {
+        "how_to": [
+          "meta how to delete account",
+          "meta how to pronounce",
+          "meta how to contact support",
+          "meta how to enable developer mode",
+          "meta how to add admin",
+          "meta how to delete"
+        ],
+        "what_is": [
+          "what is meta muse",
+          "what is metabolic syndrome",
+          "what is metabolism",
+          "what is metacognition",
+          "what is metadata"
+        ]
+      }
+    },
+    {
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "category": "phone",
+      "prescore": 53.3,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "pixel",
+          "smartphone"
+        ],
+        "tech": [
+          "apple",
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+          "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+          "published": "2026-12-25T01:33:46+00:00",
+          "summary": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s plans for the iPhone in 2027. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker deli",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+          "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
+          "published": "2026-12-24T12:32:38+00:00",
+          "summary": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone . This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design. I expressed my own view back then on what that likely really means, and I’m wondering how much this even matters … more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Apple Home has two new products launching next year, here’s what’s coming",
+          "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
+          "published": "2026-12-23T18:02:27+00:00",
+          "summary": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices. Here’s what’s coming. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+          "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
+          "published": "2026-12-23T15:59:03+00:00",
+          "summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro. more…",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "iPhone 20 Pro: Three new features coming next year",
+          "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
+          "published": "2026-12-23T15:19:29+00:00",
+          "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Rumor says Google will do something unusual to the Pixel 11 line as soon as next week",
+          "url": "https://www.phonearena.com/news/rumor-says-google-will-soon-do-something-unusual-to-the-pixel-11-line_id185779",
+          "published": "2026-12-24T23:17:58+00:00",
+          "summary": "Google is rumored to make a big change to the 2026 Pixel series in the world's second-largest smartphone market.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Pixel 11 series getting costlier by up to Rs 15,000 from January 1",
+          "url": "https://www.gizmochina.com/2026/12/24/pixel-11-series-getting-costlier-by-up-to-rs-15000-from-january-1/",
+          "published": "2026-12-24T16:12:24+00:00",
+          "summary": "Google's Pixel 11 series is getting a price hike of up to Rs 15,000 in India from Jan 1. See the new vs. old prices for every model. The post Pixel 11 series getting costlier by up to Rs 15,000 from January 1 appeared first on Gizmochina .",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "iPhone Duo 2 leak hints at wider iPhone 18 Pro-style camera deco",
+          "url": "https://www.gizmochina.com/2026/12/23/iphone-duo-2-leak-hints-at-wider-iphone-18-pro-style-camera-deco/",
+          "published": "2026-12-23T20:11:24+00:00",
+          "summary": "The larger plateau spans more of the device’s width, mirroring the approach Apple introduced with the iPhone 17 Pro and carried into the 18 Pro models. The post iPhone Duo 2 leak hints at wider iPhone 18 Pro-style camera deco appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c02",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "what is iphone 20 pro max",
+          "what is price of iphone 20 pro max",
+          "what will iphone 20 pro look like",
+          "what is the price of iphone 20 pro",
+          "what is the design of iphone 20 pro max"
+        ]
+      }
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "category": "tech",
+      "prescore": 48.4,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 13.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "published": "2026-12-24T15:40:17+00:00",
+          "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+          "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+          "published": "2026-12-24T11:05:54+00:00",
+          "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
+          "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+          "published": "2026-12-23T12:23:16+00:00",
+          "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators. The federal agency says that the hugely popular children’s gaming app operates illegally, deceives parents, and has seen children subjected to “appalling harms” with “devastating consequences” … more…",
+          "signal": {}
+        }
+      ],
+      "id": "c03"
+    },
+    {
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "category": "ai",
+      "prescore": 45.3,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 19.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "agent"
+        ],
+        "tech": [
+          "tesla"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "published": "2026-12-23T21:09:22+00:00",
+          "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "published": "2026-12-23T19:27:01+00:00",
+          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "Tesla makes its first Cybercab delivery to an external customer",
+          "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+          "published": "2026-12-24T09:29:46+00:00",
+          "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+          "signal": {}
+        }
+      ],
+      "id": "c04"
+    },
+    {
+      "title": "Starknet (STRK) trending on CoinGecko (+20.1% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "solana"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Starknet (STRK) trending on CoinGecko (+20.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/starknet",
+          "published": "2026-12-25T04:54:24.409833+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": 20.133386016470098,
+            "market_cap_rank": 95
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Solana (SOL) trending on CoinGecko (+4.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/solana",
+          "published": "2026-12-25T04:54:24.409860+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": 4.053024852605002,
+            "market_cap_rank": 7
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (+4.6% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-25T04:54:24.409868+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": 4.613937786158057,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Pi Network (PI) trending on CoinGecko (+6.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/pi-network",
+          "published": "2026-12-25T04:54:24.409874+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": 6.483847807092526,
+            "market_cap_rank": 81
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ethena (ENA) trending on CoinGecko (+7.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ethena",
+          "published": "2026-12-25T04:54:24.409879+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": 7.005310621014694,
+            "market_cap_rank": 42
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "ZKsync (ZK) trending on CoinGecko (+2.6% 24h)",
+          "url": "https://www.coingecko.com/en/coins/zksync",
+          "published": "2026-12-25T04:54:24.409883+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": 2.5896650095351657,
+            "market_cap_rank": 290
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "GALA (GALA) trending on CoinGecko (+13.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/gala",
+          "published": "2026-12-25T04:54:24.409888+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 13.394118420720073,
+            "market_cap_rank": 386
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ondo (ONDO) trending on CoinGecko (-0.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ondo-finance",
+          "published": "2026-12-25T04:54:24.409893+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": -0.5351089745780179,
+            "market_cap_rank": 71
+          }
+        }
+      ],
+      "id": "c05"
+    },
+    {
+      "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+      "category": "tech",
+      "prescore": 43.2,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+          "url": "https://www.techmeme.com/261224/p26#a261224p26",
+          "published": "2026-12-25T01:20:00+00:00",
+          "summary": "Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk it posed to websites.﻿",
+          "signal": {}
+        },
+        {
+          "source": "The Verge",
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "published": "2026-12-24T13:08:03+00:00",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+          "signal": {}
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "meta how to delete account",
+          "meta how to pronounce",
+          "meta how to contact support",
+          "meta how to enable developer mode",
+          "meta how to add admin",
+          "meta how to delete"
+        ],
+        "what_is": [
+          "what is meta muse",
+          "what is metabolic syndrome",
+          "what is metabolism",
+          "what is metacognition",
+          "what is metadata"
+        ]
+      }
+    },
+    {
+      "title": "New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline AI",
+      "category": "tech",
+      "prescore": 42.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "gaming",
+          "laptop"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "New 13.3-inch E Ink tablet launches with 300 PPI display, Wi-Fi 7 and offline AI",
+          "url": "https://www.gizmochina.com/2026/12/24/hanvon-m10-max-e-ink-tablet-launched-specs-price/",
+          "published": "2026-12-24T23:56:48+00:00",
+          "summary": "Hanvon has launched a new E Ink tablet called the M10 Max in China. The device focuses on office productivity, document management, and AI-powered features, with an emphasis on data privacy. It is priced at 6,999 yuan ($1,044) and is available on JD.com. Hanvon M10 Max Specifications Also Read Best E-ink Readers and E-notebooks in […] The post New 13.3-inch E Ink tablet launches with 300 PPI displ",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Hisense launches E8T RGB Mini LED TVs with up to 10,000 nits brightness & 360Hz refresh rate",
+          "url": "https://www.gizmochina.com/2026/12/23/hisense-rgb-mini-led-e8t-and-e8t-pro-tvs-launched-specs-price/",
+          "published": "2026-12-23T22:24:46+00:00",
+          "summary": "Hisense has launched its new RGB Mini LED E8T and E8T Pro series TVs in China. The new lineup targets premium home entertainment and gaming setups, with a focus on improved brightness, color accuracy, and motion clarity. Both models come in 75-inch, 85-inch, and 100-inch screen sizes. The standard E8T starts at 12,999 yuan ($1,938), […] The post Hisense launches E8T RGB Mini LED TVs with up to 10,",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Powerful mini PC launched with Core Ultra X7 358H, 64GB RAM, Arc B390 GPU & built-in display",
+          "url": "https://www.gizmochina.com/2026/12/23/minix-eu738-ai-ultra-mini-pc-launched-specs-price/",
+          "published": "2026-12-23T11:55:59+00:00",
+          "summary": "Minix has launched a new high-end mini PC called the EU738-AI Ultra. The device targets professionals and users who need powerful local AI processing capabilities in a compact workstation. It is priced at $2,499. Minix EU738-AI Ultra Specifications The Minix EU738-AI Ultra comes equipped with the Intel Core Ultra X7 358H processor, featuring 16 cores, […] The post Powerful mini PC launched with Co",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Save $2,260 on this RTX 500 laptop — HPZBook 8 G2i has 16-core Core Ultra 7, 48GB RAM and PCIe 5.0 SSD for just $2,099 but the deal ends in 12 hours",
+          "url": "https://www.techradar.com/computing/gaming-laptops/save-usd2-260-on-this-rtx-500-laptop-hpzbook-8-g2i-has-16-core-core-ultra-7-48gb-ram-and-pcie-5-0-ssd-for-just-usd2-099-but-the-deal-ends-in-12-hours",
+          "published": "2026-12-24T16:47:39+00:00",
+          "summary": "For creative professionals, the Legion Pro 7i holds nothing back",
+          "signal": {}
+        }
+      ],
+      "id": "c07"
+    },
+    {
+      "title": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
+      "category": "tech",
+      "prescore": 40.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Roku is pushing Fox streaming apps hard on home screen after $22 billion acquistion",
+          "url": "https://www.androidauthority.com/roku-home-screen-promoting-fox-3749859/",
+          "published": "2026-12-23T21:06:02+00:00",
+          "summary": "It hasn’t taken long for Roku’s new owner to make its presence felt.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
+          "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
+          "published": "2026-12-24T20:41:10+00:00",
+          "summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "This 11-inch iPad Air M4 deal wipes out Apple’s $150 price hike",
+      "category": "tech",
+      "prescore": 40.0,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 0.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 36.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "wearable"
+        ],
+        "tech": [
+          "apple",
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "This 11-inch iPad Air M4 deal wipes out Apple’s $150 price hike",
+          "url": "https://www.androidauthority.com/ipad-air-m4-11-inch-deal-3749790/",
+          "published": "2026-12-23T16:25:03+00:00",
+          "summary": "Apple's midrange tablet is back down to $599.99 on Amazon, close to what it cost at launch.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "You can once again grab the iPad Air M4 at its Cyber Monday price",
+          "url": "https://www.phonearena.com/news/ipad-air-m4-13-inch-cyber-monday-bargain_id185753",
+          "published": "2026-12-23T10:11:48+00:00",
+          "summary": "This powerful iPad is a dream come true at $150 off.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Garmin Forerunner 70 is impossible to resist at this price",
+          "url": "https://www.phonearena.com/news/garmin-forerunner-70-great-price_id185746",
+          "published": "2026-12-23T06:45:37+00:00",
+          "summary": "Amazon is making this budget wearable a dream come true.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Lenovo Yoga Tab Gen 2 vs iPad Air 11 (2026): Which Tablet Should You Buy?",
+          "url": "https://www.gizmochina.com/2026/12/23/lenovo-yoga-tab-gen-2-vs-ipad-air-11/",
+          "published": "2026-12-23T15:42:10+00:00",
+          "summary": "Lenovo Yoga Tab Gen 2 and Apple iPad Air 11 (2026) offer two different approaches to the tablet experience. Lenovo focuses on display quality, battery capacity and multimedia features, while Apple brings its powerful M4 processor and established iPadOS ecosystem. Interestingly, Lenovo offers a higher-resolution 144Hz display, a larger battery and expandable storage. The iPad […] The post Lenovo Yo",
+          "signal": {}
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "How to watch the 2026 NFL Christmas games without cable",
+      "category": "tech",
+      "prescore": 38.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 8.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How to watch the 2026 NFL Christmas games without cable",
+          "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+          "published": "2026-12-24T10:00:00+00:00",
+          "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch NFL Christmas Day games 2026: FREE streams, TV channels, schedule",
+          "url": "https://www.techradar.com/how-to-watch/american-football/nfl-christmas-day-2026-free",
+          "published": "2026-12-24T16:00:00+00:00",
+          "summary": "All the ways to watch NFL Christmas Day games 2026 live streams for free, as Green Bay vs Chicago and Los Angeles vs Seattle headline the triple-header.",
+          "signal": {}
+        }
+      ],
+      "id": "c10"
+    },
+    {
+      "title": "CHUWI Starts Global Sales of the UniBox Series with a 192GB Local AI Mini PC",
+      "category": "ai",
+      "prescore": 37.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 14.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "CHUWI Starts Global Sales of the UniBox Series with a 192GB Local AI Mini PC",
+          "url": "https://www.gizmochina.com/2026/12/24/chuwi-starts-global-sales-of-the-unibox-series-with-a-192gb-local-ai-mini-pc/",
+          "published": "2026-12-24T02:22:48+00:00",
+          "summary": "CHUWI has officially started global sales of its UniBox series, led by the UniBox AI495 Pro. Built around AMD’s Ryzen AI MAX+ PRO 495 processor and packed into a 2.9-liter chassis, the mini workstation is designed to run large language models locally with up to 192GB of unified memory, reducing reliance on cloud infrastructure for […] The post CHUWI Starts Global Sales of the UniBox Series with a ",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Powerful mini PC launches with up to 192 GB RAM and Ryzen AI Max+ Pro 495 processor",
+          "url": "https://www.gizmochina.com/2026/12/23/powerful-mini-pc-launches-with-up-to-192-gb-ram-and-ryzen-ai-max-pro-495-processor/",
+          "published": "2026-12-23T10:37:24+00:00",
+          "summary": "Chuwi launches the Unibox AI495 Pro and AI395 mini PCs with up to 192 GB RAM, Ryzen AI Max+ processors, and OCuLink. Starting at $3,799. The post Powerful mini PC launches with up to 192 GB RAM and Ryzen AI Max+ Pro 495 processor appeared first on Gizmochina .",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Geekom's A9 Mega mini PC with Ryzen AI Max+ 395 is $400 off with our code",
+          "url": "https://www.techradar.com/pro/this-machine-rivals-ai-workstations-costing-almost-usd2-000-more-geekom-a9-mega-ai-mini-pc-packs-a-massive-128gb-of-memory-and-our-exclusive-code-knocks-usd400-off",
+          "published": "2026-12-24T14:30:00+00:00",
+          "summary": "Geekom's powerful A9 Mega AI mini PC comes with 128GB of memory and is $400 cheaper with our exclusive code.",
+          "signal": {}
+        }
+      ],
+      "id": "c11",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "what is the best ai mini pc",
+          "what is otto ai mini computer",
+          "purpose of mini pc",
+          "what is mini pc used for",
+          "how does a mini pc work"
+        ]
+      }
+    },
+    {
+      "title": "Casio hit by third-party data breach exposing customer details",
+      "category": "tech",
+      "prescore": 37.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "data breach"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Casio hit by third-party data breach exposing customer details",
+          "url": "https://www.gizmochina.com/2026/12/23/casio-confirms-data-breach-affecting-its-official-casio-and/",
+          "published": "2026-12-23T15:57:08+00:00",
+          "summary": "Casio has disclosed a data breach that exposed the personal information of customers across multiple markets. The incident involves Yotpo, a third-party service provider that Casio uses to manage product reviews on its online stores. According to Casio, an unauthorized party gained access to Yotpo’s systems on December 10, 2026. The company received notification of […] The post Casio hit by third-",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "IKEA confirms some customer details exposed following data breach at third-party provider",
+          "url": "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider",
+          "published": "2026-12-24T13:05:00+00:00",
+          "summary": "Reviewed that IKEA nightstand? Well, now cybercrooks have your email.",
+          "signal": {}
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+      "category": "phone",
+      "prescore": 37.0,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 7.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 16.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+          "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
+          "published": "2026-12-24T12:53:40+00:00",
+          "summary": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau. A leaker has now posted a photo of some far higher quality dummy models, and I really love the minimalist design … more…",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "Here's our best look yet at the iPhone 18, iPhone 18e, and iPhone Air 2 before launch",
+          "url": "https://www.phonearena.com/news/iphone-18-iphone-18e-iphone-air-2-dummy-unit_id185771",
+          "published": "2026-12-24T10:28:41+00:00",
+          "summary": "Three upcoming iPhones, three totally different camera designs.",
+          "signal": {}
+        }
+      ],
+      "id": "c13",
+      "informational_keywords": {
+        "how_to": [
+          "iphone 18 how to turn off screen",
+          "iphone 18 how to screenshot",
+          "iphone 18 how to turn on ringer",
+          "iphone 18 how to turn off",
+          "iphone 18 how to silence",
+          "iphone 18 how to turn on vibrate"
+        ],
+        "what_is": [
+          "what is iphone 18 made of",
+          "what is iphone 18 pro max made of",
+          "what is iphone 18 pro made of",
+          "what is iphone 18e",
+          "what is iphone 18 pro max"
+        ]
+      }
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "category": "ai",
+      "prescore": 36.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 6.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 1134,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 17.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "published": "2026-12-24T11:33:09+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 1134,
+            "hn_comments": 694
+          }
+        }
+      ],
+      "id": "c14",
+      "informational_keywords": {
+        "how_to": [
+          "nvidia how to pronounce",
+          "nvidia how to roll back driver",
+          "nvidia how to clear shader cache",
+          "nvidia how to update drivers",
+          "nvidia how to turn on fps counter",
+          "nvidia how to clip"
+        ],
+        "what_is": [
+          "what is nvidia stock",
+          "what is nvidia trading at",
+          "what is nvidia stock today",
+          "what is nvidia trading at today",
+          "what is nvidia scandal"
+        ]
+      }
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "category": "tech",
+      "prescore": 35.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 3.8,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 226,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "amazon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "published": "2026-12-24T21:58:46+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 226,
+            "hn_comments": 68
+          }
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "category": "ai",
+      "prescore": 35.1,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": -15,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [
+        {
+          "date": "2026-12-24",
+          "title": "Sam Altman proposes a federal AI agency that could cap how smart AI gets"
+        }
+      ],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "published": "2026-12-23T22:19:38+00:00",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "'This is an urgent moment for AI': OpenAI CEO Sam Altman says a new federal agency is needed to help regulate AI — claims security \"requires the attention of the federal government\"",
+          "url": "https://www.techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+          "published": "2026-12-24T19:05:00+00:00",
+          "summary": "The US government needs to help police the development of AI to ensure controls, OpenAI CEO Sam Altman surprisingly claims.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+          "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+          "published": "2026-12-24T09:55:58+00:00",
+          "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee th",
+          "signal": {}
+        }
+      ],
+      "id": "c16",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is airline chicken",
+          "what is airplane mode"
+        ]
+      }
+    },
+    {
+      "title": "1. JadeAudio Announces the GIGAS 2 Portable Headphone Amplifier at $76.99 - PCMag Middle East",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "1. JadeAudio Announces the GIGAS 2 Portable Headphone Amplifier at $76.99 - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmYwM3lzd0lQWlFlMHlWR0M1bHlPSS1fZ09BNzFkZEdOOXNjaWNQQTJZbWVrTzVhbVE2VmpQbXhqWkRRSjY3VTRVRXdISlBGTmFReUhxVmVKVzlXWVhPNGNiTUY5ZlZ0UnllWVh0OFlVS3RJNXYyVXBsM0NNNVRCelNPT3RoWTNvWWtjXzRtZmVqZzR3aF82elBacVpzSVJxOWNjZWRhX2s?oc=5",
+          "published": "2026-12-25T04:38:40+00:00",
+          "summary": "1. JadeAudio Announces the GIGAS 2 Portable Headphone Amplifier at $76.99 PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 20.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android",
+          "samsung",
+          "galaxy",
+          "one ui"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNckMwellyX0V0UXFwLWRuQms4UWdQR3BEU3FxV1hqV2dVSVdPZWdJdmx0YWt4OWg2dHBDT0JrQUlfYkZxaGVpek0tMW1ySTdHUDI0QmJzaEs2OEs1V2s0VzV5cXctT0k1THJkOENTZ2JRREt6YlBib1BsbjcxZ3B4ZmhtN3FiR3VGeTc4QUsyd9IBiwFBVV95cUxNYzBqejdzbGVkV0ZDWDN1Y2ZHOHYxajBMNERUR1JLR2U3UUZyUHZ5eF9YcUVwc3BCVkNLbzBXT0RvVzgxVkNIb1F1MHMyUklIR2EzVzR2ZThnbmZXTlhxV1Ewdlh0SEVydzNzNnkwRnlWTTk4bTNvOHozanBFVjQ3azBEX0ljRTl3c1E4?oc=5",
+          "published": "2026-12-24T08:22:02+00:00",
+          "summary": "Samsung Galaxy S23 FE finally gets One UI 9 beta - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "Android Authority",
+          "title": "New Galaxy S23 FE One UI 9 beta builds suggest Android 17 is still on course (Update: It’s live)",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s23-fe-one-ui-9-beta-builds-3749611/",
+          "published": "2026-12-23T11:42:44+00:00",
+          "summary": "Samsung still owes Galaxy S23 FE owners one major OS upgrade.",
+          "signal": {}
+        }
+      ],
+      "id": "c18",
+      "informational_keywords": {
+        "how_to": [
+          "samsung galaxy s23 fe how to turn off",
+          "samsung galaxy s23 fe how to factory reset",
+          "samsung galaxy s23 fe how to restart",
+          "samsung galaxy s23 fe how to screenshot",
+          "how to reset samsung galaxy s23 fe",
+          "how to unlock samsung galaxy s23 fe"
+        ],
+        "what_is": [
+          "what is samsung galaxy s23 fe 5g",
+          "what size is samsung galaxy s23 fe",
+          "what is a samsung galaxy s23 fe worth",
+          "what year is samsung galaxy s23 fe",
+          "what android version is samsung galaxy s23 fe"
+        ]
+      }
+    },
+    {
+      "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+          "url": "https://www.techmeme.com/261224/p27#a261224p27",
+          "published": "2026-12-25T03:50:00+00:00",
+          "summary": "Bloomberg : Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. founder Masayoshi Son …",
+          "signal": {}
+        }
+      ],
+      "id": "c19"
+    },
+    {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 4.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 21.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex",
+          "starlink"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "The Verge",
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "published": "2026-12-23T21:40:44+00:00",
+          "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+          "signal": {}
+        },
+        {
+          "source": "Engadget",
+          "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+          "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+          "published": "2026-12-24T07:53:55+00:00",
+          "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+          "signal": {}
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Huawei nova 17 View design revealed ahead of January 5 debut - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 3.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 22.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ],
+        "tech": [
+          "5g"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Huawei nova 17 View design revealed ahead of January 5 debut - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHVuTGh6Q0t5bktsT0JTUWJNeW5qZzBUQ3dvSTFYTkJQdHBZYmppX2xneGVQbk1HNXBoQlVmVmFJcF9GSU00bXBtcl9nQUNnRTJuaGdNYkpyMjY1cTVma2JSQmdoTTVQNnM5Q0tSUS1idEFyQ2dLRHBTc0lnbXNHQ2xlazNDdXFjakF1bWRhNWY2dFVNUGwzVDZ4NnYzaDNiWUHSAZ4BQVVfeXFMTkZsSGxFa1hLQWQ0ZnhxNnVzV3d1SEEzYlp4RV9Ua0plaFlzTDJSa3VidUhaS2gtUUN2UVVzQm1wakZ1TlZIWTI3ZFYtRVRNOFM3cWx3SHkwNGNjZkVnZlVxSFZ0RGVIUl82UGVyV2ZwWmlvOGthcGxKZ1ZuVUhGSmtfck44a3p0SWhPbTVmRlF2eGtCZUxSX3ZGM01FZHc?oc=5",
+          "published": "2026-12-24T06:40:02+00:00",
+          "summary": "Huawei nova 17 View design revealed ahead of January 5 debut - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "REDMI Note 17 Aura Edition gets January 5 launch date with vegan leather design and 108 MP camera",
+          "url": "https://www.gizmochina.com/2026/12/24/redmi-note-17-aura-edition-gets-january-5-launch-date-with-vegan-leather-design-and-108-mp-camera/",
+          "published": "2026-12-24T05:14:56+00:00",
+          "summary": "The phone also features a curved display with a centered punch-hole for the front camera, creating a more premium silhouette than the flat-panel standard REDMI Note 17 5G. The post REDMI Note 17 Aura Edition gets January 5 launch date with vegan leather design and 108 MP camera appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c21",
+      "informational_keywords": {
+        "how_to": [
+          "huawei how to pronounce",
+          "huawei how to say",
+          "huawei how to buy in usa",
+          "huawei how to buy",
+          "huawei how to invest",
+          "huawei how to connect earbuds"
+        ],
+        "what_is": [
+          "what is huawei's flagship phone",
+          "what is huawei hicar",
+          "what is huawei phone",
+          "what is huawei known for",
+          "what is huawei cloud"
+        ]
+      }
+    },
+    {
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "category": "tech",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.6,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 34,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+          "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+          "published": "2026-12-25T01:04:56+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 34,
+            "hn_comments": 4
+          }
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "6 of the biggest crypto security questions this year",
+      "category": "crypto",
+      "prescore": 33.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.1
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "6 of the biggest crypto security questions this year",
+          "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-25T01:49:00+00:00",
+          "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+          "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-24T02:53:07+00:00",
+          "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+          "signal": {}
+        }
+      ],
+      "id": "c23",
+      "informational_keywords": {
+        "how_to": [
+          "crypto how to invest",
+          "crypto how to buy",
+          "crypto how to use",
+          "crypto how to withdraw money",
+          "crypto how to make money"
+        ],
+        "what_is": [
+          "what is cryptocurrency",
+          "what is cryptography",
+          "what is crypto mining",
+          "what is cryptocurrency and how does it work",
+          "what is cryptosporidium"
+        ]
+      }
+    },
+    {
+      "title": "Your WhatsApp messages are getting protection against a future threat - GSMArena.com news - GSMArena.com",
+      "category": "tech",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "whatsapp"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Your WhatsApp messages are getting protection against a future threat - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdU5paHZsUWFveC1iR3ZxX0tGY0QxZDY2eTlfM1pmYkZWTG9XNHBRMHpwLTczZUh3UTZtTGNhdXRjNzB6TnBJVE1Tcjc3UGltOGRBYWd4VzM0Vm12bjA4Q1R1M092RDYwRktkYXdORGJmZTQ1Zzcyc1FvbVJWWWo1YzdqSVlIdkg1RzFESUF4OEkzdG84Nml3NkZveDIteDJFc3ljbFV4c2VfMmlad1HSAaoBQVVfeXFMTkE3OG1FZXR5VGhDUG5kYk9OeUFCNmZDdnlSbnpCWExMekxNRTNSeWc5WHdEXzl6UjFCUWlfNzNiOWNuLXRRRW9fMEZkWWRUZUkyQkxFVUlSV0JsM0JKQWdUNk1DTkFuclAzNHhwRmJzMjJabTN6bThHM0d3Tk9ESjJLMjlMZ1RLa0dNR21BMUU2UjVERnlwekJUbUk4U2dKSFhKdm5xaUNBdUE?oc=5",
+          "published": "2026-12-25T01:21:02+00:00",
+          "summary": "Your WhatsApp messages are getting protection against a future threat - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Compare Oppo Reno16 (China) vs. Oppo Reno17 Pro (China) - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oppo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Vivo V80 vs OPPO Reno17 Pro: The Cheaper Phone Is Smaller, Faster and Only Sold in China",
+          "url": "https://memeburn.com/vivo-v80-vs-oppo-reno17-pro/",
+          "date": "2026-12-06T09:47:14+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Oppo Reno16 (China) vs. Oppo Reno17 Pro (China) - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yZ2JybzhkaWo3V0VMTWpSc2p5UlAzcjgtaEZFb1RyY1VNX1VJaUVybG9wcXRtRW1hWm9WWWhaam40SmpIR2NLVlY3Z2Z2enBQcDYtSUZrUENxbS1PRlpXV1FqM3cwQmhJcTFQTDlVdnlUM0dqdmc?oc=5",
+          "published": "2026-12-25T01:24:06+00:00",
+          "summary": "Compare Oppo Reno16 (China) vs. Oppo Reno17 Pro (China) GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Oppo Reno17 Pro (China) vs. Oppo Reno16 (China) - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yS0J3V050MzAwSFZQREFpOVN3OUJfMXNSaGl0bmpNT00yaHBjc1FlZno3T0hfU0Q3UkswNURhcy1GSDV1c1hHb3lpdmZCbEhwaG9TZFp0SjNvaUJVa2c5MENrRllPU2lxWl9iUFU5ODIxbjF4TVE?oc=5",
+          "published": "2026-12-25T00:58:30+00:00",
+          "summary": "Compare Oppo Reno17 Pro (China) vs. Oppo Reno16 (China) GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c25",
+      "informational_keywords": {
+        "how_to": [
+          "oppo reno 16 how to switch off",
+          "oppo reno 16 how to restart",
+          "oppo reno 16 today price",
+          "oppo reno 16 to",
+          "how to see oppo model",
+          "how to check oppo model"
+        ],
+        "what_is": [
+          "what is oppo reno 16",
+          "what is price oppo reno 16",
+          "what is the price of oppo reno16",
+          "what is oppo known for",
+          "what are the features of oppo phone",
+          "is oppo safe"
+        ]
+      }
+    },
+    {
+      "title": "Xiaomi Poco X8 Pro Max - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Xiaomi Poco X8 Pro Max - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jb19zcUZyUlRldG04cjlZSW9jRUFoam1JSHFwNlJWdXlWbFBqMWcyZlJZaDNYcmJZQlhOc2dSV0NBc0FTMm1qU0dCYkllUVJ0b0MxUGtlNmZOSmRxRzlHOVd4VXVRb1FxZjJHZWZtSElsWGxhclE?oc=5",
+          "published": "2026-12-25T01:00:47+00:00",
+          "summary": "Xiaomi Poco X8 Pro Max GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "ZTE nubia Z90 - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "ZTE nubia Z90 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zQXhYRmNEcENabHY2Z2lPVFdLNlg2aVhiVXdxaXpIcUVVUWU1U3VOb3NITkI3eWRWdU0zT1RYU3BIaVoydnV4bURBVlpVSTFsMHdmUm5ONWRlSm9zY2NsZklUdkYxZDJIOU9PNzM5SVZ4VWozSnc?oc=5",
+          "published": "2026-12-25T01:00:48+00:00",
+          "summary": "ZTE nubia Z90 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "Compare Tecno Spark 50s vs. Tecno Pova 8 - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "tecno"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Tecno Spark 50s vs. Tecno Pova 8 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51S3R0NUZIVnc0eTRXVEhTZ3I2akxlRG5lLUNrLW1VaDk0akFuT19SeENENEo2YlVtVXEwYUI2X1FYamJzdUNRZkJQNzZiMjJBTks3YjJHSDNCYjZ2S1dOcVBXZU8td01TQWpTT2Nhc2RsbWw1UUE?oc=5",
+          "published": "2026-12-25T00:58:30+00:00",
+          "summary": "Compare Tecno Spark 50s vs. Tecno Pova 8 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Compare Xiaomi 13 Ultra vs. Xiaomi 14 - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi 13 Ultra vs. Xiaomi 14 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HV0JoRm9HUkRxdkE1Wm81SnpRU1IyV0dsTkYyRE5JcHlNX2dFdmRURFhnT1Rqb3A1UnBrRFRPQnFDbGI1QUcwbFFwVXc4MDNuc1oyaURMTzBocjR4STU3c1p5WGdSNWpfRnlucFJncUVQQUZGaEE?oc=5",
+          "published": "2026-12-25T00:58:30+00:00",
+          "summary": "Compare Xiaomi 13 Ultra vs. Xiaomi 14 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "More AI data center pollution concerns — report warns 130 American gas plants could rival entire 2024 emissions from Canada",
+      "category": "ai",
+      "prescore": 32.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.2
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "More AI data center pollution concerns — report warns 130 American gas plants could rival entire 2024 emissions from Canada",
+          "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada",
+          "published": "2026-12-25T00:40:00+00:00",
+          "summary": "America's AI expansion could drive 130 proposed gas power projects, potentially producing emissions comparable to Canada's annual greenhouse gas output.",
+          "signal": {}
+        }
+      ],
+      "id": "c30",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is airline chicken",
+          "what is airplane mode"
+        ]
+      }
+    },
+    {
+      "title": "Quordle hints and answers for Friday, December 25 (game #1796)",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Friday, December 25 (game #1796)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-25-december-2026",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Friday, December 25 (game #1293)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-25-december-2026",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Friday, December 25 (game #1027)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-25-december-2026",
+          "published": "2026-12-25T00:00:00+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Honor refreshes Win H7 2026 gaming laptop with Intel Core Ultra 7 251HX & RTX 5060 GPU",
+      "category": "tech",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor"
+        ],
+        "tech": [
+          "gaming",
+          "laptop",
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Honor refreshes Win H7 2026 gaming laptop with Intel Core Ultra 7 251HX & RTX 5060 GPU",
+          "url": "https://www.gizmochina.com/2026/12/24/honor-win-h7-2026-intel-core-ultra-7-251hx-launched-specs-price/",
+          "published": "2026-12-24T22:57:10+00:00",
+          "summary": "Honor has released an updated version of its Win H7 2026 gaming laptop, now available on JD.com. The main change in this revision is the processor. Honor has replaced the Intel Core i7-14650HX from the original release earlier this year with a newer Intel Core Ultra 7 251HX chip. This processor is paired with an […] The post Honor refreshes Win H7 2026 gaming laptop with Intel Core Ultra 7 251HX &",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "TCL launches flagship C12M SQD-Mini LED TVs with 6,500 nits brightness & 300Hz refresh rate",
+          "url": "https://www.gizmochina.com/2026/12/23/tcl-c12m-sqd-mini-led-tv-launched-specs-price/",
+          "published": "2026-12-23T23:03:30+00:00",
+          "summary": "TCL has released its C12M SQD-Mini LED TV series in China. The lineup is currently available on JD.com, starting at 14,999 yuan ($2,236) for the 65-inch model. The series scales up to a 98-inch version priced at 31,999 yuan ($4,772), and the company plans to introduce a 115-inch model at CES 2027. TCL C12M SQD-Mini […] The post TCL launches flagship C12M SQD-Mini LED TVs with 6,500 nits brightness",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "Quote of the day by Cisco president Jeetendra Patel: \"70% of our portfolio will be 100% written with AI\"",
+      "category": "ai",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Quote of the day by Cisco president Jeetendra Patel: \"70% of our portfolio will be 100% written with AI\"",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development",
+          "published": "2026-12-24T23:00:00+00:00",
+          "summary": "AI has been incredibly popular in the development space, but has its popularity translated into usefulness?",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "category": "ai",
+      "prescore": 31.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+          "url": "https://www.techmeme.com/261224/p25#a261224p25",
+          "published": "2026-12-24T22:35:01+00:00",
+          "summary": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real deal.",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "Galaxy Fit 4 retail leak shares images and spec details",
+      "category": "phone",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 1.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 26.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Galaxy Fit 4 retail leak shares images and spec details",
+          "url": "https://www.androidauthority.com/galaxy-fit-4-early-retail-listing-3749822/",
+          "published": "2026-12-23T19:43:53+00:00",
+          "summary": "Galaxy Fit 4 has shown up unexpectedly in an early retail listing.",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Samsung Galaxy Fit 4 price and full specs leak through early retail listing",
+          "url": "https://www.gizmochina.com/2026/12/24/samsung-galaxy-fit-4-price-and-full-specs-leak-through-early-retail-listing/",
+          "published": "2026-12-24T02:22:42+00:00",
+          "summary": "Samsung‘s fitness tracker lineup may be getting a more expensive successor. The Galaxy Fit 4 has appeared on an Azerbaijani retailer’s website ahead of its official announcement, revealing its price, renders and a detailed specification sheet. The retailer Seven Space has listed the black Galaxy Fit 4 for 159.99 Azerbaijani manats (~$94). Meanwhile, the fitness […] The post Samsung Galaxy Fit 4 pr",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
+      "category": "ai",
+      "prescore": 31.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "China's supercomputer champion looks to break US AI hegemony with first 288GB GPU",
+          "url": "https://www.techradar.com/pro/chinas-supercomputer-champion-looks-to-break-us-ai-hegemony-with-first-288gb-gpu",
+          "published": "2026-12-24T22:10:00+00:00",
+          "summary": "Hygon's DCU-4G matches Nvidia's B300 on memory but trails on compute, which leaves software to make a somewhat daunting sale",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Software & Service Reviews From Our Experts - PCMag",
+      "category": "tech",
+      "prescore": 31.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.8
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Software & Service Reviews From Our Experts - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpZzVxdVQtNTJGSTJ6Tlh6QUlvQlJtcGpXakVpb0JEa1I3dHFwUllMU0xJcHZOLVJVbUpwRGpZeUVZbGRjYjNRc2ZIN1p4WmZqLUUySFZqc18tWTdEUW8w?oc=5",
+          "published": "2026-12-24T22:05:37+00:00",
+          "summary": "Software & Service Reviews From Our Experts PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Computers & Electronic Reviews From Our Experts - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GaUdjNXI1ZlFGOEVDbTlXYWFXbGMxcjA5SU0xMl9kTG9DVWViQVR2YXFpVmNFTDhuUTI3QlBFUFRpS1RWaHA4d3N2ZlVhRmtWWEszcG00NE5NU09KVkE3dFB4Mms?oc=5",
+          "published": "2026-12-24T18:31:44+00:00",
+          "summary": "Computers & Electronic Reviews From Our Experts PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "category": "tech",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.0
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+          "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+          "published": "2026-12-24T21:52:13+00:00",
+          "summary": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "TechRadar Gaming's favorite gaming devices of 2026 — top personal picks from our writers from this year's gear",
+      "category": "tech",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "TechRadar Gaming's favorite gaming devices of 2026 — top personal picks from our writers from this year's gear",
+          "url": "https://www.techradar.com/gaming/techradar-gamings-favorite-gaming-devices-of-2026-top-personal-picks-from-our-writers-from-this-years-gear",
+          "published": "2026-12-24T22:00:00+00:00",
+          "summary": "Our favorite gaming hardware of the year, including everything from ANC headsets to top-tier mice.",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "Last-Minute Holiday Deals at Best Buy: Save on Apple, Samsung, and Shark - PCMag",
+      "category": "tech",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Last-Minute Holiday Deals at Best Buy: Save on Apple, Samsung, and Shark - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjlWamJHbGVvU0xxOUpPVjB0c3VXSWViWS1lSkppQkJtZ0lieVZPNmZwdnFvX3Y3QWlNREdPM1pSVHFnWDAtNkZBU3Z1Q2x1NmExY0t2UWNGTWEyeUJaSlozdU5sa3FPa1c3QUUxN0NsUXk1Vk5UWnRDXzdGZHpfS3pyVWVFYlJrRGpiWkdNS21CUUhPWVE?oc=5",
+          "published": "2026-12-24T04:57:59+00:00",
+          "summary": "Last-Minute Holiday Deals at Best Buy: Save on Apple, Samsung, and Shark PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "The Latest and Best Deals - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE16MlRQMjQ3ZmJVVjY5TXktVlp4UXVtTDlkb2R4RjVaNVRWc2lwSjJOZ09qU1luVGhVQTg5Qk53SHU?oc=5",
+          "published": "2026-12-24T21:57:04+00:00",
+          "summary": "The Latest and Best Deals PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews - PCMag",
+      "category": "tech",
+      "prescore": 31.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.2
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJSUZJWHd4clFXYk1RaGFad0wtTjhRZXpkLWNpTjlpeFRWb3Ria1IxWGF2THVZbDhQQlAtU1RBRTNnVVFZb1dRYkRmUzNwMkJuTFFZUlBMTQ?oc=5",
+          "published": "2026-12-24T21:44:41+00:00",
+          "summary": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "SpaceX already proving to be a fiercer rival to AT&T and Verizon than T-Mobile",
+      "category": "tech",
+      "prescore": 31.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "spacex"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "SpaceX already proving to be a fiercer rival to AT&T and Verizon than T-Mobile",
+          "url": "https://www.phonearena.com/news/spacex-at-t-t-mobile-verizon-2026_id185761",
+          "published": "2026-12-24T21:25:50+00:00",
+          "summary": "SpaceX is making AT&T and Verizon do something T-Mobile couldn't.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+      "category": "phone",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "ios"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+          "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+          "published": "2026-12-24T21:04:38+00:00",
+          "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "'This new AI risk solidifies the need to move to PQC more quickly': Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+      "category": "ai",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ],
+        "tech": [
+          "microsoft"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Ripple Moves Its XRP Quantum Deadline to 2027, and the Push Came From AI Rather Than Quantum Computers",
+          "url": "https://memeburn.com/ripple-moves-its-xrp-quantum-deadline-to-2027/",
+          "date": "2026-12-07T02:44:18+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "'This new AI risk solidifies the need to move to PQC more quickly': Microsoft says stronger cryptography could be the key to staying safe from AI-boosted cyberattacks — and moves its target for building 'quantum-safe' products to the end of 2027",
+          "url": "https://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks",
+          "published": "2026-12-24T21:05:00+00:00",
+          "summary": "Microsoft accelerates its post-quantum cryptography deadline to 2027 as artificial intelligence discoveries introduce additional risks to existing encryption systems.",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "4 new Tesla models making their debut in 2027",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "tesla"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "4 new Tesla models making their debut in 2027",
+          "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+          "published": "2026-12-24T21:00:00+00:00",
+          "summary": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Lawnchair's new beta adds bigger screen support with a Pixel feel on the Galaxy Z Fold 8 and others",
+      "category": "phone",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy",
+          "pixel",
+          "one ui"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Lawnchair's new beta adds bigger screen support with a Pixel feel on the Galaxy Z Fold 8 and others",
+          "url": "https://www.phonearena.com/news/lawnchairs-new-beta-adds-bigger-screen-support-with-a-pixel-feel-on-the-galaxy-z-fold-8-and-others_id185780",
+          "published": "2026-12-24T20:59:56+00:00",
+          "summary": "The Pixel-style launcher finally fits big screens, and One UI gets a new rival.",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "How to watch Harry Potter and the Philosopher's Stone online for free —stream wizarding world TV show online from anywhere",
+      "category": "tech",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "How to watch Harry Potter and the Philosopher's Stone online for free —stream wizarding world TV show online from anywhere",
+          "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-harry-potter-and-the-philosophers-stone-online-for-free-stream-wizarding-world-tv-show-online-from-anywhere",
+          "published": "2026-12-24T21:00:00+00:00",
+          "summary": "The boy who lived heads to Hogwarts in debut season of big budget JK Rowling adaptation. Here's how to watch Harry Potter and the Philosopher's Stone online and from anywhere.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Celebrity Parlour Games with Miranda Hart online – Stream from anywhere for free",
+          "url": "https://www.techradar.com/how-to-watch-celebrity-parlour-games-with-miranda-hart-online",
+          "published": "2026-12-24T19:30:00+00:00",
+          "summary": "Miranda Hart turns back the clock for an evening of traditional Victorian Christmas games with a host of famous faces. Here's how to watch Celebrity Parlour Games with Miranda Hart online from anywhere and for free on BBC iPlayer in the UK.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch the 2026 All Creatures Great and Small Christmas Special — Stream from anywhere for free",
+          "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-2026-all-creatures-great-and-small-christmas-special-stream-from-anywhere-for-free",
+          "published": "2026-12-24T19:00:00+00:00",
+          "summary": "It's time to celebrate Christmas in Darrowby. Here, we explain how to watch All Creatures Great and Small for FREE.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Would I Lie to You? at Christmas 2026 online – it's free on BBC iPlayer",
+          "url": "https://www.techradar.com/how-to-watch-would-i-lie-to-you-at-christmas-2026-online",
+          "published": "2026-12-24T18:00:00+00:00",
+          "summary": "Four celebrity guests join Rob Brydon, Lee Mack and David Mitchell for a festive battle of fact and fiction – here's how to watch Would I Lie to You? at Christmas online from anywhere and for free.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Together at Christmas 2026 online for FREE",
+          "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-together-at-christmas-2026",
+          "published": "2026-12-24T17:30:00+00:00",
+          "summary": "The Princess of Wales hosts her annual festive gathering at Westminster Abbey — here's how to watch Together at Christmas 2026 online and for free, from anywhere.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Carols from King's 2026 for FREE from anywhere",
+          "url": "https://www.techradar.com/how-to-watch-carols-from-kings-2026",
+          "published": "2026-12-24T15:00:00+00:00",
+          "summary": "Here's how to watch Carols from King's 2026 free from anywhere, as the choir of King's College, Cambridge, celebrates Christmas Eve with traditional carols and festive readings.",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More - PCMag",
+      "category": "ai",
+      "prescore": 31.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUEJJYzJsUktCU3NXc29NRFFZbF9DMU9vazk0WEJjc1haOHlHeXZrOGVzV2lFeHFXLUs1NlpnLUxXeXZNVnNmZi03aWVWb0NES1dJd1dCOVAyX3ZTNkhLTEZVcDJRSEdjRTZjYXhsRTFJTDhOZ2ZRZDBfZnItUjdPXzMyNUpqaHBJMEN4OW9KVzlnampxS2pB?oc=5",
+          "published": "2026-12-24T21:00:32+00:00",
+          "summary": "Land 5 Lifetime AI Tools for $50: Voice Cloning, Dictation, and More PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "category": "ai",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "agents"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+          "url": "https://www.techmeme.com/261224/p24#a261224p24",
+          "published": "2026-12-24T20:30:01+00:00",
+          "summary": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work …",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "Samsung's smart ring patent fight with Oura just got pushed into next year - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Samsung's smart ring patent fight with Oura just got pushed into next year - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM3JyNEhwWG8wMV9UQ2I1MUFtRERudVVmdzFBeFMzWFhXZmJqRW84UllZa1VwYmJIS0lxU1A2TlZEcGtfSGpXTG1lUGlPLUk2S2FzbGhXUHoxaXJ4Z3dIY0REVWxsLTFJb1RrLUFSSk9pSzlJc2dYXzU3OHFxbF9UUHNuX04yaHZMRFZHbGpFZFk4SGpXb1ZRZi13SXNUUUpRQksyZlFnTFNFdHJrWm4yb01mQdIBrwFBVV95cUxQY0JCWmVQTEc3c3BXYnU1OXM3REpuTHFjLTFrNW52N09GZEtFNFdIQVNZdVotaDJmcWRpaUJuVHNkWTZWRXF3c0dvWThUTnpGMFZzdmlrM3FBNHVHeXAxYzZwel80NjQ3LU01b0FlVDdIbmlNYWdqNHhuQlF6elo0bnNEeFBfV0VPMmt6NTJkQVVDaTFNN1V6NnJ6SGJVQmlIVlBwdnFjMFdPc3JQMC1B?oc=5",
+          "published": "2026-12-24T20:31:02+00:00",
+          "summary": "Samsung's smart ring patent fight with Oura just got pushed into next year - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "Nothing Phone (4c) is coming December 28 with a surprisingly different design",
+      "category": "phone",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "nothing phone",
+          "smartphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Nothing Phone (4c) is coming December 28 with a surprisingly different design",
+          "url": "https://www.gizmochina.com/2026/12/24/nothing-phone-4c-design-and-launch-details-teased/",
+          "published": "2026-12-24T20:29:07+00:00",
+          "summary": "Nothing has one more smartphone lined up before the end of 2026. The company has confirmed that the Nothing Phone (4c) will launch in India on December 28, and it looks noticeably different from everything else in Nothing’s lineup. The biggest change is the absence of Nothing’s signature transparent back and Glyph lighting. Instead, the […] The post Nothing Phone (4c) is coming December 28 with a ",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+      "category": "ai",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "artificial intelligence"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+          "url": "https://www.techmeme.com/261224/p23#a261224p23",
+          "published": "2026-12-24T19:55:10+00:00",
+          "summary": "Benjamin Oreskes / New York Times : Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US — The law is one of the strictest in the country regulating the construction of data centers needed to power the rapid growth of artificial intelligence technology.",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "Pebble adds support for watch face plugins; new calling and texting features are next",
+      "category": "phone",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "smartwatch"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Pebble adds support for watch face plugins; new calling and texting features are next",
+          "url": "https://www.androidauthority.com/pebble-plugins-battery-life-upgrades-3749915/",
+          "published": "2026-12-24T19:54:09+00:00",
+          "summary": "The revived smartwatch lineup is getting more capable.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "iPhone 18 Pro Max from AT&T shows up at a Verizon customer's door, unordered and unpaid for",
+      "category": "phone",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "iPhone 18 Pro Max from AT&T shows up at a Verizon customer's door, unordered and unpaid for",
+          "url": "https://www.phonearena.com/news/iphone-18-pro-max-from-at-t-shows-up-at-a-verizon-customers-door-unordered-and-unpaid-for_id185777",
+          "published": "2026-12-24T19:53:56+00:00",
+          "summary": "No AT&T account, no invoice, no charge. The thread says check your credit, fast.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Who's the biggest Christmas movie buff in your family? Find out with our 30-question festive film quiz",
+      "category": "tech",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Who's the biggest Christmas movie buff in your family? Find out with our 30-question festive film quiz",
+          "url": "https://www.techradar.com/entertainment/youve-watched-them-a-hundred-times-but-can-you-ace-our-christmas-movie-quiz",
+          "published": "2026-12-24T20:00:00+00:00",
+          "summary": "From feel-good festive favorites to decades-old Christmas classics, put your movie knowledge to the test with these 30 questions.",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "The sneaky $1 trick to watch Paul vs Doumbé without a PPV",
+      "category": "tech",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "The sneaky $1 trick to watch Paul vs Doumbé without a PPV",
+          "url": "https://www.techradar.com/entertainment/sport/the-sneaky-usd1-trick-to-watch-paul-vs-doumbe-without-a-ppv",
+          "published": "2026-12-24T20:00:00+00:00",
+          "summary": "Here's a sneaky way you can watch Jake Paul vs Cedric Doumbe without a pay-per-view from anywhere in the world.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Jake Paul vs Doumbe: Live Streams, No PPV, Schedule, Ring Walks and Preview for Cruiserweight Boxing Fight",
+          "url": "https://www.techradar.com/entertainment/boxing/jake-paul-vs-doumbe-no-ppv-cruiserweight-boxing",
+          "published": "2026-12-24T17:00:00+00:00",
+          "summary": "How to watch Jake Paul vs Cedric Doumbe live as the Problem Child returns to the ring for the first time in a year, against the French-Cameroonian kickboxer.",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "Oppo A7 Ultra - Full phone specifications - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oppo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Oppo A7 Ultra - Full phone specifications - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvTXJ1emJiTzFrNkFwUWY2clhUMkpHMWhOYVI2M2dpVjlGUUpuN1lYVVVwSDVjaWRGYTN4R0F6WHRiUUFKYzhTd1BvaWVRbGU1cko1TVFNMjI1SFdpX0lUcQ?oc=5",
+          "published": "2026-12-24T19:44:49+00:00",
+          "summary": "Oppo A7 Ultra - Full phone specifications GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+      "category": "tech",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+          "url": "https://www.techmeme.com/261224/p22#a261224p22",
+          "published": "2026-12-24T19:25:01+00:00",
+          "summary": "Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service” — A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+      "category": "tech",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+          "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+          "published": "2026-12-24T19:29:29+00:00",
+          "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "category": "ai",
+      "prescore": 30.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 0.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 1242,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 33.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "published": "2026-12-23T19:17:45+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 1242,
+            "hn_comments": 427
+          }
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}
