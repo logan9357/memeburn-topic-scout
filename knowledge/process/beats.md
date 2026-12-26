@@ -20,6 +20,8 @@ Beyond reactive news, proactively favor topics tied to recurring industry events
 - **Crypto tax season** (Jan–Apr) — evergreen explainer content ("crypto taxes 2026/2027"), not tied to a single date.
 This list is a lens for spotting good candidates early, not a source of facts — a topic only becomes a ranked pick (not just watchlist) once a real candidate with a credible source backs it.
 
+**Dated Q1 2027 version (added 2026-12-26 at Logan's request): `knowledge/calendar_2027_q1.md`** — events with confirmed/rumor status, the prep pieces per stage, and the money pages to build in January and refresh through the quarter. The brief reads it daily for the `upcoming` field and for turning hooks into picks. Rebuild it each quarter.
+
 **Confirmed 2026-11-13**: near-term items from this list also go into the brief's `upcoming` field (date, event, one-line prep idea) so they show as a dedicated "📅 Upcoming events" section in the Slack post — separate from ranked topics and from `watchlist` — giving writers a heads-up to start prepping before there's a ranked pick for it. **Keep this to max 2-4 genuinely hot, high-interest items** (Logan: don't let it get noisy for writers) — not every item on the list above; most of these stay off `upcoming` entirely until they're actually close and hot. See `config/brief_schema.md` and the skill's "Annual calendar hooks" section.
 
 ## Capacity

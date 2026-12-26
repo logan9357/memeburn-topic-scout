@@ -107,6 +107,15 @@ trigger. This is a real gap in how this skill has worked so far:
 
 ## Annual calendar hooks & upcoming launches
 (confirmed by Logan, 2026-11-11 — see `knowledge/process/beats.md` for the recurring-events list)
+
+**Read `knowledge/calendar_2027_q1.md` every run (added 2026-12-26, Logan's ask).** It holds the dated
+Q1 2027 events (CES Jan 6–9, Galaxy Unpacked rumored late Jan/Feb, Super Bowl Feb 14, Presidents' Day
+Feb 15, 1099-DA deadline Feb 16, Apple spring wave Feb/Mar, MWC Mar 1–4, GTC Mar 15–18), each with a
+`confirmed`/`rumor`/`pattern` tag and the prep pieces to suggest at each stage, plus the money pages to
+build and refresh. Use it two ways: (1) the 2–4 nearest hot items go in `upcoming` (respect the
+selectivity rule — not the whole table); (2) when today's candidates carry a real hook for one of them
+(an invite, a leak, a certification, a deal going live), that's a ranked pick with the prep piece from
+the file as the `angle`. A `rumor` date never appears as fact in a headline or `why_now`.
 Alongside reactive news, actively watch for candidates tied to recurring industry events or anticipated launches (CES, Galaxy Unpacked, MWC, Apple's spring event, Black Friday/Cyber Monday, tax-season crypto content, etc.). These earn extra weight on **Shelf life & search** and **Gap** — "what to expect at X" / rumor-roundup / buying-guide-ahead-of-launch pieces have long search tails and let Memeburn be early rather than reactive. Only pull a specific date, price, or spec into `why_now` or the headline if it's actually backed by a source in today's candidates file — don't reach for a date from memory just because the event is calendar-known. If the crawl has no real signal for an upcoming event yet, it belongs in `watchlist`, not in a ranked topic.
 
 **Surface these in the brief's `upcoming` list too** (confirmed by Logan, 2026-11-13 — see `config/brief_schema.md`), separate from both ranked topics and `watchlist`: a short dated reminder (`date`, `event`, `prep_idea`) for a recurring event or announced launch close enough to be worth a writer starting prep now, even if there's no ranked pick for it yet today. This renders as its own "📅 Upcoming events" section in Slack so writers can plan ahead (e.g. drafting a Black Friday listicle before deals are confirmed).
