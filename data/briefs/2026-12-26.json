@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-26",
+  "language": "en",
+  "summary": "Quiet day after Christmas: the Coinbase exploit leads, and the phone picks lean on new-device setup and fixes. Reddit and The Decoder failed to crawl, the Memeburn recent-posts fetch returned nothing (check for duplicates by hand), and the editorial profile is over 30 days old.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": [
+        "c04"
+      ],
+      "working_title": "Coinbase confirms Christmas exploit, says customer funds are safe",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "Coinbase confirmed on Dec 25 that attackers exploited a deposit processing bug. An analyst had flagged about $80M in withdrawals. Carried by Cointelegraph and Techmeme.",
+      "angle": "Separate what Coinbase confirmed (corporate cash taken, bug fixed, customer accounts not accessed) from what it hasn't (the amount, and whether the $80M is linked). Add a short account-safety checklist for users.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Coinbase exploit: what was taken and is your money safe?",
+        "Coinbase says customer funds are safe after Christmas Day exploit"
+      ],
+      "seo_keywords": [
+        "coinbase exploit",
+        "is coinbase safe",
+        "coinbase hack"
+      ],
+      "sources": [
+        {
+          "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+          "url": "https://www.techmeme.com/261225/p9#a261225p9"
+        }
+      ],
+      "notes_for_writer": "Do not report $80M as the loss: Coinbase only says 'small amount' and has not tied the flagged withdrawals to the bug. Check Coinbase's own channels for an update. Counts toward the AI + Crypto cap of 5 a week."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": [
+        "c58"
+      ],
+      "working_title": "What AppleCare costs for your new iPhone in 2026",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "Post-Christmas is when people with new iPhones decide on coverage. Engadget's Dec 25 price history shows covering a Pro iPhone now costs about 50% more than in 2020.",
+      "angle": "A plain cost table by model for one and two years of cover, monthly against annual billing, plus when AppleCare One works out cheaper for a household. The added value is the arithmetic for the reader's own devices.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "AppleCare price in 2026: what it costs to cover your new iPhone",
+        "Is AppleCare worth it for a new iPhone? The 2026 math"
+      ],
+      "seo_keywords": [
+        "applecare price",
+        "is applecare worth it",
+        "applecare iphone 18 pro cost",
+        "applecare one"
+      ],
+      "sources": [
+        {
+          "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+          "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/"
+        }
+      ],
+      "notes_for_writer": "Engadget figures: iPhone 18 Pro $14.99/mo or $149.99/yr; iPhone 17e $10.99/mo; iPhone Duo $19.99/mo; AppleCare One $19.99/mo for up to three products. Confirm every price on apple.com, including the sign-up window for new devices. Keep 'vs' out of the headline (comparisons are paused)."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": [
+        "c55"
+      ],
+      "working_title": "New iPhone for Christmas? Settings to change first",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Dec 26 is setup day for gifted phones. TechRadar published a 7-settings guide on Dec 25.",
+      "angle": "Only worth doing hands-on: set up a current iPhone, pick the settings that matter for privacy and battery, and screenshot each path. Say what each one changes and who should leave it alone.",
+      "format": "how-to",
+      "est_words": 1300,
+      "headline_options": [
+        "New iPhone? Change these settings before you do anything else",
+        "How to set up a new iPhone: the privacy and battery settings to check"
+      ],
+      "seo_keywords": [
+        "new iphone settings",
+        "how to set up new iphone",
+        "iphone settings to change"
+      ],
+      "sources": [
+        {
+          "title": "Just got a new iPhone? Here are 7 settings to change right away",
+          "url": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away"
+        }
+      ],
+      "notes_for_writer": "Test this on a team iPhone and use your own screenshots. TechRadar's list could not be read in this run, so build yours from testing."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": [
+        "c32"
+      ],
+      "working_title": "Gemini Live users report strange, alien-like audio",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "PhoneArena reported on Dec 25 that bizarre audio from Gemini Live is frightening users. Single source so far.",
+      "angle": "Try to reproduce it, report what triggered it and on which device and app version, and explain how to report it to Google or switch Gemini Live off.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Gemini Live is making strange sounds for some users: what to do",
+        "Why some users hear alien-like audio in Gemini Live"
+      ],
+      "seo_keywords": [
+        "gemini live weird sound",
+        "gemini live audio bug",
+        "gemini live problem"
+      ],
+      "sources": [
+        {
+          "title": "Gemini Live audio is scaring users who believe it sounds like an alien is talking to them",
+          "url": "https://www.phonearena.com/news/gemini-live-audio-is-scaring-users_id185789"
+        }
+      ],
+      "notes_for_writer": "Unconfirmed user reports from one outlet. Read the article and the user posts it cites before writing; no cause or Google response was verified in this run. Test on a team Android phone. Drop it if you can't find the original reports."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": [
+        "c34"
+      ],
+      "working_title": "Galaxy Watch Ultra 2 owners say November update fixed step counter",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "PhoneArena (Dec 25): some owners say a bug that had killed step counting since August is fixed by the November update; Samsung never acknowledged it.",
+      "angle": "A fix-it piece: how to check your watch's software version, install the update, and test whether steps count properly, plus what to try if they still don't.",
+      "format": "news",
+      "est_words": 700,
+      "headline_options": [
+        "Galaxy Watch Ultra 2 step counter not working? Check this update",
+        "Some Galaxy Watch Ultra 2 owners say a November update fixed step counting"
+      ],
+      "seo_keywords": [
+        "galaxy watch ultra 2 step counter not working",
+        "galaxy watch ultra 2 update",
+        "samsung watch not counting steps"
+      ],
+      "sources": [
+        {
+          "title": "Some Samsung Galaxy Watch Ultra 2 owners say the November update finally fixed a long-standing issue",
+          "url": "https://www.phonearena.com/news/Some-Samsung-Galaxy-Watch-Ultra-2-owners-say-the-November-update-finally-fixed-a-long-standing-issue_id185790"
+        }
+      ],
+      "notes_for_writer": "These are owner reports, not a Samsung-confirmed fix. Say so. Find the firmware version in the source. Test on a team watch if there is one."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": [
+        "c43",
+        "c01"
+      ],
+      "working_title": "iPhone 20 leaks: a bigger battery and quad-curved glass",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "New battery tip on Dec 25 (thinner and lighter than iPhone 18, but a larger battery), plus another GSMArena look at the quad-curved front glass. The glass leak was in yesterday's brief; the battery claim is new.",
+      "angle": "One leak tracker that rates each claim by who reported it and what stage the hardware is at, then says what it means for someone deciding whether to upgrade now or wait.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "iPhone 20 leak points to a bigger battery in a thinner body",
+        "iPhone 20 rumors so far: battery, curved glass and what's unconfirmed"
+      ],
+      "seo_keywords": [
+        "iphone 20 leaks",
+        "what will iphone 20 pro look like",
+        "iphone 20 battery"
+      ],
+      "sources": [
+        {
+          "title": "iPhone 20 tipped to pack a larger battery than iPhone 18 despite being thinner and lighter",
+          "url": "https://www.gizmochina.com/2026/12/25/iphone-20-tipped-to-pack-a-larger-battery-than-iphone-18-despite-being-thinner-and-lighter/"
+        },
+        {
+          "title": "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3I5LTZmOUo3M3FCQ1hhckJRcHEzcmZFZGtoTG01WHVKT01qVlVHWThIQTBpam52VDJBYzNjc1MzSkpXcHJGOW9JdmE4TnV2OHVVTUZBdVlBTE5NcXNPVW1tbWVSZFVFTW9uZ1FZc3VPT2JMSUVHWnlMRnVBZnJFOG1xZkpyY21xMVB1SWNXc19WS05WcjBpWDFRUWFMMlB3RG9ucU1B0gGiAUFVX3lxTE5UQjlLTzQ5ZkRldWE1RzZqZFNadkdSUWNzTGlhQlZITkdFV1pkbjRmUGg5S0JnOHdDbEhZNFdnUDIwVzNCdnl4WDFoZHNIU1d5dDNEQ0RFX1ZacDg3dHY2ZGR1Rm91NVZURzRaMmh6Yk1SbHFoc2hCclJLU1JzOFhhM2U2ZTFJc3BEa2dkZm9rS3c4eTFYOUE5NVVKZzNaUU5kZw?oc=5"
+        }
+      ],
+      "notes_for_writer": "Label everything as a leak. GizmoChina says the design is still in engineering validation and could change. If someone wrote yesterday's glass story, update that article instead of starting a new one."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": [
+        "c30"
+      ],
+      "working_title": "Apple Pay is back for Walmart online shoppers",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "9to5Mac (Dec 25) found Apple Pay available again at Walmart online checkout after it disappeared in November, in time for post-holiday shopping.",
+      "angle": "Show where the option is (under 'Change payment'), verify it live on web and app, and set out what is still to come in stores and at fuel pumps.",
+      "format": "news",
+      "est_words": 600,
+      "headline_options": [
+        "Apple Pay is back at Walmart online: where to find it",
+        "Walmart brings back Apple Pay online: what about in stores?"
+      ],
+      "seo_keywords": [
+        "walmart apple pay",
+        "does walmart take apple pay"
+      ],
+      "sources": [
+        {
+          "title": "Walmart\u2019s Apple Pay rollout is back on track for online shoppers",
+          "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+        }
+      ],
+      "notes_for_writer": "Check checkout yourself before publishing. Per 9to5Mac, Walmart's Dec 4 update says online and in-app rollout completes by early 2027; the in-store target is end of December and contactless fuel payments mid-2027. Confirm with Walmart's announcement."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": [
+        "c53"
+      ],
+      "working_title": "Visible customer says a number transfer to US Mobile is stuck",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "PhoneArena (Dec 25): one customer's iPhone has had no service since Dec 23, and a second Visible customer reports a stalled port the same week.",
+      "angle": "Use the two cases as the hook for a practical guide: what to do when a number port stalls, who to contact at both carriers, and how to file an FCC complaint.",
+      "format": "explainer",
+      "est_words": 900,
+      "headline_options": [
+        "Phone number transfer stuck? What to do when your carrier port stalls",
+        "Visible customers report stalled number transfers: your options"
+      ],
+      "seo_keywords": [
+        "number port stuck",
+        "visible port out problem",
+        "how to file fcc complaint carrier"
+      ],
+      "sources": [
+        {
+          "title": "Visible customer says the carrier is blocking his switch to US Mobile, just in time for the holidays",
+          "url": "https://www.phonearena.com/news/visible-customer-says-the-carrier-is-blocking-his-switch-to-us-mobile-just-in-time-for-the-holidays_id185787"
+        }
+      ],
+      "notes_for_writer": "Two anecdotes, not a confirmed outage or policy. Ask Visible for comment. Check the porting and complaint steps on fcc.gov; they were not verified in this run."
+    }
+  ],
+  "watchlist": [
+    "Meta smart glasses sales ban in the Netherlands, and Apple's reported 2027 glasses plans",
+    "Ubuntu 26.10 / Debian Anacron backdoor found by Google: worth a pick if a Linux-savvy writer can verify patch status",
+    "Claim that Claude Opus silently removed protein sequences from training data: one researcher's account, wait for a response from Anthropic",
+    "New US chip export controls: watch for Trump's decision and China's response",
+    "CES 2027 preview: start once the crawl or company announcements give firm details"
+  ]
+}
