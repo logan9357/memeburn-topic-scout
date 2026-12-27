@@ -1,0 +1,3101 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T04:40:31.503842+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "category": "ai",
+      "prescore": 49.9,
+      "score_breakdown": {
+        "source_diversity": 30,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "chatgpt",
+          "gpt",
+          "gemini",
+          "claude",
+          "chatbot"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 3,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+          "url": "https://www.techmeme.com/261226/p7#a261226p7",
+          "published": "2026-12-26T15:55:00+00:00",
+          "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted",
+          "signal": {}
+        },
+        {
+          "source": "TechCrunch",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "published": "2026-12-26T18:25:12+00:00",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+          "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+          "published": "2026-12-26T13:36:24+00:00",
+          "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you'",
+          "signal": {}
+        }
+      ],
+      "id": "c01",
+      "informational_keywords": {
+        "how_to": [
+          "gemini how to pronounce",
+          "gemini how to turn off",
+          "gemini how to delete all chats",
+          "gemini how to use",
+          "gemini how to turn off training",
+          "gemini how to get api key"
+        ],
+        "what_is": [
+          "what is gemini app",
+          "what is gemini notebook",
+          "what is gemini on my phone",
+          "what is gemini in google messages",
+          "what is gemini ai"
+        ]
+      }
+    },
+    {
+      "title": "Bittensor (TAO) trending on CoinGecko (+4.7% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "solana",
+          "xrp",
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Bittensor (TAO) trending on CoinGecko (+4.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bittensor",
+          "published": "2026-12-27T04:40:08.809533+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": 4.721930046832497,
+            "market_cap_rank": 37
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Hyperliquid (HYPE) trending on CoinGecko (+0.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/hyperliquid",
+          "published": "2026-12-27T04:40:08.809556+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": 0.8081655177654798,
+            "market_cap_rank": 10
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "XRP (XRP) trending on CoinGecko (-0.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ripple",
+          "published": "2026-12-27T04:40:08.809567+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": -0.09016576788843632,
+            "market_cap_rank": 6
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Venice Token (VVV) trending on CoinGecko (+0.2% 24h)",
+          "url": "https://www.coingecko.com/en/coins/venice-token",
+          "published": "2026-12-27T04:40:08.809574+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": 0.16463730143308294,
+            "market_cap_rank": 47
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Ondo (ONDO) trending on CoinGecko (-1.8% 24h)",
+          "url": "https://www.coingecko.com/en/coins/ondo-finance",
+          "published": "2026-12-27T04:40:08.809581+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": -1.7785525148035009,
+            "market_cap_rank": 73
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Shiba Inu (SHIB) trending on CoinGecko (-0.9% 24h)",
+          "url": "https://www.coingecko.com/en/coins/shiba-inu",
+          "published": "2026-12-27T04:40:08.809587+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": -0.8793182757551973,
+            "market_cap_rank": 41
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (+0.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-27T04:40:08.809593+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": 0.49427476235358914,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Solana (SOL) trending on CoinGecko (+0.0% 24h)",
+          "url": "https://www.coingecko.com/en/coins/solana",
+          "published": "2026-12-27T04:40:08.809599+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 0.013606889851645624,
+            "market_cap_rank": 7
+          }
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "The Honor Tablet X10 Note is going on sale before the year ends - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 44.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor",
+          "smartphone",
+          "snapdragon"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Honor’s 7.5-Inch X10 Note Is Listed as a Tablet, but It Makes Calls",
+          "url": "https://memeburn.com/honor-x10-note-listed-as-tablet/",
+          "date": "2026-12-17T11:09:28+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "The Honor Tablet X10 Note is going on sale before the year ends - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSHJuUE1pdHdCaFZfTE90Y2lRUnVNa2xlM1hQNlMxS3N0ejhLWnNFcjJCTWVNZFlhczFHcmkxNE1OYWl2VkFTbnlCanViME1MTzNUTFhGNXc2YldIV0daTnpVRmEwam9Od0t4dGJTOGFobzVOY3ZHa2R4UmQ4RFZHNnR4YkhhUWFyUmd5aVFrbXlTYW8wQ2tuUjVMcXhPMml6YmxZV0ZB0gGiAUFVX3lxTE5xWVdKX20tY1IyYno1NTZiWkdXYmdoVGJlTmZsWmJDM19EQWoyd2NsUVpfMUViaTMxZmZaV3hYS3VsSXhrX0xGaFlzTndlZXJ0U0xnbEEzSFh0bU1lN2x6ZF9pM29uZXJyQWFCRjBjQUgydWREUEIzcmdsYWRZd0VqaWs2ektqWW5FQ2Vnb2Z4RTk2cDJaMVQxMXU4UFFZWFR2QQ?oc=5",
+          "published": "2026-12-26T05:02:01+00:00",
+          "summary": "The Honor Tablet X10 Note is going on sale before the year ends - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "The Honor Tablet X10 Note is going on sale before the year ends - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LY3ZZOFBObXdidEdfZUVOVVZrdWpQRHR3a1RrNkxsVWNPaEh0a0ZuSWFWaWVJWmxwbnc3QkxzaWxLVUN2R3BNZGpUWC1vcXI2MzFIUFln?oc=5",
+          "published": "2026-12-27T03:42:49+00:00",
+          "summary": "The Honor Tablet X10 Note is going on sale before the year ends - Reader comments GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Honor Tablet X10 Note launches as a smartphone-tablet hybrid with 9,000mAh battery and 7.5-inch display",
+          "url": "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
+          "published": "2026-12-25T16:38:36+00:00",
+          "summary": "Under the hood sits Qualcomm’s 4 nm Snapdragon 4 Gen 4 processor. Storage configurations reach up to 8 GB of RAM paired with 512 GB of internal storage, with expandable memory support also included. The post Honor Tablet X10 Note launches as a smartphone-tablet hybrid with 9,000mAh battery and 7.5-inch display appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c03",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "honor tablet x10 note"
+        ]
+      }
+    },
+    {
+      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "category": "ai",
+      "prescore": 40.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "openai",
+          "gpt",
+          "claude",
+          "agents"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+          "url": "https://www.techmeme.com/261226/p9#a261226p9",
+          "published": "2026-12-26T20:10:03+00:00",
+          "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Researchers test AI agents on cloning popular open-source software without source code",
+          "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+          "published": "2026-12-26T08:12:33+00:00",
+          "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on ",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "published": "2026-12-25T19:35:47+00:00",
+          "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenA",
+          "signal": {}
+        }
+      ],
+      "id": "c04",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is air duster",
+          "what is ai and how does it work"
+        ]
+      }
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "category": "ai",
+      "prescore": 38.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 10.0,
+        "crypto_trending": 0,
+        "freshness": 8.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 868,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 12.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "laptop"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "published": "2026-12-26T16:19:19+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 868,
+            "hn_comments": 364
+          }
+        }
+      ],
+      "id": "c05",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is air duster",
+          "what is ai and how does it work"
+        ]
+      }
+    },
+    {
+      "title": "netflix mature thriller weekly views",
+      "category": "tech",
+      "prescore": 36.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 2.1,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 500,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "netflix"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Google Trends US",
+          "title": "netflix mature thriller weekly views",
+          "url": "https://cwibc.co.id/en/hunting-wives-streaming-record",
+          "published": "2026-12-27T04:00:00+00:00",
+          "summary": "The Hunting Wives Draws 812 Million Streaming Minutes in One Week",
+          "signal": {
+            "trends_traffic": 500
+          }
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "netflix how to sign out on tv",
+          "netflix how to change your mind",
+          "netflix how to cancel",
+          "netflix how to change payment method",
+          "netflix how to add extra member",
+          "netflix how to train your dragon"
+        ],
+        "what_is": [
+          "what is netflix tudum",
+          "what is netflix the body about",
+          "what is netflix house",
+          "what is netflix premium",
+          "what is netflix east of eden about"
+        ]
+      }
+    },
+    {
+      "title": "kristen bell",
+      "category": "tech",
+      "prescore": 35.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 1.0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 200,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "netflix"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Google Trends US",
+          "title": "kristen bell",
+          "url": "https://screenrant.com/kristen-bell-netflix-end-of-era-veronica-mars-the-good-place/",
+          "published": "2026-12-27T04:10:00+00:00",
+          "summary": "Kristen Bell’s Beloved Mystery Series Is Making A Netflix Exit In January",
+          "signal": {
+            "trends_traffic": 200
+          }
+        }
+      ],
+      "id": "c07"
+    },
+    {
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "category": "ai",
+      "prescore": 35.5,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 5.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 19.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+          "url": "https://www.techmeme.com/261225/p14#a261225p14",
+          "published": "2026-12-25T22:40:00+00:00",
+          "summary": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein seq",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+          "published": "2026-12-26T09:34:32+00:00",
+          "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on Th",
+          "signal": {}
+        }
+      ],
+      "id": "c08"
+    },
+    {
+      "title": "PlayStation Praises Getting Physical Games for Christmas in Deleted Post - PCMag",
+      "category": "tech",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "playstation"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "PlayStation Praises Getting Physical Games for Christmas in Deleted Post - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSWdlZmhNVUlKSTNMREhhd3hWNjFmcW4wZjB5Y2FVV0k0WFJsQ1JhcWNGRmhtbnptSFNzOXh1OFJndGxybUlER3FCRHFFZVBLcFpBNkRvMzVUOUtfNzBFd1dQQlhWaDc1SzVPeDJzNWF4a2hSRUota3NRX1RsQy0xcUh2bTlwcTc3dW02VVNSQi10NjZ2SlZlaVVHVHl1b2lF?oc=5",
+          "published": "2026-12-26T19:04:12+00:00",
+          "summary": "PlayStation Praises Getting Physical Games for Christmas in Deleted Post PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "PlayStation Praises Getting Physical Games for Christmas in Deleted Post - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmtLc0pRbUlBMEY1bzh2LTVaQXNYUHNUN2FTZXJfTjZQNjVabkFUQWNaYng0MXRPS3FzdGYzVkxndWxGN3pkbmpmTWhWQ1V5UGd4V1ZwM2tjOER0VFhkaTR6U21zVi1OU2t3WGVRSUVvMzlOeUJUTnp3aGszZW9obzNPV1dFcHNKQjIyaXFfV0d6V3pXaWlnRzFZNTl6X1VteERkZ1ljWEhQeHRp?oc=5",
+          "published": "2026-12-27T04:07:47+00:00",
+          "summary": "PlayStation Praises Getting Physical Games for Christmas in Deleted Post PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c09"
+    },
+    {
+      "title": "HP Googlebook 14 Review: Beautiful Hardware, Better Alternatives - PCMag Middle East",
+      "category": "tech",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "HP Googlebook 14 Review: Beautiful Hardware, Better Alternatives - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbklSY1BCenFCemxKaE00WFhtNlZ0dUFCZHVaSXNxclhtVW50d1IwdDJiSW94NERKRnZrbmZfdGY2UTh5TVBTQm5TRG4ydlpqVC1FZ0xpWFV3cENod1BnMWxJRWtIaDJ6bUczbVdfbVZfdllEWTFIVnpOaFZDanJpLVROODA4eEo1VHNwakVuR3dPQU8wMkRHSFlLZVhZemRXS1E?oc=5",
+          "published": "2026-12-27T03:57:45+00:00",
+          "summary": "HP Googlebook 14 Review: Beautiful Hardware, Better Alternatives PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFhkcmlValRXQjVkamh2LUJMTThvZU1VRVJROVpZR0w4djRMQ2JITnhKOE9nR2NITmE1b19uaDdyeFAxTXA3NFp4dmhnU1BXVzY1dXV3SDg4ZjE3WEZBdzJVVGpHU2xGTENsOVFwM2FJSVQ5cHNIdkd4ZllXbTdCSkE0X1hldTcyZ3Z2N2lER3FyTmx1dzd4MnV6bzJOLVU?oc=5",
+          "published": "2026-12-27T03:58:43+00:00",
+          "summary": "Bambu Lab A2L Review: Big Prints, Budget Price, Basic Color PCMag Middle East",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Alienware 16X Aurora (2026) Review: A Midrange Standout With a Gorgeous OLED - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUWhkc09aMXNXU2lTbkJMNlQ5WGIxR1N1M0tNWEJLLWp2cWJ3eGd3eS0zM1NrV0trbk50em9OS1lSczNBUG5rZjc0aVpMUzJPaGd3Z2hCbGdXbDNndG55cUI2VVZ3NGJ6NzdwcWNpRktoUkxJU2ZPYVotWm5nM2J2SGV3cEZUakNNQ2w4bTAyelVXazRuaVQ0NGFhdlRaRHI3ZnBfMC1ISjFzbjdkQi1Rdg?oc=5",
+          "published": "2026-12-27T03:59:37+00:00",
+          "summary": "Alienware 16X Aurora (2026) Review: A Midrange Standout With a Gorgeous OLED PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c10"
+    },
+    {
+      "title": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse - PCMag",
+      "category": "ai",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2J1MnhVTnVxaUJYWW10TFNTTEctakFtYmUxYXpLUVFIZThHcnVWMXpNWGlsOTBQZUVhbmYxUElPVWc3MjFabUFsVTNMWUhScXVqc2JDeTlFalNxSGZsdF9uLWdpZTExNC1pTmM1MkF1N2Y0V2s5WmVpY25KYjlQUnplR3FON3R5elNucVF1SVpCRHNE?oc=5",
+          "published": "2026-12-26T13:36:50+00:00",
+          "summary": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse - PCMag UK",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT01QYlRSWGFNWUx3RjhycGdSd3ZCS29fR2ZiNDEzeEVsR3ViX0otWFU3RG1PN1ZqZ21rRjBaSFFTMk1ac3EtemcxbXltTWpvOWpxTnlIeHdsVl9hWHB1ZWJGWk9sZUF3NGJPdXpxaHlTYmZncjdQUDVEekhrZGI2ckYyUC1tZk55U0VDREFmNVVpRWdjZ2t3c2J6dWJCcHhqTEVLd0xwTQ?oc=5",
+          "published": "2026-12-26T13:32:13+00:00",
+          "summary": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse PCMag UK",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse - PCMag Middle East",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOGVvbWZPbjhUN242VDh0ZHhUbjVFcEtkTmpULVRVaGtCS3I5dVcweEotTG5aa0p0WE1tTnpDa0o3NzNuY2ZRc1gwcUJORHBVRndpZUFxNDZoY1lKNXlDeVU0MkI5WGRKOHBUV0JabGpXcjRSbDVFMHJ6Z2xRbDdua0tTOXJIQlgwQS1ZaExpcE4xLWhfYTk4MkFqUVFheTJUSU1RV2t1cWloMGxK?oc=5",
+          "published": "2026-12-27T04:03:48+00:00",
+          "summary": "Too Many AI Slop Articles on X? The Problem Could Get Even Worse PCMag Middle East",
+          "signal": {}
+        }
+      ],
+      "id": "c11",
+      "informational_keywords": {
+        "how_to": [],
+        "what_is": [
+          "what is ai slop article"
+        ]
+      }
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "category": "ai",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.6,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 33,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Ask HN: How Would AI Smell?",
+          "url": "https://news.ycombinator.com/item?id=51069669",
+          "published": "2026-12-27T02:48:26+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 33,
+            "hn_comments": 39
+          }
+        }
+      ],
+      "id": "c12"
+    },
+    {
+      "title": "Unwrapped a New PC? Do These 11 Things on Day One - PCMag",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Unwrapped a New PC? Do These 11 Things on Day One - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamkxZFZWekxjNmo4SHM0RUQyUVk2dkV1Q21mckdvWjFnQkxRTXRyZ1BNNThpbUpXQ1pSUVpkbWZMak0xY2w4UlVnd0RaQVJyR1U0VWJIanVueWZMVGdBcEpaZkR2bWlQLVBudXJwYV9vaVJxVi1zQXlaSTRYNVEzdXZqcw?oc=5",
+          "published": "2026-12-27T03:43:55+00:00",
+          "summary": "Unwrapped a New PC? Do These 11 Things on Day One PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c13"
+    },
+    {
+      "title": "Stuck With an Unwanted Gift Card? Here's How to Swap or Sell It - PCMag",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Stuck With an Unwanted Gift Card? Here's How to Swap or Sell It - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUEydG1kWGNhYWZpczNuSThWSWNxWGJZQ0thMW0wN3hnbkQtWmV5aWhQaF9ULTlUZFNnbTdOajRqMU8tM2pqa3ZxOGx2bmdnRDZfNEpBbm1CUl9QMlFTTzFEbElSX0ZldEduclFmSlU3NkVpUS0wcDRVU3FwVVhOT2tQT2RYTGc0ZlpILWtWY2JOYlVLQ1E?oc=5",
+          "published": "2026-12-27T03:35:52+00:00",
+          "summary": "Stuck With an Unwanted Gift Card? Here's How to Swap or Sell It PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c14"
+    },
+    {
+      "title": "Laptops: Buying Advice, Tips, and News - PCMag",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Laptops: Buying Advice, Tips, and News - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XeFI3clZoRXJDTXFxM3dlQXp5cjVLNFZKcW5HdXdvY0tEOG8zTGFNSFJvNVpjcU0xcWRHTHBMRTF5QmhOQVNEaVk1VU5SVnk4UkE?oc=5",
+          "published": "2026-12-27T03:39:55+00:00",
+          "summary": "Laptops: Buying Advice, Tips, and News PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c15"
+    },
+    {
+      "title": "Computers & Electronic Reviews From Our Experts - PCMag",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Computers & Electronic Reviews From Our Experts - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GaUdjNXI1ZlFGOEVDbTlXYWFXbGMxcjA5SU0xMl9kTG9DVWViQVR2YXFpVmNFTDhuUTI3QlBFUFRpS1RWaHA4d3N2ZlVhRmtWWEszcG00NE5NU09KVkE3dFB4Mms?oc=5",
+          "published": "2026-12-27T03:35:02+00:00",
+          "summary": "Computers & Electronic Reviews From Our Experts PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c16"
+    },
+    {
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "category": "tech",
+      "prescore": 34.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.3,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 80,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "ev"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+          "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+          "published": "2026-12-27T00:26:40+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 80,
+            "hn_comments": 42
+          }
+        }
+      ],
+      "id": "c17",
+      "informational_keywords": {
+        "how_to": [
+          "ev how to calculate",
+          "ev how to charge",
+          "ev how to pronounce",
+          "ev how to drive",
+          "ev how to charge at home",
+          "ev how to stop charging"
+        ],
+        "what_is": [
+          "what is evaporated milk",
+          "what is evoo",
+          "what is everclear",
+          "what is evangelism",
+          "what is evolution",
+          "what is evening time"
+        ]
+      }
+    },
+    {
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "category": "phone",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+          "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+          "published": "2026-12-27T02:12:34+00:00",
+          "summary": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering , which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that are cold to the touch. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c18"
+    },
+    {
+      "title": "Huawei Watch 6 46mm review - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Huawei Watch 6 46mm review - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04LUNFR0M2TTByU2VSWFpqVllzWDJYcmwzalVTOHBoZ0hNZWJyemhwODJCQlJuTFF2cUpOaVJzbjBnNm9EMDJLeDJOcnl6MDNiWkFaUzJCa3JHM0E3RzRXZlhqS01uU2RhN0prR3lyRzRFUWx60gFwQVVfeXFMUDBCSFBRV3Y0SGR1YV9pLVRSVWlGbmNIOEtlV0ZKeV9wMjl3VUNjN1BfLXFILXdwUUVSSlNEMkZlREtIMjFUeDFGcDRWRmtDcVBuZWZReDJqWERSSG9iQ1RyS2NHU2pYSFpoZ0xiRW1kaA?oc=5",
+          "published": "2026-12-27T02:07:02+00:00",
+          "summary": "Huawei Watch 6 46mm review - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c19",
+      "informational_keywords": {
+        "how_to": [
+          "huawei watch gt 6 46mm lug to lug",
+          "huawei watch gt 46mm specs"
+        ],
+        "what_is": [
+          "huawei watch 6 46mm review",
+          "huawei watch 6 46mm black",
+          "huawei watch 6 46mm titanium",
+          "huawei watch 6 46mm fluoroelastomer strap international",
+          "huawei watch 6 46mm",
+          "huawei watch 6 46mm lte czarny"
+        ]
+      }
+    },
+    {
+      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "category": "tech",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.5
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+          "url": "https://www.techmeme.com/261226/p10#a261226p10",
+          "published": "2026-12-27T01:10:01+00:00",
+          "summary": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports — US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+          "signal": {}
+        }
+      ],
+      "id": "c20",
+      "informational_keywords": {
+        "how_to": [
+          "chip how to transfer isa",
+          "chip how to pronounce",
+          "chip how to apply",
+          "chip how to draw",
+          "chip how to qualify",
+          "chip how to make"
+        ],
+        "what_is": [
+          "what is chipotle",
+          "what is chipotle sauce",
+          "what is chipped beef",
+          "what is chipotle pollo asado",
+          "what is chipotlane"
+        ]
+      }
+    },
+    {
+      "title": "How to block apps from using mobile data on your Android phone",
+      "category": "phone",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How to block apps from using mobile data on your Android phone",
+          "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+          "published": "2026-12-27T01:00:00+00:00",
+          "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+          "signal": {}
+        }
+      ],
+      "id": "c21",
+      "informational_keywords": {
+        "how_to": [
+          "android how to screenshot",
+          "android how to take a screenshot",
+          "android how to screen record",
+          "android how to block spam calls",
+          "android how to block a number",
+          "android how to unblock a number"
+        ],
+        "what_is": [
+          "what is android auto",
+          "what is android system intelligence",
+          "what is android switch",
+          "what is android system safety core",
+          "what is android auto app"
+        ]
+      }
+    },
+    {
+      "title": "Gabit launches screenless fitness band with no subscription fees, HRV tracking, 18-day battery",
+      "category": "phone",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.7
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "wearable"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Gabit launches screenless fitness band with no subscription fees, HRV tracking, 18-day battery",
+          "url": "https://www.gizmochina.com/2026/12/27/gabit-band-screenless-fitness-tracker-launched-specs-price/",
+          "published": "2026-12-27T00:59:03+00:00",
+          "summary": "Gabit has expanded its wearable lineup with the launch of the Gabit Band, a screenless fitness tracker designed for users who prefer a more discreet approach to health tracking. The company, previously known for its smart ring, is also taking a subscription-free approach with its latest wearable. Gabit Band Specifications Unlike several premium fitness trackers […] The post Gabit launches screenle",
+          "signal": {}
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "AULA launches F75 V2 mechanical keyboard with dual 8K polling, TFT display & 10,000mAh battery",
+      "category": "phone",
+      "prescore": 32.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "smartwatch"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "AULA launches F75 V2 mechanical keyboard with dual 8K polling, TFT display & 10,000mAh battery",
+          "url": "https://www.gizmochina.com/2026/12/27/aula-f75-v2-mechanical-keyboard-launched-specs-price/",
+          "published": "2026-12-27T00:23:50+00:00",
+          "summary": "AULA has introduced the F75 V2, the successor to its popular F75 mechanical keyboard. The new model brings several upgrades while retaining the affordable pricing that made its predecessor popular. It is now available for pre-order in China, starting at 299 yuan ($45). AULA F75 V2 Specifications The F75 V2 features a 75% layout with […] The post AULA launches F75 V2 mechanical keyboard with dual 8",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Rollme launches G9 Pro smartwatch with 1,500-nit AMOLED display, offline maps & dual-band GPS",
+          "url": "https://www.gizmochina.com/2026/12/25/rollme-g9-pro-smartwatch-launched-specs-price/",
+          "published": "2026-12-25T11:21:49+00:00",
+          "summary": "Rollme has launched a new rugged smartwatch called the G9 Pro. The smartwatch targets outdoor enthusiasts and brings several features typically found on more expensive wearables at a relatively affordable price. Rollme G9 Pro Specifications The Rollme G9 Pro features an aluminum alloy case with Corning Gorilla Glass protection. The watch comes with multiple physical […] The post Rollme launches G9",
+          "signal": {}
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+      "category": "ai",
+      "prescore": 32.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
+          "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
+          "published": "2026-12-27T00:20:00+00:00",
+          "summary": "Jensen Huang promises stronger internal controls at Nvidia following personal controversies, leadership uncertainty and congressional investigations into suspected restricted semiconductor exports.",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "Pebble watches get watch face plugins and a big battery boost",
+      "category": "phone",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "Pebble watches get watch face plugins and a big battery boost",
+          "url": "https://www.phonearena.com/news/pebble-watches-get-watch-face-plugins-and-a-big-battery-boost_id185806",
+          "published": "2026-12-27T00:01:55+00:00",
+          "summary": "A major PebbleOS update adds plugins and Find My Phone, and the Pebble 2 Duo now lasts 35.4 days.",
+          "signal": {}
+        }
+      ],
+      "id": "c25"
+    },
+    {
+      "title": "NYT Connections hints and answers for Sunday, December 27 (game #1295)",
+      "category": "tech",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Sunday, December 27 (game #1295)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Sunday, December 27 (game #1798)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Sunday, December 27 (game #1029)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Saturday, December 26 (game #1797)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-26-december-2026",
+          "published": "2026-12-26T00:00:00+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Saturday, December 26 (game #1294)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-26-december-2026",
+          "published": "2026-12-26T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "Photo zoom - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.0
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbXJkanE0WDJYbHhfVDhiZmFLejNhMVFneElOeFdvUkNsQ0JxMjBPQzBwM3dJaW0tc19mR0xsTDdCMjZNRlpPWVRFR0dZa1UxckNMNnZ2MkNraHozUjBKc0hhcUdSWDVUM3RodkVFbXlZRmVJRzg0Skx4bmtiYTFNMWE1Rl95WDUxcXQ0MTFLdHkzT0VkbklUSXQ5bF9CZEc0Yk92TG9QVzh0RExGeGlzVVBB?oc=5",
+          "published": "2026-12-26T23:38:33+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ05sZlpYdmIxU0YtaV9jWEJUU3A2SXZLdE5ENXg1eFFNLV9mOGViY0lGT1R0cDJ2eWJBeUZDQ0FWcHhOdVMzamZxUzlvUFE5VS10T2J3UExCR2xFWUhVa2hGaE9sTHhPdVA5MXZubFZmaFhJYm5nNTI0cG1QMDZQSFNMcElma2VRZmYtNlBrOFRsazhJTXM4RklB?oc=5",
+          "published": "2026-12-26T21:27:37+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkZiWFJDQ0lYQ0xUYjZjRENjbl9TOEdXUEdVUnRaUlJ3S1E3R1g2TjNJR1RZVGFnRFdUR1pyX1JJbU1UdFhlSHRsVXhTV3VQdjQyMDlDaXVmei1Zdm1qdllkOGF6ZHg5bm4zbGtjSFQtWV9uZDgxZE1JMTAxVmZqaEJoR3BBRlFMMEJMQTVmQWNRZ3d6UEc4VGRVemhRVDAwV2RYOWVRMjRJcFE1?oc=5",
+          "published": "2026-12-26T04:40:45+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb01KaFRTZE9sY2NyQjQyV1NEX3FBVjFOZllsSWdsWlg2LWdld1lrd2tlRTJfV1p5aEZ1aWFqVjlyWmpFUFZ2Vkt0TXVaTGZHdUF5N19hdkpySlg4dzNTQ2xNdVFjQTFiR2doNk5BTXFMUm1pVWx0QV9OblAtRkhxSFpEOGg5N3FFWS1OMHpycDZoY1ZvTlhfTExn?oc=5",
+          "published": "2026-12-26T15:39:53+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcEwtUzI3OGhIWkxZYXJHN1kxa01FbFZXRFphaExRbTNJZVBqeTZxZXd1MlZCUnZLdzg2eC1LQnllV0tIODFXRkNodXpuRVpYNGtQWnpyaTA1M0JnTlBITDhNczVfZTBEMVpOMzA2VE85c1JhaGRlZEFxeGZYa3hGMlM4c1BlUHlOWUdWaWlJdE5nNXpobHk2a2RWcw?oc=5",
+          "published": "2026-12-26T17:39:49+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ1c3bG9Wcm10YjRKa1BQWm1OcmsyenZQd29ZS1N5ZWxNY0c5MWV4UldiVHR3LVRKcUlkMUtKLTBvM1U4eWRGcUo0SjFrQzVaSUZBU2ZyRTZSVVYwQW1Ic2xaZ24tMEstTF9HYm5hNXlSNERzUHphSkMtTFFGSXJnRFJQNG1xS1ZzZFRZWnJXZXJjSlYwMjlTWTRhOA?oc=5",
+          "published": "2026-12-26T11:53:32+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbWNnNUxUaXh2REtLblZCOEVxWDg4V3dQUmIzV3VmdU9UM0pQY2pDeXJSQ3l5Wk9uX1VNLXpFVERDZlVEUUMxN01JcmwtU2FqRG5ONXMxNEpjUk1VamxIZjRiVUlQVEVhUkZkbzhBVWgwaG1taXdXTGtvUUpZQzZsc1BCTV95dUV2X3VIWEFEM3RVRUpBOTNCNXVzZ0phSDQ0b014cExaWG5vYjJp?oc=5",
+          "published": "2026-12-26T06:39:40+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Photo zoom - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXlzczBMaXo2UWI1VWpibjNQMHgtYmpxRlE4Qm5SdTBoOVhJTXI2eW9Kcnk2RVEwUFJyb3ZhN05zWUxZTFp0T202NDkxb0pTMkRMRVpEa2RpT05USjNXb1VlNmhGNlJDSExRODVWSGlSQ1U4VktnTEVucW0xaGlfcTdaQm45djNRa2twUVRfWlEzT0xLQVVkMER5QQ?oc=5",
+          "published": "2026-12-26T14:25:24+00:00",
+          "summary": "Photo zoom GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "category": "phone",
+      "prescore": 32.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "android"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The QR code iPhone and Android feature most people probably overlook",
+          "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+          "published": "2026-12-26T23:30:00+00:00",
+          "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "FCC gives AT&T permission to turn off copper landines in parts of 20 states",
+      "category": "phone",
+      "prescore": 32.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "FCC gives AT&T permission to turn off copper landines in parts of 20 states",
+          "url": "https://www.phonearena.com/news/at-t-hopes-to-reduce-its-copper-footprint_id185804",
+          "published": "2026-12-26T23:22:45+00:00",
+          "summary": "AT&T doesn't want to pay to keep its legacy copper landline network running in tip-top shape.",
+          "signal": {}
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds",
+      "category": "phone",
+      "prescore": 32.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds",
+          "url": "https://www.gizmochina.com/2026/12/26/asus-8gb-adol-microsd-card-launched-specs-price/",
+          "published": "2026-12-26T23:10:54+00:00",
+          "summary": "Asus has launched a new 8GB version of its Adol microSD card in China. The memory card carries the AC300 model number and is priced at 25.9 yuan (around $4). It is currently available on JD.com. Asus Adol AC300 Specifications The new 8GB variant comes in a Meteorite Gray colorway, unlike the red finish of […] The post Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds appe",
+          "signal": {}
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "Honor 800 series tipped to include a wide-screen smartphone - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 32.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "honor",
+          "smartphone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Honor 800 series tipped to include a wide-screen smartphone - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU2c0NFN0ZXp0eE9WZWIwTlAwbGVqX1RmbzVIX3ZIOHhxc2J2a3AxSFZNOTZwNkpuZXp3cXZSV3NxMmFnMnpnRVFNSTBzNzd1bE1OTTlaY2hldkpEbXMzZU9JcGNYMTAwRlFRMk1hSi1aR1NhOWVhSk01UGVKamlIQUJHTDhOZ9IBggFBVV95cUxONG9YX0JaTXc5R05JdVNRTzdycXZGQ2x5TXprQllTaHUzbTJkU21rU3Exd1NQeWluOHQtN0lnRjhsZFV3dTVPZnoxQmVUR05LczAyalJZR3lJLXhBZGpMcFU2emFySGw0Z214NHNNYklHVTFCNW9sVG00NGMybE4weVV3?oc=5",
+          "published": "2026-12-26T23:07:03+00:00",
+          "summary": "Honor 800 series tipped to include a wide-screen smartphone - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+      "category": "ai",
+      "prescore": 32.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+          "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+          "published": "2026-12-26T23:00:00+00:00",
+          "summary": "A chorus of tech industry titans have repeatedly claimed we've either reached, or are approaching, artificial general intelligence",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "Prime Video - OneLogin - PCMag - PCMag",
+      "category": "tech",
+      "prescore": 32.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Prime Video - OneLogin - PCMag - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1weENBSjZRTUdQX2FJQS11M1V1UGlVdERUOHphSEl1dHM3OFF6cnJlc2tEWk1VcVZyRHR2WEhlaFN0cTg4Smtjd09rTlNTaHJxQjd0eTRJdUlwM3FHUUttMjhVNmltd2x6OTJIZA?oc=5",
+          "published": "2026-12-26T22:56:54+00:00",
+          "summary": "Prime Video - OneLogin - PCMag PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "NordVPN - OneLogin - PCMag - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oX0RIU1FmY2ZOSW1aY0hFN1dxYnUyYWl1REhpLUs3eWE3aXlQNWRvc0ZDLTNJMmdCb2lvdWdMUWNIWjM1VXVHSThzalEwVHVBRTk5RzlzY09OLTNFZEE?oc=5",
+          "published": "2026-12-26T06:51:02+00:00",
+          "summary": "NordVPN - OneLogin - PCMag PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Apple Watch - OneLogin - PCMag - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PV0gtbUtwSmZ1WktFTk04QVoxZWNGWWRhajZVRkF2TjNWeHhReVJzcXZLLXl6U2oxQkhYaHZ5NXJibWsyTlpqSHlLcF91S0tGVkRfZU5kTnVqcGpRTEdGRWJ4ZmxuSlI4WTFJeg?oc=5",
+          "published": "2026-12-26T06:04:46+00:00",
+          "summary": "Apple Watch - OneLogin - PCMag PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Nothing Phone (4c) appears surprisingly similar to €119 TCL phone from 2025",
+      "category": "phone",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "nothing phone"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Nothing Phone (4c) appears surprisingly similar to €119 TCL phone from 2025",
+          "url": "https://www.gizmochina.com/2026/12/26/nothing-phone-4c-appears-surprisingly-similar-to-e119-tcl-phone-from-2025/",
+          "published": "2026-12-26T22:41:12+00:00",
+          "summary": "Several leaked Phone (4c) specifications line up closely with the TCL model The post Nothing Phone (4c) appears surprisingly similar to €119 TCL phone from 2025 appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "3 things to consider when buying a new Samsung phone",
+      "category": "phone",
+      "prescore": 31.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "3 things to consider when buying a new Samsung phone",
+          "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+          "published": "2026-12-26T22:30:00+00:00",
+          "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "Apple will let you customize its products — here's how to do it",
+      "category": "tech",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Apple will let you customize its products — here's how to do it",
+          "url": "https://www.engadget.com/2352898/apple-product-customization-guide/",
+          "published": "2026-12-26T22:00:00+00:00",
+          "summary": "Which Apple items can you get engraved?",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "category": "tech",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+          "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+          "published": "2026-12-26T21:45:50+00:00",
+          "summary": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer. Readiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas night, you could wake up to your first score on New Year’s Day. Here’s what I’d set up today. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "category": "tech",
+      "prescore": 31.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "playstation"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The reason why your PlayStation 5 has so many firmware updates",
+          "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+          "published": "2026-12-26T21:30:00+00:00",
+          "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+      "category": "tech",
+      "prescore": 31.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "microsoft",
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+          "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+          "published": "2026-12-26T21:05:00+00:00",
+          "summary": "Nadella wants defenders to get frontier AI at close to cost, days after attackers tore through a flaw in Microsoft's own software",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "xiaomi",
+          "huawei",
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYTg1YVVOVHZEcXhaeXZRd3NQTmNpLVhnSWs1R3hlZUhHLTJQNHlVVmYyeVU1ZlBLeHRZMEVla1NpQXAzQUpkanhSZzlLWmtMaVAzZERkTTBVSXVQVkRHbHh4RE9WMjV1SEhkV2M3SUNxb2RkUkk5Vkp1eDBzZnNqSkFwck1wZC1pcWphLThiSC1iZGhSWGFyS1JFb3hfOFZhR1HSAZ4BQVVfeXFMTlRaR0FfczBoVGtBQlFtVVBjekpDQ1lTWms2SGtPTTZIZHd4RUlfSUVjbTNSV1JqUGp2OEd4WHg3ampsRlNMT1h5Y1RsSlJPY09KOWdUS2VUTVVvQ3ZZdHV1VFE5cnZqcUZ0bmpyZmdmb3B4RE9EN1lLVWE4XzV6VTZGaFRRMkFpZHMxNTlJcmdTT3F5ZXIxSW5rbHpfRnc?oc=5",
+          "published": "2026-12-26T08:01:02+00:00",
+          "summary": "Deal: the Samsung Galaxy Z Fold8 Ultra is £470 off right now - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi Black Shark 4 vs. Samsung Galaxy S27 Ultra - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01UXZXdUxyXzNFVWJ5cHptVHpnaWJ2RGZEX1R3VkNwQ21UZ0wxOHI2bTVWRUJpTnlvbzFicElpdHRzM3p5Ym1LUkY2Yng0UmlKVkhiV0JWYnhRcnZPSmVWR2tLb0lVajh0dmQ3b2JXQlBBc3BfbFE?oc=5",
+          "published": "2026-12-26T18:52:19+00:00",
+          "summary": "Compare Xiaomi Black Shark 4 vs. Samsung Galaxy S27 Ultra GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy A58 bags one more certification - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlVoV1lveXFwQ2VHMGV6WmNIQ3NpWVhwcXNPbnQtWWtfZ2ZMcW5zNXFiXzdmelFjaDVHNEpBRXVVSmRvZ3ZSVWhUcnBwc3B1VFRON1hLTmdYdG83S1JrQWw5OTN5TWpqRmJxTTF0UGR1YzVIVHlKczhtcW15NjktQ1lfONIBf0FVX3lxTE9GUmlFWXBsVXlyeU9XT0RnWTVObFNsZHhxbHc1SVhIWTlZNHlZb05MYUZKbHAwb2VwQTNtUnQ5MTF1RlE4YU83TUtYMnAybnI3WjdrR2p5dXREVGoxQVI5SnRJOVl2SXphU1MxSTE3WldybVhMLTJjaHZtX2ZpTFk?oc=5",
+          "published": "2026-12-26T17:02:01+00:00",
+          "summary": "Samsung Galaxy A58 bags one more certification - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Samsung Galaxy Z Fold8 Ultra vs. Sony Xperia XZ - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tNzYwX1d3aHBLczdCNldOb19qbmZSdWJld1d6QXBNdW5MNFlBT3NkT0FoNDBRWEhPRkZiZU92VGp2Q0p2QVNwUmE3WDk5bVNIc2VJUW1wSHJSNUk0a09LVU9JMGVFSTk1STcwOG1CbUhkNjZF?oc=5",
+          "published": "2026-12-26T16:49:03+00:00",
+          "summary": "Compare Samsung Galaxy Z Fold8 Ultra vs. Sony Xperia XZ GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Samsung Galaxy A03s - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtcHhnNUFuX2tpU1E4LTZ3SUViTnBKanZEUTk1MTFCZXdxTFRrYXU4OGU2bktQdHRucVJ0dTY2NmpJbXpDeWt3QmZydkRwNjh2SWtvQnY3N0hIcmpGT1JxeG11RHlGV0E4dkZPX0VlVEx1Q3B5N2c?oc=5",
+          "published": "2026-12-26T20:48:09+00:00",
+          "summary": "Samsung Galaxy A03s GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Huawei P30 vs. Samsung Galaxy S27 Ultra - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tS0pVMlZRdXRrMXVpMFU4RzBLNG9YbUo0bll5ZlNvVUVmRTFmUWMtY2FzN2pGeHllUWwtNzBSZjA2d0stRWNsSmFiX2IxN00wc2lpX1c5UmRNTW45b1Rid25UZDA3dzlDalg0eUhjVWtTVWxQ?oc=5",
+          "published": "2026-12-26T04:58:23+00:00",
+          "summary": "Compare Huawei P30 vs. Samsung Galaxy S27 Ultra GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare OnePlus 10T vs. Sony Xperia 10 VIII - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5alJUUlNoYnJtT2Z5ajFvODJPX3VUTWtES25obmRDMnBkNHdQLTZ2Y1FsamhndzdoRDRmUXNtZHhzZWJMSHgtVzVobWVyTUMxWjJKQVg3SXotdHNFYW5tQXdvbVktazA5blRQRlE1VHR0d2Zpd1E?oc=5",
+          "published": "2026-12-26T18:48:55+00:00",
+          "summary": "Compare OnePlus 10T vs. Sony Xperia 10 VIII GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "Compare Oppo Find X10 Pro Max vs. OnePlus 10T - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "oppo",
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Oppo Find X10 Pro Max vs. OnePlus 10T - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14dERvaG5mSHNIczNyTlFSOG9TekNiei1jT1dTWlVxNGM5X2ZIVDNWRDcwSWlrVklodWxkVldMWW5ScU9OZWpDdHQ2TGNGSktiUFM0T0x3NGlHMGJFMlhzcm41S3lTNTdrYTduRWtnSld3MlgzM2c?oc=5",
+          "published": "2026-12-26T20:54:02+00:00",
+          "summary": "Compare Oppo Find X10 Pro Max vs. OnePlus 10T GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Oppo Reno17 F - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NaGNEMV9RRi1TbVV5Z2VvbTNBQkZSU1ZaTUwwQ1R6a3AwWUtRWkVoS1FrMHozTHBjeGMzYjIxZ0FQbHR3cF9wVzUza2JSU3VFWGlsYTQyOTZab19BUGJ3UDh3?oc=5",
+          "published": "2026-12-26T13:22:55+00:00",
+          "summary": "Compare Oppo Reno17 F GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "category": "phone",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "ios"
+        ],
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The 5 coolest new iOS 27 features that came out in 2026",
+          "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/",
+          "published": "2026-12-26T20:30:00+00:00",
+          "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "category": "tech",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+          "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+          "published": "2026-12-26T20:30:00+00:00",
+          "summary": "Welcome to Indie App Spotlight . This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact . If you actively use Safari, you’ll know that not every browser extension natively supports the browser. This is largely because an Apple Developer account costs $99/year when most browser extensions are f",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "These older iPad models are less likely to update in 2027",
+      "category": "tech",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "These older iPad models are less likely to update in 2027",
+          "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/",
+          "published": "2026-12-26T20:15:00+00:00",
+          "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "Compare Google Pixel 11 Pro XL vs. vivo X300 Ultra - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel",
+          "vivo"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Huawei Mate X8 vs Pixel 11 Pro Fold: Huawei Is Thinner and Lasts Longer, but Google Wins 3 of 6 Rounds",
+          "url": "https://memeburn.com/huawei-mate-x8-vs-pixel-11-pro-fold/",
+          "date": "2026-11-30T04:41:49+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Google Pixel 11 Pro XL vs. vivo X300 Ultra - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZTRKRWlYbEV3OEhPci15TXNTekZNSFJjT3NiVGppMFc5WGZNdmpObzIxbnFVaWlHQnc2R0VDYlYwSjItY2ctTVBMVWlzN1U5dno0Zkg1eFNyT0k5QVVLUXM2amVjS0Z5OThxTVhGdUxfanZFbmc?oc=5",
+          "published": "2026-12-26T20:19:49+00:00",
+          "summary": "Compare Google Pixel 11 Pro XL vs. vivo X300 Ultra GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+      "category": "tech",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "microsoft"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+          "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+          "published": "2026-12-26T20:00:00+00:00",
+          "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "2026 Winners and Losers: Google - GSMArena.com news - GSMArena.com",
+      "category": "tech",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "2026 Winners and Losers: Google - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10VHdzT1VEeENocDU5aV8xc2dnaVFVSko5M0p1dEQ2ZmhpMWU0V1YzT3lkdVJMMVhoVGk4Qjk5dzJHUTFXRlVDaWRpWXl3ZGNESy1UNk1YdF9WeWk1S2ZJaVJ1MGZESk1Ia2x6MVA5QmVZaERHZElNaDJ30gF2QVVfeXFMT3FCbmkwTEJwOEhISEZ6aTJPMUtwVDBpLXp2ZmowNTh2NGVBYlgwUDdQTnJVU1c1SE9wdFQwMkEtcW9qS0YwWjZBZ3hEVVB4TDI2cGlMLUlqcUF1MTZXOTc5dzBjZ2FsVGQ2Mk8zLVBRUVkxM1lQUQ?oc=5",
+          "published": "2026-12-26T20:02:02+00:00",
+          "summary": "2026 Winners and Losers: Google - GSMArena.com news GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "Grew up obsessed with Harry Potter? Let's see if you can ace our 30-question quiz",
+      "category": "tech",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Grew up obsessed with Harry Potter? Let's see if you can ace our 30-question quiz",
+          "url": "https://www.techradar.com/entertainment/spent-christmas-rewatching-harry-potter-put-your-hogwarts-knowledge-to-the-test-with-our-30-question-quiz",
+          "published": "2026-12-26T20:00:00+00:00",
+          "summary": "Think your years of devotion to the wizarding world make you an expert? Test your knowledge of the books, movies and everything they've inspired since.",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "Affordable Microsoft Surface rival launches with Core Ultra 5, 16 GB RAM, and stylus support",
+      "category": "tech",
+      "prescore": 30.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "microsoft"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Affordable Microsoft Surface rival launches with Core Ultra 5, 16 GB RAM, and stylus support",
+          "url": "https://www.gizmochina.com/2026/12/26/affordable-microsoft-surface-rival-launches-with-core-ultra-5-16-gb-ram-and-stylus-support/",
+          "published": "2026-12-26T19:48:48+00:00",
+          "summary": "Chuwi launches the updated Hi10 Max 2-in-1 tablet with an Intel Core Ultra 5 125U, 16GB RAM, stylus support, and a $629 launch discount. The post Affordable Microsoft Surface rival launches with Core Ultra 5, 16 GB RAM, and stylus support appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+      "category": "ai",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
+          "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser/",
+          "published": "2026-12-26T19:15:00+00:00",
+          "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "category": "ai",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "The Decoder",
+          "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+          "published": "2026-12-26T19:10:36+00:00",
+          "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve com",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "2026's 5 biggest AI flops and fails",
+      "category": "ai",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "2026's 5 biggest AI flops and fails",
+          "url": "https://www.techradar.com/ai-platforms-assistants/openai-killed-off-sora-claude-got-dumber-and-samsung-made-an-ai-fridge-nobody-wanted-the-5-biggest-ai-fails-of-2026",
+          "published": "2026-12-26T19:00:00+00:00",
+          "summary": "AI didn't get everything right in 2026. Here are my five biggest AI disappointments of the year.",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "How to watch the Ludwig 2026 Christmas special for *FREE* from anywhere",
+      "category": "tech",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "How to watch the Ludwig 2026 Christmas special for *FREE* from anywhere",
+          "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-ludwig-2026-christmas-special-for-free-from-anywhere",
+          "published": "2026-12-26T19:00:00+00:00",
+          "summary": "Here's how to watch the Ludwig 2026 Christmas special free from anywhere, with David Suchet starring in the festive homage to Agatha Christie's Hercule Poirot.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Newcastle vs Man City: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/newcastle-vs-man-city-free-premier-league-2026-27",
+          "published": "2026-12-26T18:00:00+00:00",
+          "summary": "How you can watch Newcastle vs Man City in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch The Repair Shop at Christmas 2026 —Stream from anywhere for free",
+          "url": "https://www.techradar.com/how-to-watch-the-repair-shop-at-christmas-2026",
+          "published": "2026-12-26T16:30:00+00:00",
+          "summary": "Here's how to watch The Repair Shop at Christmas for free from anywhere this Boxing Day, as the experts return to the barn to restore more treasured possessions on BBC One.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Everton vs Sunderland: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/everton-vs-sunderland-free-premier-league-2026-27",
+          "published": "2026-12-26T13:00:00+00:00",
+          "summary": "How you can watch Everton vs Sunderland in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Spurs vs Bournemouth: Free streams & TV channels for Premier League 2026/27 Boxing Day match",
+          "url": "https://www.techradar.com/entertainment/football/watch-spurs-vs-bournemouth-premier-league-2026-27",
+          "published": "2026-12-26T12:15:00+00:00",
+          "summary": "All the ways to watch Spurs vs Bournemouth live streams from anywhere in the Premier League 2026/27 for a Boxing Day clash at the Tottenham Hotspur Stadium.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Boxing Day Racing 2026 for FREE: TV guide, live streams & King George VI Chase time",
+          "url": "https://www.techradar.com/entertainment/horse-racing/watch-boxing-day-racing-2026-king-george-vi-chase-free",
+          "published": "2026-12-26T07:00:00+00:00",
+          "summary": "All the ways to watch King George VI Chase 2026 live streams from anywhere – including for FREE – as 2024 winner Banbridge hunts a second win.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch South Africa vs England 2026 2nd Test: Free Cricket Streams & TV Channels, Day 2, Eng bat after bowling SA out for 247",
+          "url": "https://www.techradar.com/entertainment/cricket/watch-south-africa-vs-england-2026-2nd-test-free",
+          "published": "2026-12-26T05:00:00+00:00",
+          "summary": "All the ways to watch the South Africa vs England 2026 2nd Test for free from anywhere – it's advantage England as the sides head to Centurion for round two.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "Compare Honor X6d vs. Honor X6c - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi",
+          "honor",
+          "oneplus"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Honor X6d vs. Honor X6c - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWDVTb045MndtOUFhVUFLRy1SUmZVQ3pTZHdxMHVuZFpTZlBweFZsdVNrNnhzY1J5VTVVeHdKbTBSckxWZ0VGRE9kcmdrMERlTnNSc3JVM3FqZmVwaUxVZ2Foaks4SFpUWmkwWHBNNk1EVUNLRlE?oc=5",
+          "published": "2026-12-26T18:52:05+00:00",
+          "summary": "Compare Honor X6d vs. Honor X6c GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare OnePlus 10T vs. Honor Choice T10 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MeGtlNmhuSzkxNV9oejM1UWZPV3AzZXQyT19rY1FVODhfcmw2QUxsQ1puNWcxMEVNZEVnZ2xUcER0ZXZIUEhQa2hFN0VlLWxpX3dZZlh2dXJWemo0eXZmNG55bjQwcXpjUTVydE5ZWkwxUEJHaVE?oc=5",
+          "published": "2026-12-26T16:52:22+00:00",
+          "summary": "Compare OnePlus 10T vs. Honor Choice T10 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Xiaomi Redmi K100 Pro Max vs. OnePlus 10T - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wdXg2SkxCWDdQUTlzVHpUR0txbWR1MDU4d3pnZ3pZbUFDdGI2M2xuVWEzSUtTOE1jQkVBZnN4cXZQVXBWR3k0RVk3TjJfeFZpYldEdjg4YVh1QnN3dmZoNWdQdzFqQXUza2FMUzFhWUpYT2lsbmc?oc=5",
+          "published": "2026-12-26T18:49:01+00:00",
+          "summary": "Compare Xiaomi Redmi K100 Pro Max vs. OnePlus 10T GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Compare vivo V80 FE vs. vivo S70 - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "vivo"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare vivo V80 FE vs. vivo S70 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04ZldadU12Q0ZOalcxTVNMZlYzMFlBRFJQUG5RVG1rdGFWYkJJdjdVb0NRUFVOXzBJZHV3QjA2YktDOUJON3NvLVhDUGVPNk9SbHZKeUFuX2d4TWs4dUQxNWVwMWdZWGVocjN6R2dZaVl2RGFkVnc?oc=5",
+          "published": "2026-12-26T18:52:05+00:00",
+          "summary": "Compare vivo V80 FE vs. vivo S70 GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "The Latest and Best Deals - PCMag",
+      "category": "tech",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "The Latest and Best Deals - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE16MlRQMjQ3ZmJVVjY5TXktVlp4UXVtTDlkb2R4RjVaNVRWc2lwSjJOZ09qU1luVGhVQTg5Qk53SHU?oc=5",
+          "published": "2026-12-26T18:55:56+00:00",
+          "summary": "The Latest and Best Deals PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "category": "ai",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+          "url": "https://www.techmeme.com/261226/p8#a261226p8",
+          "published": "2026-12-26T18:01:17+00:00",
+          "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "Just got a new iPad? Here are 5 things to do first",
+      "category": "tech",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Just got a new iPad? Here are 5 things to do first",
+          "url": "https://www.techradar.com/tablets/ipad/just-got-a-new-ipad-here-are-5-things-to-do-first-to-make-it-even-better",
+          "published": "2026-12-26T18:00:00+00:00",
+          "summary": "I've highlighted five iPadOS settings and features to tweak on your new iPad.",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "Xgody Gimbal N8 Review: The Brightest Budget Projector We've Tested - PCMag",
+      "category": "tech",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.7
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "Xgody Gimbal N8 Review: The Brightest Budget Projector We've Tested - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SOVgzbG5xZWxYQXpYQ1JVeEpBenVjR3FRWjJudXlMQ0JXWHRZckRzU2k0OWlUMndyUHJ2V01CQlpsNDVXWjRZeGFIbVp5LUtTZ3U2bHF2d2k?oc=5",
+          "published": "2026-12-26T18:00:11+00:00",
+          "summary": "Xgody Gimbal N8 Review: The Brightest Budget Projector We've Tested PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "This $199 Windows 11 Pro License Is Under $10 - PCMag",
+      "category": "tech",
+      "prescore": 29.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.7
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "This $199 Windows 11 Pro License Is Under $10 - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05Wlk1UDltZXdBbWJNLXBVS2V5MTc1Sl9WT3pYajc2Y1ZuQWFhQTFKLVJzbnRjT3JiRlZsaTVYTnBUUU13VmNMOVNVajlNYnZtWUkzdFJxaUdSUXBzclFJU3k3d2dtWVNZZkRmS1NrTlFaVnRiNkM3V1N2WQ?oc=5",
+          "published": "2026-12-26T18:00:11+00:00",
+          "summary": "This $199 Windows 11 Pro License Is Under $10 PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}

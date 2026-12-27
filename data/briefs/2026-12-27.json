@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "language": "en",
+  "summary": "Quiet post-Christmas Sunday with nothing breaking: the lead is a Science study on chatbots dropping safe medical advice under pushback, and the phone picks lean on testable, new-device pieces. Reddit failed to crawl (403), and the editorial profile is over 30 days old (built 2026-11-13).",
+  "topics": [
+    {
+      "rank": 1, "candidate_ids": ["c01"], "category": "ai", "urgency": "today", "traffic_potential": "high", "score": 76,
+      "working_title": "AI chatbots often drop safe medical advice when you push back, study finds",
+      "why_now": "TechCrunch, The Decoder and Techmeme (citing The Guardian) covered the Science study on Dec 26. First replies met the minimum safety bar 95.6% of the time, but 82.6% of conversations later had a safety failure.",
+      "angle": "Run a short scripted pushback test on the free ChatGPT, Gemini and Claude apps and show the replies. The researchers used the API, and Google and OpenAI say that does not reflect their consumer apps.",
+      "format": "explainer", "est_words": 1300,
+      "headline_options": ["AI Chatbots Give Safe Medical Advice at First. Pushing Back Changes It", "Why You Shouldn't Argue With a Chatbot About Your Symptoms"],
+      "seo_keywords": ["is chatgpt safe for medical advice", "ai medical advice study", "can i trust chatgpt with symptoms"],
+      "sources": [
+        {"title": "TechCrunch: AI chatbots abandon safe medical advice when users push back", "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"},
+        {"title": "The Decoder: study warns against pushing chatbots on medical advice", "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"}
+      ],
+      "notes_for_writer": "Study is in Science (doi 10.1126/science.ael6556): 13 models, 30 scripted scenarios, 360 conversations run May 30 and June 1, so the models are older. Label your own test as a small spot check, not a replication. One scenario involves suicidal thoughts: don't repeat method details and include the 988 lifeline if you mention it."
+    },
+    {
+      "rank": 2, "candidate_ids": ["c29"], "category": "phone", "urgency": "today", "traffic_potential": "medium", "score": 72,
+      "working_title": "FCC lets AT&T shut off copper landlines in parts of 20 states",
+      "why_now": "PhoneArena reported the FCC permission on Dec 26. It affects US households directly, and Memeburn has not covered it.",
+      "angle": "A reader checklist: which states and areas are covered, when service ends, what replaces it, and what to ask about 911, medical alert devices and alarm systems.",
+      "format": "explainer", "est_words": 1100,
+      "headline_options": ["AT&T Can Turn Off Copper Landlines in Parts of 20 States. Check Yours", "Losing Your AT&T Landline? What to Ask Before the Copper Goes"],
+      "seo_keywords": ["att copper landline shut off", "att ending landline service states", "fcc att copper retirement"],
+      "sources": [{"title": "PhoneArena: FCC gives AT&T permission to turn off copper landlines", "url": "https://www.phonearena.com/news/at-t-hopes-to-reduce-its-copper-footprint_id185804"}],
+      "notes_for_writer": "Single source, and the article page blocked our fetch, so only the headline and summary were checked. Confirm the state list, dates and conditions in the FCC filing or AT&T's own notice before writing. Skip it if you can't."
+    },
+    {
+      "rank": 3, "candidate_ids": ["c44"], "category": "tech", "urgency": "evergreen", "traffic_potential": "medium", "score": 68,
+      "working_title": "Which older iPads could miss iPadOS 28",
+      "why_now": "Engadget flagged three at-risk models on Dec 26. It suits holiday hand-me-downs and used-iPad shopping, with a search tail up to Apple's expected June announcement.",
+      "angle": "Help owners and used buyers decide: how to identify your model, what you keep after updates stop, and which used iPads to avoid.",
+      "format": "explainer", "est_words": 1100,
+      "headline_options": ["Three iPads That Could Miss iPadOS 28, and How to Check Yours", "Buying a Used iPad? These 3 Models May Be Near Their Last Big Update"],
+      "seo_keywords": ["ipados 28 supported devices", "which ipads will not get ipados 28", "is ipad 9th generation still supported"],
+      "sources": [{"title": "Engadget: older iPad models less likely to update in 2027", "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027/"}],
+      "notes_for_writer": "This is a forecast from Apple's past patterns, not an Apple announcement. Say so in the headline or first line. Models named: iPad 9th gen, iPad mini 6th gen, iPad Air 4th gen. Show how to find the model name on a real iPad."
+    },
+    {
+      "rank": 4, "candidate_ids": ["c37"], "category": "phone", "urgency": "today", "traffic_potential": "medium", "score": 66,
+      "working_title": "New Apple Watch Series 12 or Ultra 4: set up the Readiness score and live heart rate",
+      "why_now": "New owners are setting up watches after Christmas, and 9to5Mac published a setup guide on Dec 26. Readiness needs at least seven nights of sleep data, so starting now matters.",
+      "angle": "First-week checklist with our own screenshots: what works on day one, what takes a week, and why Readiness might not show up.",
+      "format": "how-to", "est_words": 1100,
+      "headline_options": ["Got an Apple Watch Series 12? Why Your Readiness Score Takes a Week", "Apple Watch Ultra 4 Setup: 4 Features to Turn On First"],
+      "seo_keywords": ["apple watch readiness score not showing", "apple watch series 12 setup", "apple watch live heart rate complication"],
+      "sources": [{"title": "9to5Mac: how to get the most out of Apple Watch Series 12 or Ultra 4", "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/"}],
+      "notes_for_writer": "Test on a real watch if the team has one; otherwise say it wasn't tested. 9to5Mac says Readiness in the Health app needs iOS 27.3, and the setup needs watchOS 27. Don't list Siri Recap or Live Rewind as available: they are only in the watchOS 27.4 beta."
+    },
+    {
+      "rank": 5, "candidate_ids": ["c05"], "category": "ai", "urgency": "evergreen", "traffic_potential": "medium", "score": 65,
+      "working_title": "Laptop-sized AI models trail frontier AI by about 11 months",
+      "why_now": "Epoch AI's analysis is on the Hacker News front page with 868 points and 364 comments.",
+      "angle": "Translate it for buyers: what hardware the claim assumes, what local models still do badly, and a hands-on run of one on a team laptop.",
+      "format": "explainer", "est_words": 1200,
+      "headline_options": ["The AI on Your Laptop Is About 11 Months Behind the Best Cloud Models", "Can a Laptop Run Frontier-Class AI? What an 11-Month Lag Means"],
+      "seo_keywords": ["best local ai model for laptop", "can i run ai on my laptop", "open weight models 48gb macbook"],
+      "sources": [{"title": "Epoch AI: the gap between laptop-sized open models and the frontier", "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"}],
+      "notes_for_writer": "Laptop-sized means under 40B parameters on a 48GB MacBook Pro (cited at $3,299), not an average laptop. Factual recall lags about 28.5 months. Consider updating our Dec 16 local-AI guide or Dec 17 local-coding-LLMs piece instead of adding a near-duplicate."
+    },
+    {
+      "rank": 6, "candidate_ids": ["c21"], "category": "phone", "urgency": "evergreen", "traffic_potential": "medium", "score": 62,
+      "working_title": "How to stop Android apps from using your mobile data",
+      "why_now": "Engadget published a guide on Dec 26. It is a steady search problem, and new Android phones are being set up this week.",
+      "angle": "Test the steps on a Pixel and a Galaxy and show the difference: blocking background data is not the same as making an app Wi-Fi only.",
+      "format": "how-to", "est_words": 1100,
+      "headline_options": ["How to Stop an Android App From Using Mobile Data on Pixel and Galaxy", "Data Running Out? How to Make Android Apps Wi-Fi Only"],
+      "seo_keywords": ["block app from using mobile data android", "set app to wifi only samsung", "android data saver"],
+      "sources": [{"title": "Engadget: how to block apps from using mobile data on Android", "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/"}],
+      "notes_for_writer": "Verify menu paths on the device and One UI or Android version you use. If mentioning the NetGuard firewall app, note it takes the VPN slot, so it can't run with a regular VPN."
+    },
+    {
+      "rank": 7, "candidate_ids": ["c25"], "category": "phone", "urgency": "today", "traffic_potential": "medium", "score": 58,
+      "working_title": "Pebble update adds watch face plugins and Find My Phone",
+      "why_now": "PhoneArena reported the PebbleOS update on Dec 26, with a claimed 35.4-day battery life for the Pebble 2 Duo. Memeburn has not covered it.",
+      "angle": "What owners get and how to turn it on, plus what the longer battery claim means for someone considering a simpler smartwatch.",
+      "format": "news", "est_words": 1100,
+      "headline_options": ["Pebble Update Adds Find My Phone and Stretches the 2 Duo to 35.4 Days", "What's New in PebbleOS: Plugins, Find My Phone and Longer Battery"],
+      "seo_keywords": ["pebble update", "pebble 2 duo battery life", "pebbleos find my phone"],
+      "sources": [{"title": "PhoneArena: Pebble watches get watch face plugins and a big battery boost", "url": "https://www.phonearena.com/news/pebble-watches-get-watch-face-plugins-and-a-big-battery-boost_id185806"}],
+      "notes_for_writer": "The article page blocked our fetch. Check the official PebbleOS release notes for which models get each feature and how the battery figure was measured."
+    },
+    {
+      "rank": 8, "candidate_ids": ["c18"], "category": "phone", "urgency": "evergreen", "traffic_potential": "medium", "score": 56,
+      "working_title": "Belkin's semi-solid-state iPhone power banks: prices and what you get",
+      "why_now": "9to5Mac published a hands-on on Dec 26 of two new Belkin batteries: 10,000mAh at $89.95 and a 5,000mAh MagSafe pack at $69.99.",
+      "angle": "Explain what semi-solid-state changes, check live Amazon prices, and work out whether the premium makes sense for an iPhone owner.",
+      "format": "explainer", "est_words": 1100,
+      "headline_options": ["Belkin's Semi-Solid-State Power Banks Start at $69.99. Worth Paying For?", "What Is a Semi-Solid-State Battery? Belkin's New iPhone Packs Explained"],
+      "seo_keywords": ["semi solid state power bank", "belkin magsafe battery price", "belkin 10000mah power bank"],
+      "sources": [{"title": "9to5Mac hands-on: Belkin semi-solid-state batteries", "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/"}],
+      "notes_for_writer": "We haven't tested these; attribute the hands-on impressions to 9to5Mac. The 10,000mAh model is 220g with up to 60W output, and the MagSafe one does 15W Qi2. Verify semi-solid-state safety or lifespan claims with Belkin before repeating them."
+    }
+  ],
+  "watchlist": [
+    "Anthropic's unreleased 'Model 7' solving problems without showing its work (The Decoder, single source)",
+    "Jensen Huang's staff message about rebuilding trust (TechRadar, single source): check before covering",
+    "Nothing Phone (4c): India launch expected Dec 28; GizmoChina says leaked specs resemble a €119 TCL phone",
+    "Honor 800 series tipped to include a wide-screen phone (early GSMArena leak)",
+    "Crypto: no clear news driver in today's crawl, only CoinGecko trending coins"
+  ],
+  "upcoming": [
+    {"date": "2027-01-03", "event": "New Congress is sworn in and the CLARITY Act lapses with the old one", "prep_idea": "Draft a 'what happens to US crypto rules now' explainer"},
+    {"date": "2027-01-06", "event": "CES 2027 show opens in Las Vegas (runs through Jan 9)", "prep_idea": "Write the 'what to expect at CES 2027' preview this week"}
+  ]
+}
