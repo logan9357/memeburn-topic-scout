@@ -1,0 +1,3230 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:03:42.376277+00:00",
+  "crawl_errors": [
+    {
+      "source": "Reddit",
+      "error": "HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/r/technology/top.json?t=day&limit=15"
+    }
+  ],
+  "candidate_count": 60,
+  "candidates": [
+    {
+      "title": "Bitcoin (BTC) trending on CoinGecko (-1.7% 24h)",
+      "category": "crypto",
+      "prescore": 45.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 10,
+        "freshness": 15.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": 1
+        },
+        "newest_hours": 0.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "btc",
+          "token"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinGecko trending",
+          "title": "Bitcoin (BTC) trending on CoinGecko (-1.7% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "published": "2026-12-28T05:03:23.020777+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 1,
+            "price_change_24h": -1.7248540573092404,
+            "market_cap_rank": 1
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Venice Token (VVV) trending on CoinGecko (+0.1% 24h)",
+          "url": "https://www.coingecko.com/en/coins/venice-token",
+          "published": "2026-12-28T05:03:23.020809+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 2,
+            "price_change_24h": 0.14333234561927144,
+            "market_cap_rank": 47
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Aave (AAVE) trending on CoinGecko (-0.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/aave",
+          "published": "2026-12-28T05:03:23.020819+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 3,
+            "price_change_24h": -0.45397614230465905,
+            "market_cap_rank": 53
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Zilliqa (ZIL) trending on CoinGecko (+10.5% 24h)",
+          "url": "https://www.coingecko.com/en/coins/zilliqa",
+          "published": "2026-12-28T05:03:23.020825+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 4,
+            "price_change_24h": 10.538646321723299,
+            "market_cap_rank": 668
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Zcash (ZEC) trending on CoinGecko (-2.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/zcash",
+          "published": "2026-12-28T05:03:23.020832+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 5,
+            "price_change_24h": -2.4482293324007207,
+            "market_cap_rank": 11
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Bittensor (TAO) trending on CoinGecko (-1.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/bittensor",
+          "published": "2026-12-28T05:03:23.020837+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 6,
+            "price_change_24h": -1.3755190770844052,
+            "market_cap_rank": 37
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Sui (SUI) trending on CoinGecko (-1.4% 24h)",
+          "url": "https://www.coingecko.com/en/coins/sui",
+          "published": "2026-12-28T05:03:23.020842+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 7,
+            "price_change_24h": -1.412686987723525,
+            "market_cap_rank": 36
+          }
+        },
+        {
+          "source": "CoinGecko trending",
+          "title": "Pump.fun (PUMP) trending on CoinGecko (+3.2% 24h)",
+          "url": "https://www.coingecko.com/en/coins/pump-fun",
+          "published": "2026-12-28T05:03:23.020847+00:00",
+          "summary": "",
+          "signal": {
+            "coingecko_rank": 8,
+            "price_change_24h": 3.2282711357995124,
+            "market_cap_rank": 60
+          }
+        }
+      ],
+      "id": "c01",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to cash out",
+          "bitcoin how to make money",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at today",
+          "what is bitcoin mining",
+          "what is bitcoin worth right now",
+          "what is bitcoin and how does it work",
+          "what is bitcoin trading at today"
+        ]
+      }
+    },
+    {
+      "title": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)",
+      "category": "tech",
+      "prescore": 44.7,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "vivo"
+        ],
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "tiktok"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch (Juro Osawa/The Information)",
+          "url": "https://www.techmeme.com/261227/p19#a261227p19",
+          "published": "2026-12-28T03:55:01+00:00",
+          "summary": "Juro Osawa / The Information : ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch — For its next global hit, TikTok creator ByteDance is looking to a new entertainment format that has swept China and is starting …",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery",
+          "url": "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/",
+          "published": "2026-12-28T04:26:15+00:00",
+          "summary": "Vivo launched its S70 series in mid-December, and the brand has since teased a durability-focused Pro Max phone for its Y series. Vivo has now confirmed the name and launch date of that model, revealing that the Vivo Y700 Pro Max will debut in early January, opening the brand’s 2027 lineup. Vivo Y700 Pro Max […] The post Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery app",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Ugreen launches Studio Max 8 headphones with 48dB ANC, LDAC, AI translation & 120h battery life",
+          "url": "https://www.gizmochina.com/2026/12/28/ugreen-studio-max-8-headphones-launched-specs-price/",
+          "published": "2026-12-28T00:41:53+00:00",
+          "summary": "Ugreen has launched its latest over-ear Bluetooth headphones, the Studio Max 8, in China. The headphones are priced at 599 yuan (around $89) and are now available for purchase. Ugreen Studio Max 8 Specifications The Ugreen Studio Max 8 features 40mm carbon fiber dynamic drivers tuned in collaboration with four-time Grammy Award winner Terri Lyne […] The post Ugreen launches Studio Max 8 headphones",
+          "signal": {}
+        },
+        {
+          "source": "GizmoChina",
+          "title": "Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds",
+          "url": "https://www.gizmochina.com/2026/12/26/asus-8gb-adol-microsd-card-launched-specs-price/",
+          "published": "2026-12-26T23:10:54+00:00",
+          "summary": "Asus has launched a new 8GB version of its Adol microSD card in China. The memory card carries the AC300 model number and is priced at 25.9 yuan (around $4). It is currently available on JD.com. Asus Adol AC300 Specifications The new 8GB variant comes in a Meteorite Gray colorway, unlike the red finish of […] The post Asus launches an ultra-affordable 8GB microSD card with 100MB/s read speeds appe",
+          "signal": {}
+        }
+      ],
+      "id": "c02"
+    },
+    {
+      "title": "j.k. dobbins",
+      "category": "ai",
+      "prescore": 43.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 9.3,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 5000,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "agent"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Google Trends US",
+          "title": "j.k. dobbins",
+          "url": "https://www.newsbreak.com/news/5091315248479-ex-eagles-starter-called-nfl-s-biggest-free-agent-bust",
+          "published": "2026-12-28T04:10:00+00:00",
+          "summary": "Ex-Eagles Starter Called NFL’s Biggest Free Agent Bust",
+          "signal": {
+            "trends_traffic": 5000
+          }
+        }
+      ],
+      "id": "c03"
+    },
+    {
+      "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
+      "category": "phone",
+      "prescore": 43.9,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "pixel"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "From the OG Pixel to Pixel 11, Google’s official wallpapers show what’s inside your phone",
+          "url": "https://www.androidauthority.com/google-pixel-internal-wallpapers-all-generations-3749988/",
+          "published": "2026-12-28T02:49:23+00:00",
+          "summary": "Finally, a way to see your Pixel's insides without risking a cracked screen.",
+          "signal": {}
+        },
+        {
+          "source": "PhoneArena",
+          "title": "From Pixel 1 to Pixel 11, Google just showed what's inside its Pixel phones",
+          "url": "https://www.phonearena.com/news/google-just-showed-whats-inside-its-pixel-phones_id185798",
+          "published": "2026-12-26T08:12:39+00:00",
+          "summary": "A hidden side of all major Pixel phones has been revealed.",
+          "signal": {}
+        }
+      ],
+      "id": "c04",
+      "informational_keywords": {
+        "how_to": [
+          "pixel how to screenshot",
+          "pixel how to split screen",
+          "pixel how to restart phone",
+          "pixel how to make a sticker",
+          "pixel how to screen record",
+          "pixel how to scan document"
+        ],
+        "what_is": [
+          "what is pixel launcher",
+          "what is pixelsnap",
+          "what is pixel 11 pro",
+          "what is pixel cleaning",
+          "what is pixel pitch"
+        ]
+      }
+    },
+    {
+      "title": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
+      "category": "ai",
+      "prescore": 43.4,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue (Francisco Rodrigues/CoinDesk)",
+          "url": "https://www.techmeme.com/261227/p16#a261227p16",
+          "published": "2026-12-28T01:55:01+00:00",
+          "summary": "Francisco Rodrigues / CoinDesk : A look at Bitcoin pioneer Erik Voorhees' Venice AI, valued at $1B in July, which lets users access 200+ AI models, and claims $15M-$17M in November revenue — A science fiction trailer that drew more than 35 million views on X last month opens with a fictional account of a battle in the skies over the German city of Nuremberg in 1561.",
+          "signal": {}
+        },
+        {
+          "source": "CoinDesk",
+          "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+          "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+          "published": "2026-12-26T12:30:00+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c05",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is ai psychosis",
+          "what is airplane mode"
+        ]
+      }
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "category": "ai",
+      "prescore": 42.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 8.7,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 524,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "claude",
+          "anthropic"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "published": "2026-12-28T02:32:15+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 524,
+            "hn_comments": 145
+          }
+        }
+      ],
+      "id": "c06",
+      "informational_keywords": {
+        "how_to": [
+          "anthropic how to pronounce",
+          "anthropic how to buy stock",
+          "anthropic how to build agents",
+          "anthropic how to use claude code",
+          "anthropic how to prompt",
+          "anthropic how to invest"
+        ],
+        "what_is": [
+          "what is anthropic ai",
+          "what is anthropic ipo",
+          "what is anthropic company",
+          "what is anthropic stock",
+          "what is anthropic stock symbol"
+        ]
+      }
+    },
+    {
+      "title": "How to watch 49ers vs Chiefs for FREE: live stream NFL Week 16 game",
+      "category": "tech",
+      "prescore": 42.3,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.3
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "How to watch 49ers vs Chiefs for FREE: live stream NFL Week 16 game",
+          "url": "https://www.techradar.com/entertainment/sports/49ers-vs-chiefs-nfl-2026-week-16-free",
+          "published": "2026-12-27T19:25:00+00:00",
+          "summary": "All the ways to watch 49ers vs Chiefs for free online, with Brock Purdy and Patrick Mahomes set to star in the 2026 NFL Week 16 game at Arrowhead Stadium.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch A Tale of Two Cities for free — stream from anywhere",
+          "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-a-tale-of-two-cities",
+          "published": "2026-12-27T19:00:00+00:00",
+          "summary": "Kit Harrington stars in this remake of the classic period drama. Here's how to watch A Tale of Two Cities online from anywhere, and for free.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "There's a sneaky way to watch Crystal Palace vs Arsenal for *FREE*",
+          "url": "https://www.techradar.com/entertainment/football/sneaky-way-to-watch-crystal-palace-vs-arsenal-free-premier-league-2026-27",
+          "published": "2026-12-27T17:30:00+00:00",
+          "summary": "We've found a sneaky way to watch Crystal Palace vs Arsenal for free online from anywhere in the world.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Agatha Christie's Tommy & Tuppence on Channel 5 — Stream from anywhere for free",
+          "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-agatha-christies-tommy-tuppence",
+          "published": "2026-12-27T17:00:00+00:00",
+          "summary": "Antonia Thomas and Josh Dylan help bring this classic story into the modern era. Here, we explain how to watch Agatha Christie's Tommy & Tuppence for FREE.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Watch Luke Littler vs Scott Williams for free: Live streams",
+          "url": "https://www.techradar.com/entertainment/sport/watch-luke-littler-vs-scott-williams-pdc-world-darts-championship-2027-3rd-round-free",
+          "published": "2026-12-27T15:00:00+00:00",
+          "summary": "Here's how to watch Luke Littler vs Scott Williams for free online from anywhere in Round 3 of the PDC World Darts Championship 2027.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Man Utd vs Nottm Forest: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/man-utd-vs-nottm-forest-free-premier-league-2026-27",
+          "published": "2026-12-27T14:30:00+00:00",
+          "summary": "How you can watch Man Utd vs Nottm Forest in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch the Ludwig 2026 Christmas special for *FREE* from anywhere",
+          "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-ludwig-2026-christmas-special-for-free-from-anywhere",
+          "published": "2026-12-26T19:00:00+00:00",
+          "summary": "Here's how to watch the Ludwig 2026 Christmas special free from anywhere, with David Suchet starring in the festive homage to Agatha Christie's Hercule Poirot.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "How to watch Newcastle vs Man City: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+          "url": "https://www.techradar.com/entertainment/football/newcastle-vs-man-city-free-premier-league-2026-27",
+          "published": "2026-12-26T18:00:00+00:00",
+          "summary": "How you can watch Newcastle vs Man City in the Premier League for free online from anywhere in the world with TV channels, kick-off time included.",
+          "signal": {}
+        }
+      ],
+      "id": "c07"
+    },
+    {
+      "title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+      "category": "phone",
+      "prescore": 41.1,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Your Galaxy phone has a secret detective that tracks odd background behavior. Here’s how to use it",
+          "url": "https://www.androidauthority.com/how-to-use-samsung-nice-catch-3748078/",
+          "published": "2026-12-26T10:00:35+00:00",
+          "summary": "Saves you a lot of the guesswork and time.",
+          "signal": {}
+        },
+        {
+          "source": "9to5Mac",
+          "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+          "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+          "published": "2026-12-27T21:11:54+00:00",
+          "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too. Here are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c08",
+      "informational_keywords": {
+        "how_to": [
+          "galaxy how to screenshot",
+          "galaxy how to split screen",
+          "galaxy how to screen record",
+          "galaxy how to draw",
+          "galaxy how to check battery health",
+          "galaxy how to delete apps"
+        ],
+        "what_is": [
+          "what is galaxy avatar app",
+          "what is galaxy buds app on android",
+          "what is galaxy buds",
+          "what is galaxy wearable",
+          "what is galaxy avatar"
+        ]
+      }
+    },
+    {
+      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+      "category": "ai",
+      "prescore": 39.8,
+      "score_breakdown": {
+        "source_diversity": 20,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 9.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 10.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 2,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+          "url": "https://www.techmeme.com/261227/p9#a261227p9",
+          "published": "2026-12-27T16:15:01+00:00",
+          "summary": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography underpins the security of the internet …",
+          "signal": {}
+        },
+        {
+          "source": "The Decoder",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "published": "2026-12-27T18:35:03+00:00",
+          "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encr",
+          "signal": {}
+        }
+      ],
+      "id": "c09",
+      "informational_keywords": {
+        "how_to": [
+          "gemini carbon how to use",
+          "gemini carbon how to get",
+          "gemini carbon how to access",
+          "gemini 4 carbon how to use",
+          "gemini 4 carbon how to get",
+          "gemini carbon token price"
+        ],
+        "what_is": [
+          "what is gemini carbon good at",
+          "what is gemini carbon vs argon",
+          "what is gemini carbon 4",
+          "what is gemini carbon vs neon",
+          "what is gemini carbon used for"
+        ]
+      }
+    },
+    {
+      "title": "You're Missing Out on Helpful Windows 11 Features. 40 Tricks You Have to Try - PCMag",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.2
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "You're Missing Out on Helpful Windows 11 Features. 40 Tricks You Have to Try - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHM4NVZKMnJfdnVER3dmcVBUWkNBOHJvc09WZDc2bmNpOVBxbndkVVRsTmk4VGN3WXd1M0tTT3RpNm45SlNIYjVHN3lEdGRDUy05Y0R3dDNzNDE5d3lmYUNHZG5MVTJudUJEVWVhWDhWNU5zMDBMM21oekJicVZRNHcwTXZoUmc0OEdGazRwaTdELVl2TENNUDl4SC04WHM?oc=5",
+          "published": "2026-12-28T04:51:33+00:00",
+          "summary": "You're Missing Out on Helpful Windows 11 Features. 40 Tricks You Have to Try PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c10"
+    },
+    {
+      "title": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews - PCMag",
+      "category": "tech",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PCMag",
+          "title": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJSUZJWHd4clFXYk1RaGFad0wtTjhRZXpkLWNpTjlpeFRWb3Ria1IxWGF2THVZbDhQQlAtU1RBRTNnVVFZb1dRYkRmUzNwMkJuTFFZUlBMTQ?oc=5",
+          "published": "2026-12-27T15:10:45+00:00",
+          "summary": "StackCommerce Team (Sponsored) Bio and Latest News, Articles and Reviews PCMag",
+          "signal": {}
+        },
+        {
+          "source": "PCMag",
+          "title": "Chris Hoffman Bio and Latest News, Articles and Reviews - PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15U1dqRGtCT0ZnWHZKMm5PanN2QXVzY3ZGV3lXUzRxQ1ZleEU5d0NCNEVERE1LZFV2ODRLUTcyVHZITFducXlOU1l2NWRFbXY0elZOUGZn?oc=5",
+          "published": "2026-12-28T04:57:05+00:00",
+          "summary": "Chris Hoffman Bio and Latest News, Articles and Reviews PCMag",
+          "signal": {}
+        }
+      ],
+      "id": "c11"
+    },
+    {
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "category": "crypto",
+      "prescore": 34.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.2
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin",
+          "ethereum",
+          "crypto",
+          "coinbase"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+          "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-28T04:50:19+00:00",
+          "summary": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+          "signal": {}
+        },
+        {
+          "source": "Cointelegraph",
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-28T01:41:23+00:00",
+          "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+          "signal": {}
+        }
+      ],
+      "id": "c12",
+      "informational_keywords": {
+        "how_to": [
+          "crypto how to invest",
+          "crypto how to buy",
+          "crypto how to use",
+          "crypto how to withdraw money",
+          "crypto how to make money"
+        ],
+        "what_is": [
+          "what is cryptocurrency",
+          "what is cryptography",
+          "what is cryptosporidium",
+          "what is crypto mining",
+          "what is cryptocurrency and how does it work"
+        ]
+      }
+    },
+    {
+      "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+      "category": "ai",
+      "prescore": 34.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 0.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN)",
+          "url": "https://www.techmeme.com/261227/p20#a261227p20",
+          "published": "2026-12-28T04:30:01+00:00",
+          "summary": "Sylvie Zhuang / CNN : How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 — As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities …",
+          "signal": {}
+        }
+      ],
+      "id": "c13",
+      "informational_keywords": {
+        "how_to": [
+          "ai how to use",
+          "ai how to say it better",
+          "ai how to make money",
+          "ai how to say",
+          "ai how to respond to a text"
+        ],
+        "what_is": [
+          "what is aipac",
+          "what is aids",
+          "what is aioli",
+          "what is ai psychosis",
+          "what is airplane mode"
+        ]
+      }
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "category": "phone",
+      "prescore": 34.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.8,
+        "crypto_trending": 0,
+        "freshness": 12.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 106,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+          "url": "https://status.ansible.community",
+          "published": "2026-12-28T00:46:43+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 106,
+            "hn_comments": 42
+          }
+        }
+      ],
+      "id": "c14",
+      "informational_keywords": {
+        "how_to": [
+          "galaxy how to screenshot",
+          "galaxy how to split screen",
+          "galaxy how to screen record",
+          "galaxy how to draw",
+          "galaxy how to check battery health",
+          "galaxy how to delete apps"
+        ],
+        "what_is": [
+          "what is galaxy avatar app",
+          "what is galaxy buds app on android",
+          "what is galaxy buds",
+          "what is galaxy wearable",
+          "what is galaxy avatar"
+        ]
+      }
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "category": "tech",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.2,
+        "crypto_trending": 0,
+        "freshness": 14.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 10,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "cybersecurity"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "University of Arizona Systems Down After Cybersecurity Incident",
+          "url": "https://it.arizona.edu/incident",
+          "published": "2026-12-28T03:45:35+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 10,
+            "hn_comments": 1
+          }
+        }
+      ],
+      "id": "c15",
+      "informational_keywords": {
+        "how_to": [
+          "cybersecurity incident today",
+          "cyber security incident reporting to rbi",
+          "cyber security incident news today",
+          "cyber security incident response tools",
+          "cybersecurity incidents examples",
+          "cyber security incident definition"
+        ],
+        "what_is": [
+          "what is cybersecurity incident response",
+          "what is cybersecurity incident management",
+          "what is cybersecurity incident response plan",
+          "what is cyber security incident response team",
+          "what is computer security incident"
+        ]
+      }
+    },
+    {
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "category": "crypto",
+      "prescore": 34.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.0
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ],
+        "tech": [
+          "chip"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+          "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+          "published": "2026-12-28T04:04:25+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c16",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to cash out",
+          "bitcoin how to make money",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at today",
+          "what is bitcoin mining",
+          "what is bitcoin worth right now",
+          "what is bitcoin and how does it work",
+          "what is bitcoin trading at today"
+        ]
+      }
+    },
+    {
+      "title": "Your Gmail inbox will soon stop pulling in mail from other accounts",
+      "category": "tech",
+      "prescore": 34.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Your Gmail inbox will soon stop pulling in mail from other accounts",
+          "url": "https://www.androidauthority.com/gmail-pop-support-gmailify-ending-january-3750007/",
+          "published": "2026-12-28T03:46:16+00:00",
+          "summary": "Google is making it difficult for you to check all your email in one place.",
+          "signal": {}
+        }
+      ],
+      "id": "c17"
+    },
+    {
+      "title": "New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved",
+      "category": "crypto",
+      "prescore": 34.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.2
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "PhoneArena",
+          "title": "New MVNO called Bitcoin Mobile is coming on December 31. It's unclear which Big 3 player is involved",
+          "url": "https://www.phonearena.com/news/new-mvno-called-bitcoin-mobile-coming-on-december-31_id185811",
+          "published": "2026-12-28T03:49:14+00:00",
+          "summary": "T-Mobile, Verizon or AT&T?",
+          "signal": {}
+        }
+      ],
+      "id": "c18",
+      "informational_keywords": {
+        "how_to": [
+          "btc mobile top up",
+          "btc mobile top up online",
+          "crypto mobile top up",
+          "btc mobile top up prepaid",
+          "btc mobile top up number",
+          "how to mine bitcoin on phone"
+        ],
+        "what_is": [
+          "what is btc mobile",
+          "what is crypto mobile",
+          "what is bitcoin phone number",
+          "what is helium mobile crypto",
+          "what is a mobile crypto wallet",
+          "what is the best crypto mobile app"
+        ]
+      }
+    },
+    {
+      "title": "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
+      "category": "phone",
+      "prescore": 34.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.4
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Samsung Galaxy Z Fold 9 Ultra Camera Leak Points to a Familiar 10MP Telephoto",
+          "url": "https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/",
+          "date": "2026-12-12T01:08:05+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "Samsung’s code just gave us a clearer picture of the Galaxy Z Fold 9’s S Pen plans",
+          "url": "https://www.androidauthority.com/samsung-galaxy-z-fold-9-s-pen-support-samsung-notes-apk-teardown-3749995/",
+          "published": "2026-12-28T03:41:52+00:00",
+          "summary": "We dug into Samsung Notes and found more signs that Samsung is preparing the app for pen input on its next foldables.",
+          "signal": {}
+        }
+      ],
+      "id": "c19",
+      "informational_keywords": {
+        "how_to": [
+          "samsung how to screenshot",
+          "samsung how to take a screenshot",
+          "samsung how to split screen",
+          "samsung how to block spam calls",
+          "samsung how to screen record",
+          "samsung how to check battery health"
+        ],
+        "what_is": [
+          "what is samsung pass",
+          "what is samsung tv plus",
+          "what is samsung dex",
+          "what is samsung semantic core",
+          "what is samsung language core",
+          "what is samsung smart switch"
+        ]
+      }
+    },
+    {
+      "title": "Saturated Cloud Market Amid Cutthroat Competition: Are Large AI Model Companies Racing to Seize Opportunities in the Robotics Track? - 36Kr",
+      "category": "ai",
+      "prescore": 34.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.4
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Lindy",
+          "title": "Saturated Cloud Market Amid Cutthroat Competition: Are Large AI Model Companies Racing to Seize Opportunities in the Robotics Track? - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41V3lnTHEyUmdRTzZuU3F1NGhnTEozcko1RlJjSlZNeXJLYXNudEo1Z3JEQTN2VV9MUGFya2tnNW13WUJ5Z21lWlluX1RfV3kxMGVr?oc=5",
+          "published": "2026-12-28T03:41:55+00:00",
+          "summary": "Saturated Cloud Market Amid Cutthroat Competition: Are Large AI Model Companies Racing to Seize Opportunities in the Robotics Track? 36Kr",
+          "signal": {}
+        }
+      ],
+      "id": "c20"
+    },
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "category": "crypto",
+      "prescore": 34.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "bitcoin"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Cointelegraph",
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-28T03:28:24+00:00",
+          "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+          "signal": {}
+        }
+      ],
+      "id": "c21",
+      "informational_keywords": {
+        "how_to": [
+          "bitcoin how to buy",
+          "bitcoin how to use",
+          "bitcoin how to invest",
+          "bitcoin how to cash out",
+          "bitcoin how to make money",
+          "bitcoin how to mine"
+        ],
+        "what_is": [
+          "what is bitcoin at today",
+          "what is bitcoin mining",
+          "what is bitcoin worth right now",
+          "what is bitcoin and how does it work",
+          "what is bitcoin trading at today"
+        ]
+      }
+    },
+    {
+      "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+      "category": "ai",
+      "prescore": 34.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 14.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 1.9
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing (Katie Silver/BBC)",
+          "url": "https://www.techmeme.com/261227/p18#a261227p18",
+          "published": "2026-12-28T03:10:01+00:00",
+          "summary": "Katie Silver / BBC : Singapore formally files two criminal charges against Megaspeed under a law aimed at cracking down on money laundering, and sets a February 22 court hearing — Asia Business Correspondent, Singapore and — Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+          "signal": {}
+        }
+      ],
+      "id": "c22"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "category": "ai",
+      "prescore": 33.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 1.2,
+        "crypto_trending": 0,
+        "freshness": 12.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 75,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.7
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "published": "2026-12-28T00:19:36+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 75,
+            "hn_comments": 44
+          }
+        }
+      ],
+      "id": "c23"
+    },
+    {
+      "title": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
+      "category": "ai",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian)",
+          "url": "https://www.techmeme.com/261227/p17#a261227p17",
+          "published": "2026-12-28T02:45:01+00:00",
+          "summary": "Jon Henley / The Guardian : YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation — Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology",
+          "signal": {}
+        }
+      ],
+      "id": "c24"
+    },
+    {
+      "title": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+      "category": "phone",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.5
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "youtube"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "This clever AAWireless trick brings YouTube to unsupported Android Auto cars",
+          "url": "https://www.androidauthority.com/youtube-on-unsupported-older-android-auto-cars-workaround-3749984/",
+          "published": "2026-12-28T02:34:28+00:00",
+          "summary": "Your car might already support YouTube on Android Auto, thanks to this workaround.",
+          "signal": {}
+        }
+      ],
+      "id": "c25",
+      "informational_keywords": {
+        "how_to": [
+          "android auto how to connect",
+          "android auto how to use",
+          "android auto how to change voice",
+          "android auto how to add apps",
+          "android auto how to change car icon",
+          "android auto how to turn off"
+        ],
+        "what_is": [
+          "what is android auto app",
+          "what is android auto on my phone",
+          "what is android auto and how does it work",
+          "what is android auto in a car",
+          "what is android auto used for"
+        ]
+      }
+    },
+    {
+      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+      "category": "tech",
+      "prescore": 33.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.4
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+          "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+          "published": "2026-12-28T02:39:52+00:00",
+          "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer. Now, because of the memory crisis, the M6 Mac mini starts at $899 for the same amount of storage and memory. It’s unfortunately no longer a great",
+          "signal": {}
+        }
+      ],
+      "id": "c26"
+    },
+    {
+      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+      "category": "tech",
+      "prescore": 33.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+          "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+          "published": "2026-12-28T02:25:44+00:00",
+          "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c27"
+    },
+    {
+      "title": "The purpose of the four colored dots button on your Samsung remote",
+      "category": "phone",
+      "prescore": 33.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 2.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The purpose of the four colored dots button on your Samsung remote",
+          "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+          "published": "2026-12-28T02:15:00+00:00",
+          "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+          "signal": {}
+        }
+      ],
+      "id": "c28"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "category": "ai",
+      "prescore": 33.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 6.3,
+        "crypto_trending": 0,
+        "freshness": 7.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 379,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.6
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "published": "2026-12-27T13:29:24+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 379,
+            "hn_comments": 300
+          }
+        }
+      ],
+      "id": "c29"
+    },
+    {
+      "title": "First look: Google is working on a hidden dino game for Gemini",
+      "category": "ai",
+      "prescore": 33.4,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.4,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Android Authority",
+          "title": "First look: Google is working on a hidden dino game for Gemini",
+          "url": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974/",
+          "published": "2026-12-28T01:55:41+00:00",
+          "summary": "Losing your connection in Gemini could soon be fun.",
+          "signal": {}
+        }
+      ],
+      "id": "c30"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "category": "tech",
+      "prescore": 33.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 6.0,
+        "crypto_trending": 0,
+        "freshness": 7.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 357,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 15.3
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "windows"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+          "url": "https://tinyapps.org/",
+          "published": "2026-12-27T13:45:12+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 357,
+            "hn_comments": 74
+          }
+        }
+      ],
+      "id": "c31"
+    },
+    {
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "category": "phone",
+      "prescore": 33.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung",
+          "galaxy",
+          "one ui"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "Samsung Galaxy Z Fold 9 Ultra Camera Leak Points to a Familiar 10MP Telephoto",
+          "url": "https://memeburn.com/samsung-galaxy-z-fold-9-ultra-camera-leak/",
+          "date": "2026-12-12T01:08:05+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+          "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+          "published": "2026-12-28T01:30:00+00:00",
+          "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+          "signal": {}
+        }
+      ],
+      "id": "c32"
+    },
+    {
+      "title": "My top 5 phones of 2026 - Kaloyan - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.0
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "samsung"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "My top 5 phones of 2026 - Kaloyan - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Cb0E3YWhQY3NSelhveHo4WHo0b3JVTmFIMFFvSDM1Zm41djNHMlJ2Um1NUkRTZVA2a2hWcGlYSlVzaGgxU1ZHRE1BajBtWFhqRU5SV1JVN1lhd040NlVzZmw0N2ROZ2tTZGpnN2RSd01iZVBXVnlkZ0ZWdTTSAXhBVV95cUxQYUN5Zk1NWEY0VTNWcDluX1FRN2Q2ZGsyTXd5T29VUXA4cHEwRFc5ZWk2bkdVcVBkSFFMeGJqTURtWUV2RTYxbFY1UlRQUF84MHJieUd0ZU5Kd2JHUDJBaUstSjdjcnpXMzdpcjFGOVpqWkswaVh4bHE?oc=5",
+          "published": "2026-12-28T01:02:02+00:00",
+          "summary": "My top 5 phones of 2026 - Kaloyan - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "2026 Winners and losers: Samsung - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50ay0wT05oZGVPNWViYmlnZlFvOWV0bFYteElRZmZld3QzcnBtWFU0YXlPeUpwU1Q3RDRUaUxzRURpYUlUenJRWnhxcUV2SGVFRnJlU3pCNFEtbllNOFd6TGdySnFnOUpkQzdzc3FaVjdwbmNUR3ByU09IRdIBd0FVX3lxTE5jM2hqM3o4dTlGd1J0ZHAxRWp1OC12Y0Z3eU9XUS1ibVBsNERseWNXdUhNeTNMaUlBU1REMFhacFhfei1kTFplVTlGbldkTXN0YXNxaHNfWkd6UTlKVm9CSTJ3aWFoX1J2TGR3UHo5dkVUR2k2TG04?oc=5",
+          "published": "2026-12-27T17:01:02+00:00",
+          "summary": "2026 Winners and losers: Samsung - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Top 10 most popular reviews of 2026 Q1 - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS1JwMm95a3ZrWDNtdk9FZ3dXRWhqa05SZVB2UTBUTjZ3MEM3OEFkSlFaSS1odGxISDdnX1ZKM3MzVzg0eEpWcVk1ZC1sazIwRjNjV1NrOWlxNjYzZWRaVHZrMWcyeXhKWGJzT2EwTGlxclVqS3VQQzBuMUdyYnZtemVOcTjSAYABQVVfeXFMTVNpcFhFdVZwd00yOVV3LTFBbHgwcmQ2SEJnVWhWNDBCRnQwbm1fUmE3dTlLaU44WXJzeTJNMXc2TmdGR3ZYX1E1QncyZ2FHb0FKQW1CZzJISmc0Qzl0Z0loc0ttYmEzSFlrdHM1RnFXQ2UzejFlSElhZ2VxZmJ1Ylc?oc=5",
+          "published": "2026-12-27T21:00:02+00:00",
+          "summary": "Top 10 most popular reviews of 2026 Q1 - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "2026 Winners and losers: Samsung - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUeDNSQ1IxVS1iVm40cWFQOVBwc0RBZ3VvaG9XLVAzOFdMajFYUnZRbW1HSEV2UFJrVVM0TW1xTFBCcHl0V0JHOUFneFV4RmxzV01uVTRB?oc=5",
+          "published": "2026-12-27T22:52:30+00:00",
+          "summary": "2026 Winners and losers: Samsung - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c33"
+    },
+    {
+      "title": "Results for \"huawei\" - GSMArena.com",
+      "category": "phone",
+      "prescore": 33.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 13.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 3.9
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "huawei"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Results for \"huawei\" - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80QUF4RGkyclBZOTg4cFdKYS1XLVFwc0hLd1lzbjdIZUZSSTVIaC1pQTJyWURPQmJGLXNlUUgwM2RlTXN5MFE5SDZkU1JDVEszbmU2WGJSb2xsRjZsdHFr?oc=5",
+          "published": "2026-12-28T01:07:22+00:00",
+          "summary": "Results for \"huawei\" GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c34"
+    },
+    {
+      "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
+      "category": "tech",
+      "prescore": 32.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.3
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers (Jim Carlton/Wall Street Journal)",
+          "url": "https://www.techmeme.com/261227/p15#a261227p15",
+          "published": "2026-12-28T00:45:01+00:00",
+          "summary": "Jim Carlton / Wall Street Journal : A profile of New Mexico AG Raúl Torrez, who won nearly $26B in judgments against Meta this year and led a bipartisan group of AGs suing top AI developers — Attorney General Raúl Torrez won billions from Meta and has compared the AI race to nuclear weapons.",
+          "signal": {}
+        }
+      ],
+      "id": "c35"
+    },
+    {
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "category": "phone",
+      "prescore": 32.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.6
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "ios"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+          "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+          "published": "2026-12-28T00:30:00+00:00",
+          "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
+          "signal": {}
+        }
+      ],
+      "id": "c36"
+    },
+    {
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "category": "ai",
+      "prescore": 32.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.6,
+        "crypto_trending": 0,
+        "freshness": 11.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 38,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.1
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "deepseek"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Hacker News front page",
+          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+          "published": "2026-12-27T22:55:25+00:00",
+          "summary": "",
+          "signal": {
+            "hn_points": 38,
+            "hn_comments": 0
+          }
+        }
+      ],
+      "id": "c37"
+    },
+    {
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "category": "phone",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "airpods"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+          "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+          "published": "2026-12-28T00:00:00+00:00",
+          "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+          "signal": {}
+        }
+      ],
+      "id": "c38"
+    },
+    {
+      "title": "HTC Wildfire E9 Plus launches with 6,800mAh battery, 6.75″ display",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 4.9
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "5g"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "HTC Wildfire E9 Plus launches with 6,800mAh battery, 6.75″ display",
+          "url": "https://www.gizmochina.com/2026/12/28/htc-wildfire-e9-plus-launches-with-6800mah-battery-6-75-display-and-64mp-camera/",
+          "published": "2026-12-28T00:09:35+00:00",
+          "summary": "The phone prioritizes battery life and practicality over raw performance or 5G, making it a straightforward option for users who want a large screen and all-day endurance at a low price. The post HTC Wildfire E9 Plus launches with 6,800mAh battery, 6.75″ display appeared first on Gizmochina .",
+          "signal": {}
+        }
+      ],
+      "id": "c39"
+    },
+    {
+      "title": "NYT Connections hints and answers for Monday, December 28 (game #1296)",
+      "category": "tech",
+      "prescore": 32.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 5.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Monday, December 28 (game #1296)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-28-december-2026",
+          "published": "2026-12-28T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Monday, December 28 (game #1030)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-28-december-2026",
+          "published": "2026-12-28T00:00:00+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Strands hints and answers for Sunday, December 27 (game #1029)",
+          "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "NYT Connections hints and answers for Sunday, December 27 (game #1295)",
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
+          "signal": {}
+        },
+        {
+          "source": "TechRadar",
+          "title": "Quordle hints and answers for Sunday, December 27 (game #1798)",
+          "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026",
+          "published": "2026-12-27T00:00:00+00:00",
+          "summary": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+          "signal": {}
+        }
+      ],
+      "id": "c40"
+    },
+    {
+      "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+      "category": "ai",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "artificial intelligence",
+          "mistral"
+        ],
+        "tech": [
+          "startup"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg)",
+          "url": "https://www.techmeme.com/261227/p14#a261227p14",
+          "published": "2026-12-27T23:05:00+00:00",
+          "summary": "Albertina Torsoli / Bloomberg : Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories — Mistral AI suffered a “security incident” in November that impacted some of the French artificial intelligence startup's so-called sandboxes, Agence France-Presse reported.",
+          "signal": {}
+        }
+      ],
+      "id": "c41"
+    },
+    {
+      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "category": "phone",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "laptop"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+          "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
+          "published": "2026-12-27T23:00:00+00:00",
+          "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
+          "signal": {}
+        }
+      ],
+      "id": "c42"
+    },
+    {
+      "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "category": "ai",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.0
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "nvidia"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [
+        {
+          "title": "US Export Rules Could Cap Intel’s China AI Chip Sales at $3.7 Billion a Year",
+          "url": "https://memeburn.com/intel-crescent-island-china/",
+          "date": "2026-12-24T06:48:33+00:00"
+        },
+        {
+          "title": "Just 16 Old Nvidia Chips Trained the Satellite AI Iran Used Against US Bases. That’s the Export-Control Problem",
+          "url": "https://memeburn.com/nvidia-a800-satellite-iran/",
+          "date": "2026-12-06T14:45:53+00:00"
+        }
+      ],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+          "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+          "published": "2026-12-27T23:05:00+00:00",
+          "summary": "Intel reportedly secured commitments for more than two million Crescent Island GPUs in China, worth $16 billion to $22 billion combined.",
+          "signal": {}
+        }
+      ],
+      "id": "c43"
+    },
+    {
+      "title": "‘I don’t believe there’s a limit’ — inside the wild engineering behind Lego’s longest Star Wars set ever",
+      "category": "tech",
+      "prescore": 32.0,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 12.0,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "‘I don’t believe there’s a limit’ — inside the wild engineering behind Lego’s longest Star Wars set ever",
+          "url": "https://www.techradar.com/science/engineering/inside-legos-redesign-of-the-super-star-destroyer-the-remarkable-engineering-behind-its-longest-star-wars-set-ever",
+          "published": "2026-12-27T23:00:00+00:00",
+          "summary": "From 10 iterations of its internal skeleton to a clever trick that makes every build a little different, TechRadar spoke with the designer behind Lego’s 6,130-piece Star Wars Executor Super Star Destroyer.",
+          "signal": {}
+        }
+      ],
+      "id": "c44"
+    },
+    {
+      "title": "Xiaomi’s 513L French Door Refrigerator goes on sale with dual cooling & a slim 60cm body",
+      "category": "phone",
+      "prescore": 31.8,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.8,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "xiaomi"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Xiaomi’s 513L French Door Refrigerator goes on sale with dual cooling & a slim 60cm body",
+          "url": "https://www.gizmochina.com/2026/12/27/xiaomi-mijia-large-capacity-pro-513l-french-door-goes-on-sale/",
+          "published": "2026-12-27T22:43:00+00:00",
+          "summary": "Xiaomi’s Mijia Large-Capacity Pro 513L French Door Refrigerator, which was unveiled earlier this month, is now up for sale in China. It is available through Xiaomi Youpin at a discounted price of 2,999 yuan ($447), down from 3,499 yuan ($522). Mijia 513L French Door Refrigerator Specs Also Read The Best Xiaomi Mijia Gadgets You Can […] The post Xiaomi’s 513L French Door Refrigerator goes on sale w",
+          "signal": {}
+        }
+      ],
+      "id": "c45"
+    },
+    {
+      "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+      "category": "tech",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "laptop"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+          "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
+          "published": "2026-12-27T22:30:00+00:00",
+          "summary": "It all has to do with the type of scanners being used.",
+          "signal": {}
+        }
+      ],
+      "id": "c46"
+    },
+    {
+      "title": "These are the first things I do when setting up a new Mac",
+      "category": "phone",
+      "prescore": 31.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 6.5
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "9to5Mac",
+          "title": "These are the first things I do when setting up a new Mac",
+          "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+          "published": "2026-12-27T22:31:57+00:00",
+          "summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work. From System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my favorite tips for getting started with a new Mac. more…",
+          "signal": {}
+        }
+      ],
+      "id": "c47"
+    },
+    {
+      "title": "HTC Wildfire CDMA - GSMArena.com",
+      "category": "phone",
+      "prescore": 31.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 11.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 7.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "HTC Wildfire CDMA - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUeHFyOXUxd0FFNlNnWG5Qc1BESnRMWEpPSjM4VTdCSlc5UTVTNUdIWXVCRGJrTTVmUTVlQUtzOG1RNUE4dlptcjUzUGctNFJkSWFKaFFsdmJOOU95eGVMNFN2MjJRMGVhRHhESHRFbVNBNTg?oc=5",
+          "published": "2026-12-27T21:59:23+00:00",
+          "summary": "HTC Wildfire CDMA GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c48"
+    },
+    {
+      "title": "Compare Apple iPhone 4 vs. HTC Titan - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.9,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.9,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.2
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "iphone",
+          "oneplus"
+        ],
+        "tech": [
+          "apple"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Apple iPhone 4 vs. HTC Titan - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ITGtHeVJMT2QtaFRGbXVNUm1YRXB6eVo5OGR0YmVIUG1LTVc2eVZvbUN1T2ZwaHFpSkVvdmljSjB3dS1tajE0SUxpdUhOWEdxTWtCZnFSN2tPTkhNQnZxd00ybjYxNjY0NDNNd1RpV3JXeUE?oc=5",
+          "published": "2026-12-27T08:51:47+00:00",
+          "summary": "Compare Apple iPhone 4 vs. HTC Titan GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Sony Xperia ZR vs. Apple iPhone 5 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ITHYxLXRPX3pSMVY4TVE4SmtEWFlNeUxmeFpSVDV3enNKTi1CZ0lOSzRuYkRCaE8zRFczOExSd3NoWGlFS1QxeERDWjEtRVRwNEZ4SGNOZGxCRmJkVUVzQjdBX1d2dmdNenQ1Y3NfTXd1YWs?oc=5",
+          "published": "2026-12-27T20:49:16+00:00",
+          "summary": "Compare Sony Xperia ZR vs. Apple iPhone 5 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Sony Xperia 10 VIII vs. OnePlus 10T - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5od2Vib3A1UVFWcFp6VmdubndQVmUzdTVZeC0wUmRIZXpoZTZQbDlDVjhHeTltUEN3RnF6eEMzcGZ4NFNvN0NLb3VIeVF0RkZJLUZzQk42bEhGWU1CbHY0T0dKWUY3amk1bFJsV09DMzNyOTRPM1E?oc=5",
+          "published": "2026-12-27T06:49:58+00:00",
+          "summary": "Compare Sony Xperia 10 VIII vs. OnePlus 10T GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c49"
+    },
+    {
+      "title": "Ulefone Armor 35 Pro hands-on - GSMArena.com news - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Ulefone Armor 35 Pro hands-on - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oaWd2cDhZZnRXZ2ZJTFp0VnROVWZLREsxMFRVUUFxVEtPTk1tZHZkM0pOUnFQVEw3TnhXTkhtRDRTYVI4OS0zR3kwVzNGZmlCNXl0WWZOVlRaOTRCd3F1UDluanFIc3QxM1Nid1lUMC0zdnBzTlM40gFzQVVfeXFMUEZ0V2Y4cUVISEk2UVBlZ3NlcHRMNnhjUlo5UjZXSzVua3lYRFJiVjE1cHpkQkQ4SlFzWTBHQlBhWEpLbUJrcll6bVVySjRqY1I3dmNuR3VBRUwxUVBIZGk5RHo0bmR4T1NhR0s2czNnbk5rOA?oc=5",
+          "published": "2026-12-27T09:02:03+00:00",
+          "summary": "Ulefone Armor 35 Pro hands-on - GSMArena.com news GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Ulefone Armor Mini 20 Pro - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0otQXF0NDN5dWxzNzZiR25lMEdBTm0yM2dYWFR0TjJWWWJ3cS03MGtfTmtMdGh5elRCclNsT0ZSSVZHZVhZSjBfbWpPS3FKR3FwNldFS3N4YmVPbkpDa3ozLVVubnNXUEVQa2F0T0JxVF84LTlVcmFwQTc3dVNzT2FtclhzU0Q4a3c?oc=5",
+          "published": "2026-12-27T10:54:27+00:00",
+          "summary": "Ulefone Armor Mini 20 Pro GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Ulefone Armor 35 Pro hands-on - Reader comments - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGcnhNZ2VvLThlbXd3ZG5SZDZoTElWOF9pRGJwb0pnYlNwUjFqZkZUNkxLZW1qZEJabC11Zjl4VlB5d0J4NC1IMzZjbWZqcHNNS0NvTm13?oc=5",
+          "published": "2026-12-27T20:28:12+00:00",
+          "summary": "Ulefone Armor 35 Pro hands-on - Reader comments GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c50"
+    },
+    {
+      "title": "Magibalan - user account - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.7,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.7,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.6
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Magibalan - user account - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43eVkxNXNjTXhIT2FEMm9pR1haWnFOSHplNnpuTHdWa2JtbmZ1NWNqZ3RyX0psNW4tUm93UzM0bFJjeUQ0Q3VicWdEVmxoc0s2c1dFVEhBSWFsTms?oc=5",
+          "published": "2026-12-27T10:00:25+00:00",
+          "summary": "Magibalan - user account GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "MegamanX - user account - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZcWNWUjhmRGV3X2RscjJJd2oxaW1XMXpiVkxsMUx6Sk5hS3ZnTnhvZ0FWYkw0YlZlUldJVUxQMXRObUJ6RFBnbnFFLWlsMFdsT1NKNXdWaTlsQ00?oc=5",
+          "published": "2026-12-27T07:03:59+00:00",
+          "summary": "MegamanX - user account GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "C.wagz - user account - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ob01ia3YxN1ZaS0Y2Q1VhOFZ6aU5mUFNKMWJnRlpUUVdMZ1c4RUxPNGtnNUhERllWajhmYjAxTm9nUlBITVN2QUJGNUdVM3ZWZ1lzNDV4UlJCc0U?oc=5",
+          "published": "2026-12-27T20:26:17+00:00",
+          "summary": "C.wagz - user account GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c51"
+    },
+    {
+      "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+      "category": "tech",
+      "prescore": 30.6,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.6,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 8.8
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "nvidia"
+        ],
+        "tech": [
+          "meta"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Techmeme",
+          "title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times)",
+          "url": "https://www.techmeme.com/261227/p11#a261227p11",
+          "published": "2026-12-27T20:15:00+00:00",
+          "summary": "Financial Times : Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 — The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+          "signal": {}
+        }
+      ],
+      "id": "c52"
+    },
+    {
+      "title": "How to access your Galaxy phone notifications by swiping anywhere",
+      "category": "phone",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How to access your Galaxy phone notifications by swiping anywhere",
+          "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone/",
+          "published": "2026-12-27T20:00:00+00:00",
+          "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+          "signal": {}
+        }
+      ],
+      "id": "c53"
+    },
+    {
+      "title": "Got a Dyson Airwrap for Christmas? Avoid these 7 common mistakes to make your curls last longer",
+      "category": "tech",
+      "prescore": 30.5,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.5,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.1
+      },
+      "category_keyword_hits": {},
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechRadar",
+          "title": "Got a Dyson Airwrap for Christmas? Avoid these 7 common mistakes to make your curls last longer",
+          "url": "https://www.techradar.com/home/hair-care/got-a-dyson-airwrap-for-christmas-avoid-these-7-common-mistakes-to-make-your-curls-last-longer",
+          "published": "2026-12-27T20:00:00+00:00",
+          "summary": "Mastering the right technique can make the difference between long-lasting curls, and a style that falls flat before lunchtime.",
+          "signal": {}
+        }
+      ],
+      "id": "c54"
+    },
+    {
+      "title": "Retroid launches Pocket Flip 3 clamshell gaming handheld with 120Hz AMOLED display & 12GB RAM",
+      "category": "phone",
+      "prescore": 30.3,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.3,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.3
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "android"
+        ],
+        "tech": [
+          "gaming"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GizmoChina",
+          "title": "Retroid launches Pocket Flip 3 clamshell gaming handheld with 120Hz AMOLED display & 12GB RAM",
+          "url": "https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price/",
+          "published": "2026-12-27T19:44:20+00:00",
+          "summary": "Retroid has launched its latest Android gaming handheld, the Pocket Flip 3. The device retains the clamshell design of its predecessor and comes with several hardware and display upgrades. It starts at $289, with pre-orders opening on December 28 at 8:30 PM ET. Shipments are scheduled to begin in late January 2027. Retroid Pocket Flip […] The post Retroid launches Pocket Flip 3 clamshell gaming ha",
+          "signal": {}
+        }
+      ],
+      "id": "c55"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "ai",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.5
+      },
+      "category_keyword_hits": {
+        "ai": [
+          "ai",
+          "gemini"
+        ],
+        "tech": [
+          "google"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "TechCrunch",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "published": "2026-12-27T19:32:22+00:00",
+          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "signal": {}
+        }
+      ],
+      "id": "c56"
+    },
+    {
+      "title": "How long can you expect your EV charger to actually last?",
+      "category": "tech",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "ev"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "How long can you expect your EV charger to actually last?",
+          "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
+          "published": "2026-12-27T19:30:00+00:00",
+          "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+          "signal": {}
+        }
+      ],
+      "id": "c57"
+    },
+    {
+      "title": "How to talk to journalists: State of Crypto",
+      "category": "crypto",
+      "prescore": 30.2,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.2,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.6
+      },
+      "category_keyword_hits": {
+        "crypto": [
+          "crypto"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "CoinDesk",
+          "title": "How to talk to journalists: State of Crypto",
+          "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+          "published": "2026-12-27T19:30:00+00:00",
+          "summary": "",
+          "signal": {}
+        }
+      ],
+      "id": "c58"
+    },
+    {
+      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+      "category": "tech",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "tech": [
+          "xbox"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "Engadget",
+          "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+          "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/",
+          "published": "2026-12-27T19:15:00+00:00",
+          "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+          "signal": {}
+        }
+      ],
+      "id": "c59"
+    },
+    {
+      "title": "Compare Acer Liquid vs. ZTE Blade - GSMArena.com",
+      "category": "phone",
+      "prescore": 30.1,
+      "score_breakdown": {
+        "source_diversity": 10,
+        "search_demand": 0,
+        "community_buzz": 0.0,
+        "crypto_trending": 0,
+        "freshness": 10.1,
+        "beat_fit": 10,
+        "already_covered_by_memeburn": 0,
+        "suggested_recently": 0,
+        "signals": {
+          "trends_traffic": 0,
+          "hn_points": 0,
+          "reddit_score": 0,
+          "coingecko_rank": null
+        },
+        "newest_hours": 9.8
+      },
+      "category_keyword_hits": {
+        "phone": [
+          "galaxy",
+          "huawei",
+          "oneplus",
+          "infinix"
+        ],
+        "tech": [
+          "5g"
+        ]
+      },
+      "memeburn_recent_similar": [],
+      "memeburn_older_similar": [],
+      "suggested_in_recent_briefs": [],
+      "source_count": 1,
+      "items": [
+        {
+          "source": "GSMArena",
+          "title": "Compare Acer Liquid vs. ZTE Blade - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWTHlZTzJpakhwVnRPb3hZaTNDb1RMb0F2REQwRWxvYThReV9wX3JkcmltTXBTUEtZMlJidnE1bXo1LTlzVTBsa25XQm5UTDAyU3RQMV9IM1psU0ZtT2ZCSW9GZFIxTXNFM05ndTlab3NyUmM?oc=5",
+          "published": "2026-12-27T06:49:55+00:00",
+          "summary": "Compare Acer Liquid vs. ZTE Blade GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare Huawei Y7 vs. ZTE Blade A610 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83ajFOWEczYVhKN25nU1BmRDBEaXlKUS00V0RjLTN1Q2Y0TmZhaEs2bUxWS01FZ3VUVjdYVW5tbmJ1WTJoeVZaTzNtZ1V4cnpfN1lNTmtZV3c2ZWZidk9ITWwyS1N4NUlCV2tEMjNPX25jb1E?oc=5",
+          "published": "2026-12-27T19:18:11+00:00",
+          "summary": "Compare Huawei Y7 vs. ZTE Blade A610 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2pyTzhyb2dNdFZPcnBCVU9wa0FlSGk3bWdVUElRZUZiM3V0N29DOFhmWU1kNTNobUh4WEhsMUZKWlkwZUI4bldFTkZVSGpLc2NZWndnUXc3c05UWmRubU4zTTFFZjhvMFQ2TDFYSFAyMmhCVDFvRFJ2VUNIbzdSQ2Y0MnlrVnlYUEE?oc=5",
+          "published": "2026-12-27T11:31:20+00:00",
+          "summary": "Compare GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "Compare OnePlus 15 vs. Sony Xperia 1 VIII - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bEE5ZmxKMjdJb01PSTlsVVc4UFF4bDlLRTZmS3c5emVIcTdvVHpFeDRFSVNTTEo1al9aQkIyTU9pS2gxSWlMdE5DREJTTFQzLTU2clhXSUpYSS14VzkzNDRidDhFTGhtaU1PalYwVXNOb1pLVGc?oc=5",
+          "published": "2026-12-27T06:11:03+00:00",
+          "summary": "Compare OnePlus 15 vs. Sony Xperia 1 VIII GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "3D size compare: OnePlus 13S 5G vs. Galaxy A54 - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN185UEx4ZHhQZGZNa1BYNE85NGRjYko1a093Qjlid1R2RXMzSHZuSEYyU2FYVzZ3LXZXSDRGbmd2VnpnbW52Nkx1ZmRIc1ByYWFCRUZGR3J6ZnFiLUgzcUw0SkszMTBIUTFYV09QUTB6VkdlZlhVU2ZxOTJCaE1ZRw?oc=5",
+          "published": "2026-12-27T06:49:54+00:00",
+          "summary": "3D size compare: OnePlus 13S 5G vs. Galaxy A54 GSMArena.com",
+          "signal": {}
+        },
+        {
+          "source": "GSMArena",
+          "title": "3D size compare: Galaxy S9 vs. Infinix GT 30 Pro 5G - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9odUNhbVB2em9ra1dHNlRyeFlxV1FPa1lveXdKOU14Uy15dF80T1VCUzVwSjZOV3VPWVQ0WVgySmdfeko0c2F4Z0pzZ3d5MHBXak5rMW1wNm9Bc18tX0J0Tk1aZS1sUXNmSjBRb3NIQWdQQjhES0dybGN0amJRRW8?oc=5",
+          "published": "2026-12-27T16:49:08+00:00",
+          "summary": "3D size compare: Galaxy S9 vs. Infinix GT 30 Pro 5G GSMArena.com",
+          "signal": {}
+        }
+      ],
+      "id": "c60"
+    }
+  ]
+}
