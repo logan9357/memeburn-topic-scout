@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-29",
+  "language": "en",
+  "summary": "Thin holiday-week day: the Claude Desktop device check is the clear traffic story, and phone picks lean on owner problems and buying guidance. Editorial profile is over 30 days old (built Nov 13); Reddit failed in today's crawl.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c02", "c03"],
+      "working_title": "Claude Desktop ran a hidden device check: who was affected and how to check yours",
+      "category": "ai",
+      "urgency": "breaking",
+      "traffic_potential": "high",
+      "score": 83,
+      "why_now": "Hacker News: 851 points for a community check script and 304 for Anthropic's support page. The Decoder and Techmeme are on it; no Memeburn coverage found.",
+      "angle": "A practical checklist: the Dec 15-27 test window, what was and wasn't collected, which versions remove it, and a first-hand version check on our own computers.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Claude Desktop ran a hidden device check. Here's how to see if yours did", "What Anthropic's Claude Desktop test collected, and which version removes it"],
+      "seo_keywords": ["claude desktop device check", "umber finch", "claude fraud prevention test", "update claude desktop"],
+      "sources": [
+        {"title": "Removing a fraud prevention test from Claude", "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"},
+        {"title": "Check if Claude Desktop's hidden device check ran on your computer", "url": "https://github.com/LayoutXML/Umber-Finch-check"},
+        {"title": "Anthropic faces criticism over hidden data collection in Claude apps", "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"}
+      ],
+      "notes_for_writer": "Anthropic says: under 10% of Free/Pro/Max/Ultra desktop users, Dec 15-27, no chats or typed content collected. Fixed versions: 20.3155.2+ (stable), 20.9373.0+ (latest), 19.39161.8+ (staggered). iOS/Android had similar code, now off. The GitHub script is third-party: finding nothing doesn't prove nothing ran, and its author verified only macOS builds. Read any script before running it. An 'Umber Finch' file alone doesn't mean data was collected."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c12"],
+      "working_title": "Nothing Phone 3a and 4a overnight battery drain: the CEO asks owners to help",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 72,
+      "why_now": "Android Authority and PhoneArena both report Carl Pei asking owners to help investigate; no Memeburn coverage found.",
+      "angle": "Owner-focused guide: how to spot the drain, the three-night test Nothing is asking for, and what to try meanwhile, kept separate from confirmed fixes.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Nothing Phone 3a or 4a draining overnight? Here's how to help track it down", "Nothing asks Phone 3a and 4a owners to test overnight battery drain"],
+      "seo_keywords": ["nothing phone 3a battery drain", "nothing phone 4a battery drain overnight", "nothing phone 5g battery"],
+      "sources": [
+        {"title": "Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain", "url": "https://www.androidauthority.com/nothing-phone-3a-4a-battery-drain-3750087/"},
+        {"title": "Nothing CEO asks Phone (3a) and (4a) owners to help hunt down an issue plaguing those models", "url": "https://www.phonearena.com/news/nothing-ceo-asks-phone-3a-and-4a-owners-to-help-hunt-down-an-issue-plaguing-those-models_id185823"}
+      ],
+      "notes_for_writer": "PhoneArena's summary says 5G is the prime suspect: call it a suspect, not the cause. Both pages blocked our fetch, so read them for the exact test steps. Run the test if the team has a 3a or 4a."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c07"],
+      "working_title": "Old Fitbit after the Google Health switch: what still works",
+      "category": "tech",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Engadget and PhoneArena both have Fitbit and Google Health pieces today; owners of older trackers have a lasting search need.",
+      "angle": "Device-by-device checklist: what keeps tracking, which alerts older models miss, and how to reconnect third-party apps. Test on any old Fitbit we own.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": ["Old Fitbit and Google Health: what still works and what's gone", "Keep your old Fitbit useful after the Google Health switch"],
+      "seo_keywords": ["old fitbit google health", "does fitbit charge 2 still work", "reconnect strava google health", "fitbit data deleted"],
+      "sources": [
+        {"title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch", "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/"},
+        {"title": "The Fitbit Air is seemingly recording an important metric that the Google Health app won't show you", "url": "https://www.phonearena.com/news/the-fitbit-air-is-seemingly-recording-an-important-metric-that-the-google-health-app-wont-show-you_id185826"}
+      ],
+      "notes_for_writer": "Per Engadget: Charge 2 keeps basic tracking but not irregular rhythm alerts; non-migrated data began being deleted July 15, 2026; the Fitbit API shut down at the end of October 2026. Confirm against Google's help pages."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c20"],
+      "working_title": "Nothing Phone (4c) launches at about $258 with 4GB of RAM",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Launched Dec 28; Android Authority, GizmoChina and PhoneArena are covering it. Memeburn ran only the pre-launch leak (Dec 24).",
+      "angle": "Single-device buying verdict: what you give up, including the Glyph lights, and whether 4GB of RAM is enough at this price, with US availability checked.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Nothing Phone (4c) is official at about $258. Is 4GB of RAM enough?", "Nothing Phone (4c): price, specs and what got cut"],
+      "seo_keywords": ["nothing phone 4c price", "nothing phone 4c specs", "nothing phone 4c us release"],
+      "sources": [
+        {"title": "Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag", "url": "https://www.androidauthority.com/nothing-phone-4c-launch-3750026/"},
+        {"title": "Nothing Phone (4c) launches with a 120Hz LCD and no Glyph lights", "url": "https://www.gizmochina.com/2026/12/28/nothing-phone-4c-launches-with-a-120hz-lcd-and-no-glyph-lights/"}
+      ],
+      "notes_for_writer": "Link or update the Dec 24 leak piece. Verify the price's original currency and whether it sells in the US; neither is confirmed here. No head-to-head framing."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c41"],
+      "working_title": "Some Motorola phones are suddenly dying from a part failure",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "PhoneArena reported it overnight and it is the only outlet on it in today's crawl; no Memeburn coverage found.",
+      "angle": "Owner help: which models, the warning signs, how to back up now and how to get a warranty repair in the US.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Motorola phone suddenly dead? What we know about the failing part", "Some Motorola phones are failing suddenly: what owners should do"],
+      "seo_keywords": ["motorola phone suddenly died", "motorola phone won't turn on", "motorola warranty repair"],
+      "sources": [
+        {"title": "Major tech failure is causing sudden death for some Motorola phones", "url": "https://www.phonearena.com/news/tech-failure-causes-quick-death-for-some-motorola-phones_id185825"}
+      ],
+      "notes_for_writer": "Single source and our fetch was blocked: we only have the headline and summary. Confirm the models, the part and the evidence first. Drop it if it rests on a few anecdotes."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c28"],
+      "working_title": "Coinbase Christmas exploit: analysts say the attacker prepared for 19 months",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "Cointelegraph published BitOK's analysis this morning; it's a new development on the exploit in our Dec 26 brief.",
+      "angle": "What's new since Christmas: the rehearsal trail, the gap between Coinbase's description and BitOK's estimate, and what users should check.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Coinbase attacker rehearsed for 19 months, analysts say", "What the new Coinbase exploit analysis means for your account"],
+      "seo_keywords": ["coinbase hack 2026", "coinbase exploit customer funds", "coinbase christmas exploit"],
+      "sources": [
+        {"title": "Coinbase hacker probed crypto exchanges for 19 months before attack", "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "BitOK estimates $87.6M; Coinbase said the attacker took a 'small amount' of its corporate cash. Attribute both and don't merge them. Verify customer-fund status with Coinbase directly. Counts toward the weekly AI+crypto cap."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c33"],
+      "working_title": "Motorola Razr 2027 leak points to the same 15W wireless charging",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "Android Authority and PhoneArena both report details on the next base Razr.",
+      "angle": "Buy-now-or-wait guidance for Razr shoppers: what the leak suggests is unchanged and what is still unknown.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Motorola Razr 2027 leak: don't expect faster wireless charging", "Waiting for the Razr 2027? What the latest leak shows"],
+      "seo_keywords": ["motorola razr 2027", "razr 2027 wireless charging", "razr 2027 release date"],
+      "sources": [
+        {"title": "Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details", "url": "https://www.androidauthority.com/motorola-razr-2027-wireless-charging-listing-3750022/"},
+        {"title": "The Motorola Razr 2027 will allegedly forget about getting this handy upgrade", "url": "https://www.phonearena.com/news/the-motorola-razr-2027-will-allegedly-forget-about-getting-this-upgrade_id185814"}
+      ],
+      "notes_for_writer": "Label everything as a leak. No price or date is confirmed. Both pages blocked our fetch, so verify details before writing."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c51"],
+      "working_title": "Why your phone gets hot while charging, and when to worry",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "Engadget published an explainer today; it's a lasting search question that doesn't depend on a news spike.",
+      "angle": "Add first-hand data: log temperatures on our own phones with wired, wireless and fast charging, then give clear stop-charging warning signs.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": ["Phone hot while charging? What's normal and what isn't", "Why your phone heats up on the charger, and when to unplug it"],
+      "seo_keywords": ["why does my phone get hot while charging", "phone overheating while charging", "is it safe if phone gets hot charging"],
+      "sources": [
+        {"title": "What causes your phone to get hot while charging and when should you be worried?", "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/"}
+      ],
+      "notes_for_writer": "Don't claim we tested anything unless someone actually measures. Link Memeburn's Dec 25 battery life guide."
+    }
+  ],
+  "watchlist": [
+    "Spotify 2FA reaching some regular accounts (worth a how-to once we can enable it)",
+    "Honor wide-screen slab phone with rear display leak",
+    "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+    "Springer Nature sites offline for days after a cyberattack",
+    "Nintendo Switch 2 replacement batteries (direct orders reported for European customers)"
+  ],
+  "upcoming": [
+    {"date": "2027-01-06", "event": "CES 2027 opens in Las Vegas (Jan 6-9, media days Jan 4-5)", "prep_idea": "Draft a 'CES 2027: what to expect' piece now, including Samsung Display's 1,100Hz OLED."}
+  ]
+}
