@@ -1,90 +1,5 @@
 [
   {
-    "brief_date": "2026-12-15",
-    "rank": 1,
-    "working_title": "OpenAI's Skydive lets ChatGPT control your Mac by voice: what it does and who can use it",
-    "category": "ai",
-    "urgency": "breaking",
-    "format": "news",
-    "score": 85,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 2,
-    "working_title": "iOS 27.3 is out: Siri Recap and Live Rewind are missing, here's what you do get",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 80,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 3,
-    "working_title": "Galaxy S27 Pro: FCC filing and CAD leak, what the new camera design shows",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 74,
-    "published": true,
-    "article_url": "https://memeburn.com/galaxy-s27-pro-specs-leak-s26-era-memory-at-a-rumored-1399/",
-    "article_title": "Galaxy S27 Pro Specs Leak: S26-Era Memory at a Rumored $1,399",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 289.4,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 4,
-    "working_title": "Galaxy Z Flip 9 may not be cancelled after all: it just appeared on Samsung's servers",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 5,
-    "working_title": "How to make a custom home screen widget with Claude on iPhone and Android",
-    "category": "phone",
-    "urgency": "today",
-    "format": "how-to",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 6,
-    "working_title": "iPhone 20 Pro rumours explained: what's claimed so far and how credible it is",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 7,
-    "working_title": "Over 50 million phones in 2027 could ship with recycled memory: what buyers should know",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-15",
-    "rank": 8,
-    "working_title": "Why Bitcoin is down: US producer prices and the slide to $44K",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "news",
-    "score": 58,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-16",
     "rank": 1,
     "working_title": "Researcher releases iOS zero-day after Apple doesn't respond: what iPhone owners should do now",
@@ -113,10 +28,10 @@
     "format": "comparison",
     "score": 74,
     "published": true,
-    "article_url": "https://memeburn.com/vivo-y700-pro-max-specs-price/",
-    "article_title": "vivo Y700 Pro Max: Everything We Know About the Phones Before Launch",
+    "article_url": "https://memeburn.com/redmi-turbo-6-series-specs-price/",
+    "article_title": "Redmi Turbo 6 Series: Everything We Know About the Phones Before Launch",
     "author": "Vincee Cole",
-    "hours_to_publish": 312.1,
+    "hours_to_publish": 334.7,
     "pageviews": null
   },
   {
@@ -877,7 +792,12 @@
     "urgency": "today",
     "format": "how-to",
     "score": 72,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/how-to-sync-iphone-and-ipad/",
+    "article_title": "How to Sync Your iPhone and iPad So Photos, Messages and Calls Follow You",
+    "author": "Vincee Cole",
+    "hours_to_publish": 98.7,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-25",
@@ -1202,6 +1122,86 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 1,
+    "working_title": "Claude Desktop ran a hidden device check: who was affected and how to check yours",
+    "category": "ai",
+    "urgency": "breaking",
+    "format": "news",
+    "score": 83,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 2,
+    "working_title": "Nothing Phone 3a and 4a overnight battery drain: the CEO asks owners to help",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 72,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 3,
+    "working_title": "Old Fitbit after the Google Health switch: what still works",
+    "category": "tech",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 4,
+    "working_title": "Nothing Phone (4c) launches at about $258 with 4GB of RAM",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 5,
+    "working_title": "Some Motorola phones are suddenly dying from a part failure",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 6,
+    "working_title": "Coinbase Christmas exploit: analysts say the attacker prepared for 19 months",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "news",
+    "score": 63,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 7,
+    "working_title": "Motorola Razr 2027 leak points to the same 15W wireless charging",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-29",
+    "rank": 8,
+    "working_title": "Why your phone gets hot while charging, and when to worry",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 57,
     "published": false
   }
 ]

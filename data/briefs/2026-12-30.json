@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-30",
+  "language": "en",
+  "summary": "Post-Christmas device problems and new features lead today: an AirPods Pro 3 storage bug and Galaxy Buds hearing aids. Reddit failed to crawl (403), and the editorial profile is more than 30 days old, so run /learn-process.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": [
+        "c07"
+      ],
+      "working_title": "AirPods Pro 3 bug is filling iPhone storage: how to check and stop it",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 85,
+      "why_now": "9to5Mac and Android Authority both report it. Many readers just got AirPods for Christmas, and Memeburn has no recent story on this bug.",
+      "angle": "A practical fix guide: how to spot System Data growing, why it happens, and the temporary workaround. Add our own storage readings from a test iPhone.",
+      "format": "how-to",
+      "est_words": 1200,
+      "headline_options": [
+        "AirPods Pro 3 bug is eating iPhone storage: how to check and stop it",
+        "iPhone System Data growing? Your AirPods Pro 3 could be why"
+      ],
+      "seo_keywords": [
+        "airpods pro 3 storage bug",
+        "iphone system data growing",
+        "airpods pro 3 firmware 9b47"
+      ],
+      "sources": [
+        {
+          "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+          "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        },
+        {
+          "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
+          "url": "https://www.androidauthority.com/airpods-update-bug-3750787/"
+        }
+      ],
+      "notes_for_writer": "9to5Mac: firmware 9B47, seen on iOS 27.3.1 and the 27.4 beta. Unpairing can stop the loop, but reconnecting may restart it. No fix or official Apple statement in that article; recheck before publishing. Test on a team iPhone if anyone has AirPods Pro 3."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": [
+        "c03",
+        "c27"
+      ],
+      "working_title": "Galaxy Buds Pro can now work as hearing aids in the US: setup and requirements",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 79,
+      "why_now": "Engadget, Android Authority, PhoneArena and GSMArena all have it: an FDA-cleared hearing aid feature for US owners of Galaxy Buds3 Pro and Buds4 Pro.",
+      "angle": "Walk through who can use it, the hearing test and setup in the Hearing Care app. Test it on a team Galaxy phone and Buds if available.",
+      "format": "how-to",
+      "est_words": 1200,
+      "headline_options": [
+        "Your Galaxy Buds Pro can now work as hearing aids: how to set it up",
+        "Galaxy Buds hearing aid feature arrives in the US: who can use it"
+      ],
+      "seo_keywords": [
+        "galaxy buds hearing aid",
+        "galaxy buds 3 pro hearing aid",
+        "samsung hearing care app"
+      ],
+      "sources": [
+        {
+          "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+          "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/"
+        },
+        {
+          "title": "Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids",
+          "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/"
+        },
+        {
+          "title": "Samsung Galaxy Buds 4 Pro and Buds 3 Pro now work as FDA-cleared hearing aids",
+          "url": "https://www.phonearena.com/news/samsung-galaxy-buds-4-pro-and-buds-3-pro-now-work-as-fda-cleared-hearing-aids_id185841"
+        }
+      ],
+      "notes_for_writer": "Android Authority and PhoneArena pages blocked our fetch, so confirm phone, One UI, age and hearing-loss requirements on Samsung's own pages. This is a health feature: keep claims to what Samsung and the FDA state."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": [
+        "c02"
+      ],
+      "working_title": "Hacker stole Gemini 4 code from Google: what was taken and what it means for you",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 77,
+      "why_now": "Four outlets (FT via Techmeme, Engadget, PCMag, The Decoder). Google says code from Gemini 4 Carbon and Hydrogen was taken on Dec. 24-25.",
+      "angle": "A plain-English answer to \"is my data affected\": Google found no signs of access to user data. Explain code against model weights, and what Google has not said.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Hacker stole Gemini 4 code: is your Google data affected?",
+        "Google says Gemini 4 code was stolen. Here is what was and was not taken"
+      ],
+      "seo_keywords": [
+        "gemini 4 code stolen",
+        "google gemini hack",
+        "what is gemini 4 carbon"
+      ],
+      "sources": [
+        {
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+        },
+        {
+          "title": "Google says a hacker stole code from two of its Gemini AI models",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+        },
+        {
+          "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+          "url": "https://www.techmeme.com/261229/p22#a261229p22"
+        }
+      ],
+      "notes_for_writer": "Say \"code\", not \"model weights\": Google has not said weights were taken. Attribute the FBI detail and the \"hard to recreate\" quote to the FT. Counts toward the weekly AI/crypto cap."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": [
+        "c53",
+        "c23"
+      ],
+      "working_title": "Google is killing Camera Coach on Pixel 10 and 11 phones",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 69,
+      "why_now": "Android Authority and PhoneArena both report that Google is dropping the feature introduced with the Pixel 10 series.",
+      "angle": "Show Pixel owners what Camera Coach does today, when it goes away (if Google has said) and which built-in camera tools can fill the gap, tested on a Pixel.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "Google is killing Camera Coach on Pixel: what you lose",
+        "Camera Coach is leaving Pixel 10 and 11. Try these tools instead"
+      ],
+      "seo_keywords": [
+        "pixel camera coach",
+        "camera coach removed",
+        "pixel 11 camera features"
+      ],
+      "sources": [
+        {
+          "title": "Google is killing Camera Coach on Pixel phones because not enough people used it",
+          "url": "https://www.androidauthority.com/google-killing-camera-coach-pixel-phones-3750531/"
+        },
+        {
+          "title": "Google admits defeat and kills off a major Pixel 10 and Pixel 11 feature",
+          "url": "https://www.phonearena.com/news/google-killing-off-camera-coach_id185846"
+        }
+      ],
+      "notes_for_writer": "Both article pages blocked our fetch; only the headlines and feed summaries were read. Confirm the timing, affected models and Google's wording before writing."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": [
+        "c35"
+      ],
+      "working_title": "Apple now asks for age confirmation on new accounts in California",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "Apple's rules apply to accounts created in California from Dec. 29, ahead of the state law on Jan. 1. 9to5Mac has it; Memeburn has no recent story.",
+      "angle": "A parent's guide to setting up a child's new iPhone: the three age groups, Family Sharing steps and what age-range data apps can request.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "New iPhone in California? Apple now asks you to confirm your age",
+        "Apple age checks in California: what parents need to do"
+      ],
+      "seo_keywords": [
+        "apple age verification california",
+        "apple account age confirmation",
+        "child apple account setup"
+      ],
+      "sources": [
+        {
+          "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+          "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+        }
+      ],
+      "notes_for_writer": "Existing accounts are not mentioned as affected. Check Apple's support document for the exact wording. A screenshot walkthrough needs a new account created in California."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": [
+        "c04"
+      ],
+      "working_title": "A 26-year-old Linux bug gives any local user root: how to check and patch",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "907 points on Hacker News and picked up by Techmeme. The flaw is patched, so the useful story is who still needs to update.",
+      "angle": "Say who is affected (most desktops with language files) and who is not (Alpine, most container images, stock Ubuntu server), then give update steps per distro.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "This 26-year-old Linux bug hands out root access: update now",
+        "Is your Linux PC affected by the glibc root bug?"
+      ],
+      "seo_keywords": [
+        "glibc root vulnerability",
+        "linux privilege escalation 2026",
+        "CVE-2026-136270"
+      ],
+      "sources": [
+        {
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        },
+        {
+          "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+          "url": "https://www.techmeme.com/261229/p19#a261229p19"
+        }
+      ],
+      "notes_for_writer": "Fix released Dec. 8. The attacker needs a local account: do not call it a remote hack. Verify the CVE number and package versions against distro advisories."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": [
+        "c19",
+        "c47"
+      ],
+      "working_title": "21Shares is closing its Dogecoin, Ether and Solana ETFs: what holders should do",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 63,
+      "why_now": "CoinDesk and Cointelegraph report that 21Shares is cutting most of its US lineup, with nine ETFs closing in January.",
+      "angle": "A holder's checklist with the key dates: last trading day, automatic cash redemption, and why to check tax effects. Not investment advice.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "21Shares is closing 9 US crypto ETFs: the dates holders need",
+        "Own a 21Shares Dogecoin or Solana ETF? What happens next"
+      ],
+      "seo_keywords": [
+        "21shares etf closing",
+        "dogecoin etf shutting down",
+        "solana staking etf closure"
+      ],
+      "sources": [
+        {
+          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+          "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup"
+        },
+        {
+          "title": "21Shares to shutter 9 US crypto ETFs in January",
+          "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "notes_for_writer": "Cointelegraph gives Jan. 28 as last trading date for the ETH staking, SOL staking and DOGE funds, with automatic redemption for shares still held by Feb. 4. Confirm dates and tickers with 21Shares. Counts toward the AI/crypto cap."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": [
+        "c15"
+      ],
+      "working_title": "Galaxy S27 Ultra zoom leaks: a Sony 5x camera and maybe no 3x lens",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "GSMArena, Android Authority and PhoneArena all have S27 Ultra camera reports. They are unconfirmed, ahead of a Galaxy Unpacked whose date is not official.",
+      "angle": "If you shoot at 3x, would losing that lens matter? Test 3x shots on a current Galaxy Ultra to show what a dedicated lens does.",
+      "format": "explainer",
+      "est_words": 1000,
+      "headline_options": [
+        "Galaxy S27 Ultra may drop the 3x camera: will you miss it?",
+        "Galaxy S27 Ultra zoom leak: what reportedly changes"
+      ],
+      "seo_keywords": [
+        "galaxy s27 ultra camera",
+        "s27 ultra 3x camera",
+        "s27 ultra zoom leak"
+      ],
+      "sources": [
+        {
+          "title": "Samsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFlzRGJCVm1jN2lpQS1leVZEQkkxNEpNNDZQMVFfUGUySFJ1eWlfUzRmWi05blc0dDVLRDRudmkwWUZSRm54WEZxNVE3d0FobDhxbDlteGlIWHRIQTBQRlgwejlSYnI1aDVlRWRIbzJPR0tjSmszSTZXU0duTnlsQzZpUmgweFVqSjdVdTdUNmNnYUhWRFJNUFFQN1gteFZ6eEE2aGhMNFdvb03SAacBQVVfeXFMTmRfTTZtUTVZUEZobGd1TUF6dTc3MTlCUXdjMF9FM1R1UXdMMTJoVllXbE9lS1hWMU91bjB3X01uNU1tZWQ2aXMxLTdXLUZTZEhRcDIzV29NbVJRNFQ4cUE0UGtiTEQtZjZrTG9kZExvSG5tMHZxdUV6QXJJRGdFQm8tUXdqZTVUbGNhR0lPVGNKRGc1cjZtaDJlN2QyQnFxdXpVcTlxenM?oc=5"
+        },
+        {
+          "title": "Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess",
+          "url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-bad-3x-photos-3750496/"
+        }
+      ],
+      "notes_for_writer": "Label everything as a leak. The source pages blocked our fetch, so read them for who is claiming what. Do not frame it as S27 against S26: comparisons are paused."
+    }
+  ],
+  "watchlist": [
+    "Coinbase has confirmed an $87.5M loss from the Christmas Day exploit: a follow-up if more detail emerges",
+    "A US judge blocked the CFTC approval of single-stock perpetuals on Kalshi, Bitnomial and Coinbase",
+    "Motorola Razr Flex 27 listed early on eBay: wait for firmer details",
+    "Anthropic now keeps Opus 5.6 API data for 30 days by default, drawing complaints from some companies"
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-03",
+      "event": "New Congress is sworn in and the CLARITY Act lapses",
+      "prep_idea": "Draft a \"what happens to US crypto rules now\" explainer"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 opens in Las Vegas",
+      "prep_idea": "Publish a \"what to expect at CES 2027\" piece this week"
+    }
+  ]
+}
