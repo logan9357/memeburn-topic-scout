@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-31",
+  "language": "en",
+  "summary": "A Galaxy S27 date report leads New Year's Eve, followed by the SpaceX-Anthropic report and an NSA encryption warning. Reddit failed to crawl (403), and the editorial profile is more than 30 days old, so run /learn-process.",
+  "topics": [
+    {
+      "candidate_ids": [
+        "c20"
+      ],
+      "working_title": "Galaxy S27 launch reportedly set for Feb. 17: what to do if you need a phone now",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 80,
+      "why_now": "A report listed by GSMArena puts the Galaxy S27 unveiling on Feb. 17, and PhoneArena has fresh S27 feature reporting. Samsung has not announced a date. Memeburn has S27 Pro pieces but nothing recent on a launch date.",
+      "angle": "A timing guide: what the report says, how far off launch is, and whether to buy an S26 now or wait, using a live price and trade-in check on the day of writing.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Galaxy S27 reportedly launches Feb. 17: should you wait to buy?",
+        "Galaxy S27 launch date report: what to know before buying a Galaxy now"
+      ],
+      "seo_keywords": [
+        "galaxy s27 launch date",
+        "galaxy s27 release date",
+        "should i wait for galaxy s27"
+      ],
+      "sources": [
+        {
+          "title": "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHd2cFZSbVFZRkdCVG9id2g4TTRqMExSS2JKUUJVUUFQVHdfc1RvNUxzV3BLaTVVWDIwUERycVFDT2xXSTQ4SXVpcl9UcF9teFl0VUZVWGg0RlpTeEt1Ui10TnpGU21IV0VCU3hmTXkyUnNHZFVGeV9IRmhyOHBLMjBraGVfZm1UTWNVSE5jSGo0NC1sVnhMZGE4Rkd2VjdBRzZUUUc5c9IBowFBVV95cUxPUFp6eUZBd0NYYnpaVkMyN2lrNW1BQkNWeGdnTmxZUFdBRE9jRXplSkVDWGlWc3Q3dWJoRWhKTXptYkxkSlBXYjlmQ0xTVi1qbFprUVJCY01FdEtUU2hzVDFPVWdkYmE4YU5HNkFhb3Y4VWppTy1PRGVHMW9VbmFKYTdoVmpUaFJndGxFX0Rvd2RQRm4wdm9LcVNBQWV0WUJvaVlJ?oc=5"
+        },
+        {
+          "title": "The Galaxy S27 series may help you suss out edited photos and voice memos",
+          "url": "https://www.phonearena.com/news/content-credentials-one-ui-photos-voice_id185861"
+        }
+      ],
+      "notes_for_writer": "Say 'reportedly' in headline and body. We did not open the report itself, so find who is claiming the date before writing. Link Memeburn's S27 Pro pieces.",
+      "rank": 1
+    },
+    {
+      "candidate_ids": [
+        "c04"
+      ],
+      "working_title": "SpaceX reportedly trained Grok on Claude: what distillation is and why it matters",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 77,
+      "why_now": "A New York Times report picked up by Techmeme, Engadget and The Decoder within hours. Memeburn's recent posts cover Anthropic and Musk, but not this.",
+      "angle": "Explain distillation in plain English, lay out the reported timeline of cut-offs, and quote what Anthropic's usage terms actually forbid, from the terms themselves.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "SpaceX reportedly trained Grok on Claude. Here is how that works",
+        "What is AI distillation? The SpaceX and Anthropic report explained"
+      ],
+      "seo_keywords": [
+        "spacex grok anthropic",
+        "what is ai distillation",
+        "grok trained on claude"
+      ],
+      "sources": [
+        {
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+        },
+        {
+          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        },
+        {
+          "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
+          "url": "https://www.techmeme.com/261230/p26#a261230p26"
+        }
+      ],
+      "notes_for_writer": "Attribute to the New York Times. Engadget says Anthropic had not commented; check for responses from Anthropic and SpaceX before publishing. Counts toward the weekly AI/crypto cap.",
+      "rank": 2
+    },
+    {
+      "candidate_ids": [
+        "c03"
+      ],
+      "working_title": "NSA wants an encryption method used by iMessage replaced faster: are your messages safe?",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 73,
+      "why_now": "The NSA and four other agencies named algorithms at risk from AI-assisted discoveries; Reuters (via Techmeme), 9to5Mac and Cointelegraph have it. Memeburn's recent quantum pieces are about crypto, not phone messaging.",
+      "angle": "Answer the reader's question first: 9to5Mac reports no evidence iMessage has been compromised. Explain what P-256 does in iMessage and what Apple's PQ3 protects, then check what Signal and WhatsApp say in their own security documents.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Is iMessage still safe? What the NSA encryption warning means",
+        "NSA flags encryption used by iMessage: what it does and does not mean"
+      ],
+      "seo_keywords": [
+        "is imessage secure",
+        "nsa encryption warning",
+        "imessage pq3"
+      ],
+      "sources": [
+        {
+          "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+          "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/"
+        },
+        {
+          "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+          "url": "https://www.techmeme.com/261230/p32#a261230p32"
+        },
+        {
+          "title": "NSA names cryptographic algorithms at risk from AI advances",
+          "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        }
+      ],
+      "notes_for_writer": "Do not write that iMessage is broken. The flagged part is the P-256 signature used to verify the sending device; PQ3 covers message encryption keys. 9to5Mac does not say what Apple will change or when.",
+      "rank": 3
+    },
+    {
+      "candidate_ids": [
+        "c28",
+        "c36"
+      ],
+      "working_title": "Why is Bitcoin up today? BTC briefly tops $51,000 as short sellers are liquidated",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "Bitcoin rallied more than 7% to a high of $51,629, with about $350M in BTC shorts liquidated (Cointelegraph, citing CoinGlass). CoinDesk reports the move too.",
+      "angle": "Separate what is measured (the liquidations) from what is only suggested (quantum-fix news, the NSA statement), and note it happened despite hawkish Fed minutes. No price predictions.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Why is Bitcoin up today? About $350 million in shorts were wiped out",
+        "Bitcoin briefly tops $51,000: what is behind the jump"
+      ],
+      "seo_keywords": [
+        "why is bitcoin up today",
+        "bitcoin price today",
+        "bitcoin short squeeze"
+      ],
+      "sources": [
+        {
+          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+          "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+          "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+        }
+      ],
+      "notes_for_writer": "Refresh the price at time of writing; if the move has reversed, drop the pick. Counts toward the weekly AI/crypto cap.",
+      "rank": 4
+    },
+    {
+      "candidate_ids": [
+        "c06"
+      ],
+      "working_title": "Motorola Razr 27 and Razr Flex 27 leaks: colors, size and a Qi2 question before CES",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "GSMArena, Android Authority, GizmoChina and PhoneArena have new Razr case, color and eBay-listing leaks, and Android Authority says both are expected at CES 2027 (opens Jan. 6).",
+      "angle": "One CES preview that gathers the leaks and checks the practical catch: whether the reportedly low Qi2 ring would suit current magnetic accessories. Try that ring position with a mount or wallet if the team can mock it up on a current Razr.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Motorola Razr Flex 27 leaks: what to expect at CES 2027",
+        "Razr Flex 27 case leak raises a question about your magnetic accessories"
+      ],
+      "seo_keywords": [
+        "motorola razr flex 27",
+        "motorola razr flex 27 release date",
+        "motorola razr flex 27 price"
+      ],
+      "sources": [
+        {
+          "title": "Motorola Razr Flex 27 case leak raises questions about Qi2 accessory fit",
+          "url": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/"
+        },
+        {
+          "title": "Motorola Razr 27 leak shows off three colors, each with its own textured finish",
+          "url": "https://www.androidauthority.com/motorola-razr-27-colors-leak-2027-3750923/"
+        },
+        {
+          "title": "Motorola Razr 27 press images reveal design, three color options ahead of launch",
+          "url": "https://www.gizmochina.com/2026/12/30/motorola-razr-27-press-images-reveal-design-three-color-options-ahead-of-launch/"
+        }
+      ],
+      "notes_for_writer": "All leaks: label them. Do not state a price or a phone release date beyond the expected CES debut. The pages we tried blocked our fetch, so read them before quoting details.",
+      "rank": 5
+    },
+    {
+      "candidate_ids": [
+        "c45"
+      ],
+      "working_title": "California limits addictive features for under-16s from Jan. 1: what parents should know",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "A federal judge rejected Google, Meta and TikTok's bid to block the law, which is set to take effect tomorrow (Reuters via Techmeme).",
+      "angle": "A parent's guide: what the law restricts according to the statute text, which apps are affected, and the time and feed controls to check on a child's iPhone or Android today.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "California addictive feature law starts Jan. 1: what changes for your teen",
+        "Judge lets California limit addictive features for kids: what parents can do"
+      ],
+      "seo_keywords": [
+        "california social media law 2027",
+        "addictive feeds law california",
+        "teen social media controls"
+      ],
+      "sources": [
+        {
+          "title": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
+          "url": "https://www.techmeme.com/261230/p34#a261230p34"
+        }
+      ],
+      "notes_for_writer": "Read the statute and the ruling before writing; our only source is the Reuters headline and summary. Check whether an appeal or delay has been filed.",
+      "rank": 6
+    },
+    {
+      "candidate_ids": [
+        "c10"
+      ],
+      "working_title": "Gemini Live may soon control Android apps by voice: what was found",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "GSMArena and Android Authority report that Gemini Live could soon tap through Android apps for you. We found nothing on it in Memeburn's recent posts.",
+      "angle": "Show what you can already do by voice with Gemini on a team Android phone today, then what the reported feature would add.",
+      "format": "news",
+      "est_words": 1000,
+      "headline_options": [
+        "Gemini Live may soon tap through your Android apps for you",
+        "Your voice could replace taps on Android: what Gemini Live may add"
+      ],
+      "seo_keywords": [
+        "gemini live app control",
+        "gemini live android",
+        "gemini live new features"
+      ],
+      "sources": [
+        {
+          "title": "Gemini Live could soon let you control Android apps in real time with your voice",
+          "url": "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/"
+        },
+        {
+          "title": "Gemini Live may soon tap through Android apps for you - GSMArena.com news - GSMArena.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc1dRRE9FWkZWQTQ4b2EwM0l6aE9xVko4SUNyZl9pVnRaakFhb3BwUHc5bHFITWdFMTlfakxucW5CZHNtbjRqR2pzRzF3bW1OTWhxWTYtZGFUdjA4YnhOaFpjOHBCZEoyaGhkZ2paaWEzVDNxSEpQcF8xVzZZMWVOUjhSWUZPalFKc2djOVhjZUxsazJaQUpSYdIBlAFBVV95cUxNWEtORzhMWklkMVN6UnZULTZfd0RpZFJLdS11MldqbUM1a0tST1VmX1Q0NVNfMEQ2Y3BEZ25vRlNMQnFYLXFiYXhxZTlpZ2N3QlRqeVdqcTBFbHZRNFFOQzdzOThiUHk0NFBMMGRSY09DaDhCdHR2TFJ0RzBSMjY5d3JTZllpSHZpTHk0SmU3Z05xVVlC?oc=5"
+        }
+      ],
+      "notes_for_writer": "Unreleased feature: use 'may' and 'could'. The Android Authority page blocked our fetch, so confirm how it was found, which apps and which phones.",
+      "rank": 7
+    },
+    {
+      "candidate_ids": [
+        "c51"
+      ],
+      "working_title": "T-Mobile free line offer is reportedly ending: how to check if you qualify",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "PhoneArena reports T-Mobile's last free line offer will expire soon. Single source.",
+      "angle": "A short checklist for US subscribers: what a free line costs in taxes and fees, who is eligible and the deadline, confirmed with T-Mobile.",
+      "format": "news",
+      "est_words": 900,
+      "headline_options": [
+        "T-Mobile's last free line offer may end soon: check if you qualify",
+        "Want a free T-Mobile line? Read this before the offer expires"
+      ],
+      "seo_keywords": [
+        "t-mobile free line",
+        "t-mobile free line offer 2027",
+        "t-mobile free line eligibility"
+      ],
+      "sources": [
+        {
+          "title": "T-Mobile users apparently have one last chance to lock in an Un-carrier-era gem",
+          "url": "https://www.phonearena.com/news/t-mobile-ending-free-lines_id185866"
+        }
+      ],
+      "notes_for_writer": "We could not open the article. Verify the offer, deadline and terms with T-Mobile; drop it if you cannot.",
+      "rank": 8
+    }
+  ],
+  "watchlist": [
+    "AirPods Pro 3 storage bug (pitched yesterday): update if Apple ships a fix",
+    "Camera Coach (pitched yesterday): The Verge says it is removed from Pixel 10 and 11 on Jan. 31, worth adding to any draft",
+    "Google Gemini code theft: whether model weights were also taken",
+    "37signals breach exposed details of about 76,000 Basecamp, HEY and other accounts"
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-03",
+      "event": "New Congress is sworn in and the CLARITY Act lapses",
+      "prep_idea": "Draft a \"what happens to US crypto rules now\" explainer"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 opens in Las Vegas",
+      "prep_idea": "Publish \"what to expect at CES 2027\" in the next few days"
+    }
+  ]
+}
