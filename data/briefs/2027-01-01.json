@@ -1,0 +1,197 @@
+{
+  "date": "2027-01-01",
+  "language": "en",
+  "summary": "Quiet holiday crawl: the strongest hooks are a reported Galaxy S27 price hike, Grok 5's beta and a ChatGPT/Codex Mac code-upload bug. Reddit failed to crawl (403), and the editorial profile was built more than 30 days ago (Nov 13), so run /learn-process soon.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c23"],
+      "working_title": "Galaxy S27 prices reportedly rising about 10%: should you buy now or wait?",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 78,
+      "why_now": "GSMArena reported about two hours before the crawl that a new report points to a 10% price hike across the S27 lineup. Memeburn hasn't covered a lineup-wide increase.",
+      "angle": "Buying-timing guide for one decision: buy a current Galaxy now or wait for the S27. Add US prices checked live today for the S26 models, and show what 10% would add to each current starting price, clearly labeled as our arithmetic and not S27 pricing.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "Galaxy S27 May Cost 10% More. Here's What That Would Add at Each Tier",
+        "Should You Buy a Galaxy Now? A Report Says the S27 Will Cost More"
+      ],
+      "seo_keywords": ["galaxy s27 price", "galaxy s27 price increase", "should i wait for galaxy s27"],
+      "sources": [
+        {"title": "New report points to a 10% Galaxy S27 price hike across the lineup (GSMArena)", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZERJM3pvTk9ZbHh2cGRUQTJSU2VSbHFPUy1SY2w5TjRUY2VJZnF5QUp4cXRZdUNVa2ZLT05YSHh3RmtJc1liZlhKbmV5NjE5d3Rvd1NNTUd6N3ZwcE05d3QyRlQ4V1c1NjVQTFJpajhER3Z3a3Z0N0JocjNVRDMwd3ZuTmo0ZExSTmUxMG5ENFVSeF9aZTlQVGFMWUsyMTdHdGs2azJNSFbSAaQBQVVfeXFMTWlmU040ajM2b0ZtMXM4bkVVY1o1QzhKYU91ZGZkajYtd2EyS1BIdFJnNmk0ZUN5Y3N0NTB1X2Q4Y05ybVVlM1VYSzVRb0djUU1oS2ZGWUZGTXliT01fUUpNWktIcGhFOWY1Y1V6RmZ6WjV6ODlDZUI2OEVVLWxrTzJoM0duLVphdUcxYmhqV3NGMERXZFRZMnFYQWpoeUpKNTZlTFo?oc=5"}
+      ],
+      "notes_for_writer": "This is a single unconfirmed report: attribute it and say whether it names US prices. Link our Dec. 27 S27 Pro leak ($1,399 rumored) and the Dec. 27 S26 Ultra $999 deal piece, and re-check that deal price before citing it."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c01"],
+      "working_title": "Grok 5 beta: who can use it, what it costs and where it ranks",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "Launched Dec. 31: 848 points and 609 comments on Hacker News, plus Techmeme and 9to5Mac coverage. Autocomplete shows 'what is grok 5 ai'. Memeburn: none.",
+      "angle": "Lead with the access and price trap: Ultra is $200 a month on Grok.com, while 9to5Mac says the US App Store subscription is $259.99. Then set Artificial Analysis's fourth-place ranking against the company's own engineering benchmark claims.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": [
+        "Grok 5 Beta Is Here. Buying It in the iPhone App Costs About $60 More a Month",
+        "Grok 5 Ranks Fourth on an Independent Test: Who Can Try It and What It Costs"
+      ],
+      "seo_keywords": ["grok 5", "what is grok 5", "grok 5 price", "grok 5 beta access"],
+      "sources": [
+        {"title": "SpaceX launches Grok 5 beta, here's who can try it now (9to5Mac)", "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"},
+        {"title": "Grok 5 ranks fourth on Artificial Analysis Intelligence Index (Techmeme)", "url": "https://www.techmeme.com/261231/p22#a261231p22"},
+        {"title": "SpaceXSI launches Grok 5 beta (Techmeme)", "url": "https://www.techmeme.com/261231/p20#a261231p20"}
+      ],
+      "notes_for_writer": "Others can request the beta, but access is by invitation. API pricing is $2 per 1M input tokens and $6 per 1M output tokens, with 50% off during the beta. Don't say we tested it unless we did. Counts toward the AI/crypto weekly cap."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c15"],
+      "working_title": "ChatGPT Mac app sent uncommitted code to OpenAI, even with analytics off: what to check",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 73,
+      "why_now": "OpenAI acknowledged on Dec. 31 that a bug dating to June sent local code changes to its servers, and security company Mooth published its findings the same day. Memeburn: none.",
+      "angle": "Practical exposure check: who used the app since June, which settings did and didn't stop the upload, what OpenAI has disabled, and what developers with secrets in untracked files should rotate.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": [
+        "ChatGPT's Mac App Sent Uncommitted Code to OpenAI. Here's What to Check",
+        "A Codex Bug Uploaded Local Code Even With Analytics Off"
+      ],
+      "seo_keywords": ["codex privacy bug", "chatgpt mac app code upload", "openai codex data"],
+      "sources": [
+        {"title": "OpenAI says a bug from June caused the Codex app to send local code changes (Techmeme)", "url": "https://www.techmeme.com/261231/p16#a261231p16"},
+        {"title": "Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files (Techmeme)", "url": "https://www.techmeme.com/261231/p15#a261231p15"}
+      ],
+      "notes_for_writer": "Read OpenAI's statement and Mooth's report in full before writing; we only checked the summaries. Keep OpenAI's point that data isn't used for training when training is turned off. If anyone on the team has the Mac app, check the current settings first-hand. Counts toward the AI/crypto weekly cap."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c60"],
+      "working_title": "iPhone car keys come to Chevy Tahoe, Suburban and GMC Yukon: how to check yours",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 68,
+      "why_now": "9to5Mac reported on Dec. 31 that Car Keys in Apple Wallet is rolling out in beta to two major US brands. Memeburn: none.",
+      "angle": "Owner checklist: eligible models (2026-2027 Tahoe, Suburban, Yukon, Yukon XL), how to see in the GM companion app whether your account has the beta, and what GM's support pages say about setup and requirements.",
+      "format": "how-to",
+      "est_words": 1100,
+      "headline_options": [
+        "Apple Car Keys Reach Chevy and GMC SUVs. Here's How to Check If Yours Has It",
+        "Your 2026 Tahoe or Yukon May Now Unlock With an iPhone"
+      ],
+      "seo_keywords": ["apple car keys chevrolet", "gmc yukon digital key iphone", "tahoe apple wallet key"],
+      "sources": [
+        {"title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands (9to5Mac)", "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/"}
+      ],
+      "notes_for_writer": "It's a beta, so not every eligible owner has it yet. 9to5Mac gives no iPhone/iOS requirements or fees: confirm them on the Chevrolet and GMC digital key support pages."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c43"],
+      "working_title": "Every 15-inch Touch Bar MacBook Pro is now obsolete: what that means for repairs",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "Apple moved the 2019 15-inch MacBook Pro to its obsolete list on Dec. 31, which puts every 15-inch Touch Bar model there (9to5Mac). Memeburn: none.",
+      "angle": "What owners can still do: how to identify your model, that hardware service generally ends, that battery-only repair may still be available for up to 10 years, and whether to repair, keep or replace.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Your 15-Inch Touch Bar MacBook Pro Is Now Obsolete. One Repair May Still Be Open",
+        "Apple Now Calls Every 15-Inch Touch Bar MacBook Pro Obsolete"
+      ],
+      "seo_keywords": ["macbook pro 2019 obsolete", "apple obsolete products list", "macbook pro touch bar battery replacement"],
+      "sources": [
+        {"title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete (9to5Mac)", "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"}
+      ],
+      "notes_for_writer": "Check Apple's vintage and obsolete products page directly. The source doesn't address macOS software support, so verify that separately before saying anything about it. Screenshot 'About This Mac' for the model check if possible."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c52"],
+      "working_title": "Should you wait for the iPhone 18 or iPhone 18e? What's expected so far",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "PhoneArena ran a run of 'expected differences' pieces on Dec. 30-31, a sign of search interest in Apple's spring models. Memeburn: none in the last 3 days.",
+      "angle": "Single decision guide by current phone: wait or buy now for owners of older iPhones, with every expected spec labeled as rumor and current US prices checked live. No head-to-head table.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": [
+        "Should You Wait for the iPhone 18e? It Depends on the Phone You Have Now",
+        "iPhone 18 and 18e: What's Expected, and Who Should Buy Now Instead"
+      ],
+      "seo_keywords": ["iphone 18e release date", "should i wait for iphone 18", "iphone 18e price"],
+      "sources": [
+        {"title": "iPhone 18 and 18e: expected differences (PhoneArena)", "url": "https://www.phonearena.com/reviews/iPhone-18-vs-iPhone-18e-Expected-differences_id8113"}
+      ],
+      "notes_for_writer": "Comparisons are paused: keep this a buying-timing guide with no 'vs' in the title or headline. Release timing is rumored (spring), so don't state a date."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c44"],
+      "working_title": "Galaxy Z Fold 9 S Pen return backed by a second report",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 60,
+      "why_now": "GSMArena reported on Dec. 31 that a second report backs the S Pen's return. This is new since the code hint we pitched on Dec. 28.",
+      "angle": "Buyer's view: what each report actually claims, how strong the evidence is, and whether people who want a stylus on a foldable should hold off on buying one now.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": [
+        "A Second Report Says the S Pen Is Coming Back With the Galaxy Z Fold 9",
+        "Want an S Pen Foldable? Why It May Pay to Wait for the Galaxy Z Fold 9"
+      ],
+      "seo_keywords": ["galaxy z fold 9 s pen", "galaxy z fold 9 leaks"],
+      "sources": [
+        {"title": "Galaxy Z Fold9 S Pen return gets backed by a second report (GSMArena)", "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUpRZ2xLalNneXFFVWFORGN1V00wdmlHVEZVVE5OTjJZam1uVy1rNVJCLUVCd2otX0hjMjJiSENZMmZOWkJLX0RLSkViUGVoQUF6djVoYzYtY3g4a2ZsdDlFSWlBV1FRS0xRY1VwaHg3Qy16eWNSZ1ByU2x0OGJtMmdxYURQZmU1ekNlRkFueVJ5OUhYdGx5MU9BeWJyd2PSAZsBQVVfeXFMTWxyUzRwOE8ycmtOeWZBV214NjI4Z3VoemxjNDFDR2ZZZ2dRMDczeWtzWjNqcHJvUmNiR2d2LS1NUnF4ZFlPdlpVckphUnFiV2JtSVZaa1VtYUFmM1M2TjZBam0yVXY2SzNwaWg2QUctU1JOVTAzS0JySUs2bmNsZFNtX2xhY3ppWGhnU2wwSVFEV0wzeWhCTTBJUVk?oc=5"}
+      ],
+      "notes_for_writer": "Label it a leak. If we already wrote the Dec. 28 S Pen story, update that URL instead of publishing a new one."
+    },
+    {
+      "rank": 8,
+      "candidate_ids": ["c57"],
+      "working_title": "Bittensor TAO hack: founder pledges to repay users",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 57,
+      "why_now": "TAO is trending on CoinGecko today, and CoinDesk and Cointelegraph reported the repayment pledge on Dec. 30. Memeburn: none.",
+      "angle": "What affected holders need to know: how much was taken and recovered, what the repayment promise does and doesn't commit to, and what to check before interacting with the network again.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": [
+        "Bittensor's Founder Says Hacked TAO Users Will Be Repaid. What We Know",
+        "Bittensor Hack: What TAO Holders Should Check While Operations Are Paused"
+      ],
+      "seo_keywords": ["bittensor hack", "tao hack repayment", "is bittensor safe"],
+      "sources": [
+        {"title": "Bittensor founder pledges to repay users after reported $36 million TAO hack (CoinDesk)", "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack"},
+        {"title": "Bittensor co-founder pledges to repay users after $39M hack (Cointelegraph)", "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"}
+      ],
+      "notes_for_writer": "The sources disagree on the total ($36M and $39M): give both. Cointelegraph says about $14M has been recovered. This story is over a day old, so check for updates. No price predictions. Counts toward the AI/crypto weekly cap."
+    }
+  ],
+  "watchlist": [
+    "Anthropic apologizes for two privacy incidents and lists new measures: follow-up to the Dec. 29 Claude Desktop pick",
+    "Motorola Razr 27 / Razr Flex 27, expected at CES",
+    "Galaxy Fit4 tipped for a Jan. 21 launch: update our Dec. 27 price piece if a second source confirms",
+    "iPhone 20 Pro curved display details: update our Dec. 26 cover glass story if they add something new",
+    "Analysis says WhatsApp for Mac can map your relationships without reading messages"
+  ],
+  "upcoming": [
+    {"date": "2027-01-06", "event": "CES 2027 opens in Las Vegas (through Jan. 9)", "prep_idea": "Draft a 'what to expect' piece now: TVs and gaming monitors are already being announced, and Motorola's new Razr foldables are expected"}
+  ]
+}

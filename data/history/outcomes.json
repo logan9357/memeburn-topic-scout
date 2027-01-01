@@ -1,90 +1,5 @@
 [
   {
-    "brief_date": "2026-12-17",
-    "rank": 1,
-    "working_title": "Apple Vision Pro is nearly impossible to buy in US stores: what it means if you want one",
-    "category": "tech",
-    "urgency": "today",
-    "format": "news",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 2,
-    "working_title": "How to try Google's new Gemini agent for free in the US",
-    "category": "ai",
-    "urgency": "today",
-    "format": "how-to",
-    "score": 70,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 3,
-    "working_title": "Google lets schools switch off AI in Search after its FTC settlement",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 68,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 4,
-    "working_title": "Honor Power 3 vs Huawei Nova 17 SE: the big-battery phones compared",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 74,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 5,
-    "working_title": "Galaxy S27 Ultra camera bump measurements leak: what the leaks agree on",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "news",
-    "score": 66,
-    "published": true,
-    "article_url": "https://memeburn.com/galaxy-s27-pro-specs-leak-s26-era-memory-at-a-rumored-1399/",
-    "article_title": "Galaxy S27 Pro Specs Leak: S26-Era Memory at a Rumored $1,399",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 241.4,
-    "pageviews": null
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 6,
-    "working_title": "Gemini 'Agent Understander' app: Pixel 9 reportedly left off the list",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 62,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 7,
-    "working_title": "Windows is working on turning your Android phone into a PC display",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-17",
-    "rank": 8,
-    "working_title": "SEC staff says some DeFi lending doesn't need registration: what it means",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 64,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-18",
     "rank": 1,
     "working_title": "Google Search now limits logged-out users to 30 results on desktop — what changed and how to get around it",
@@ -993,10 +908,10 @@
     "format": "how-to",
     "score": 68,
     "published": true,
-    "article_url": "https://memeburn.com/how-to-use-ai-in-excel/",
-    "article_title": "How to Use AI in Excel and Catch the Mistakes It Leaves Behind",
-    "author": "Marko Nguyen",
-    "hours_to_publish": 57.3,
+    "article_url": "https://memeburn.com/samsung-nice-catch/",
+    "article_title": "Samsung Nice Catch Shows Which App Is Buzzing, Waking or Changing Your Galaxy Phone",
+    "author": "Vincee Cole",
+    "hours_to_publish": 97.4,
     "pageviews": null
   },
   {
@@ -1027,7 +942,12 @@
     "urgency": "today",
     "format": "explainer",
     "score": 62,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/gemini-code-breaking-requests/",
+    "article_title": "Gemini Now Blocks Some Code-Breaking Requests but Still Helps With Homework and Secure Apps",
+    "author": "Vincee Cole",
+    "hours_to_publish": 74.3,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-28",
@@ -1197,6 +1117,91 @@
     "urgency": "evergreen",
     "format": "explainer",
     "score": 60,
+    "published": true,
+    "article_url": "https://memeburn.com/samsung-isocell-hpu-galaxy-s27-ultra/",
+    "article_title": "Samsung Built Its Biggest 200MP Sensor Yet. Leaks Say Vivo Gets It, Not the Galaxy S27 Ultra",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 25.3,
+    "pageviews": null
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 1,
+    "working_title": "Galaxy S27 launch reportedly set for Feb. 17: what to do if you need a phone now",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 80,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 2,
+    "working_title": "SpaceX reportedly trained Grok on Claude: what distillation is and why it matters",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 77,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 3,
+    "working_title": "NSA wants an encryption method used by iMessage replaced faster: are your messages safe?",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 73,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 4,
+    "working_title": "Why is Bitcoin up today? BTC briefly tops $51,000 as short sellers are liquidated",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 70,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 5,
+    "working_title": "Motorola Razr 27 and Razr Flex 27 leaks: colors, size and a Qi2 question before CES",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 6,
+    "working_title": "California limits addictive features for under-16s from Jan. 1: what parents should know",
+    "category": "tech",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 7,
+    "working_title": "Gemini Live may soon control Android apps by voice: what was found",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "news",
+    "score": 62,
+    "published": false
+  },
+  {
+    "brief_date": "2026-12-31",
+    "rank": 8,
+    "working_title": "T-Mobile free line offer is reportedly ending: how to check if you qualify",
+    "category": "phone",
+    "urgency": "today",
+    "format": "news",
+    "score": 58,
     "published": false
   }
 ]

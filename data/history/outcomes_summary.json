@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T05:19:32.766067+00:00",
+  "generated_at": "2027-01-01T05:42:08.192017+00:00",
   "topics_suggested": 109,
-  "topics_published": 22,
+  "topics_published": 23,
   "by_category": {
     "tech": {
       "suggested": 12,
@@ -9,14 +9,8 @@
       "pickup_rate": 0.17,
       "avg_pageviews": null
     },
-    "ai": {
-      "suggested": 18,
-      "published": 2,
-      "pickup_rate": 0.11,
-      "avg_pageviews": null
-    },
     "phone": {
-      "suggested": 69,
+      "suggested": 70,
       "published": 16,
       "pickup_rate": 0.23,
       "avg_pageviews": null
@@ -26,31 +20,37 @@
       "published": 2,
       "pickup_rate": 0.2,
       "avg_pageviews": null
+    },
+    "ai": {
+      "suggested": 17,
+      "published": 3,
+      "pickup_rate": 0.18,
+      "avg_pageviews": null
     }
   },
   "by_format": {
-    "news": {
-      "suggested": 31,
-      "published": 9,
-      "pickup_rate": 0.29,
-      "avg_pageviews": null
-    },
-    "how-to": {
-      "suggested": 18,
-      "published": 4,
-      "pickup_rate": 0.22,
-      "avg_pageviews": null
-    },
     "explainer": {
-      "suggested": 51,
-      "published": 8,
-      "pickup_rate": 0.16,
+      "suggested": 54,
+      "published": 10,
+      "pickup_rate": 0.19,
       "avg_pageviews": null
     },
     "comparison": {
-      "suggested": 7,
+      "suggested": 6,
       "published": 1,
-      "pickup_rate": 0.14,
+      "pickup_rate": 0.17,
+      "avg_pageviews": null
+    },
+    "news": {
+      "suggested": 30,
+      "published": 8,
+      "pickup_rate": 0.27,
+      "avg_pageviews": null
+    },
+    "how-to": {
+      "suggested": 17,
+      "published": 4,
+      "pickup_rate": 0.24,
       "avg_pageviews": null
     },
     "listicle": {
