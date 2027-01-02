@@ -1,85 +1,5 @@
 [
   {
-    "brief_date": "2026-12-18",
-    "rank": 1,
-    "working_title": "Google Search now limits logged-out users to 30 results on desktop — what changed and how to get around it",
-    "category": "tech",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 78,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 2,
-    "working_title": "Android 18 Beta 2 is out for Pixel: what's new and which Pixels can install it",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 74,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 3,
-    "working_title": "Tensor G6 vs Apple A20 Pro: how the chips compare on benchmarks, GPU, AI and battery",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "comparison",
-    "score": 72,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 4,
-    "working_title": "Block to pay $964M over Cash App anti-money laundering failures: what it means for users",
-    "category": "crypto",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 71,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 5,
-    "working_title": "iPhone XS Max is now 'obsolete' on Apple's list: what it means for owners",
-    "category": "phone",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 66,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 6,
-    "working_title": "Moto G Power (2027) leak: leaked renders show a design refresh and a new chipset",
-    "category": "phone",
-    "urgency": "today",
-    "format": "news",
-    "score": 64,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 7,
-    "working_title": "Thinking Machines launches Inkling Interaction, a real-time AI model, in a free US preview",
-    "category": "ai",
-    "urgency": "today",
-    "format": "explainer",
-    "score": 60,
-    "published": false
-  },
-  {
-    "brief_date": "2026-12-18",
-    "rank": 8,
-    "working_title": "Galaxy Z Fold 9 and Z Fold 9 Ultra: what we know so far, and what to expect from the thinner design",
-    "category": "phone",
-    "urgency": "evergreen",
-    "format": "explainer",
-    "score": 58,
-    "published": false
-  },
-  {
     "brief_date": "2026-12-19",
     "rank": 1,
     "working_title": "Gemini Helium vs Hydrogen: what changed in Google's new fast model and what it costs",
@@ -423,10 +343,10 @@
     "format": "news",
     "score": 88,
     "published": true,
-    "article_url": "https://memeburn.com/ios-27-3-1-which-iphones-exposed/",
-    "article_title": "iOS 27.3.1 Fixes an iPhone Flaw Hackers May Have Used. Which iPhones Are Still Exposed?",
+    "article_url": "https://memeburn.com/ios-27-3-1-security-update-what-iphone-xs-and-xr-owners-get/",
+    "article_title": "iOS 27.3.1 Security Update: What iPhone XS and XR Owners Get",
     "author": "Marko Nguyen",
-    "hours_to_publish": 46.9,
+    "hours_to_publish": 238.7,
     "pageviews": null
   },
   {
@@ -1027,7 +947,12 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
-    "published": false
+    "published": true,
+    "article_url": "https://memeburn.com/motorola-razr-2027-should-you-wait-or-buy-the-2026-model/",
+    "article_title": "Motorola Razr 2027: Should You Wait or Buy the 2026 Model?",
+    "author": "Marko Nguyen",
+    "hours_to_publish": 90.7,
+    "pageviews": null
   },
   {
     "brief_date": "2026-12-29",
@@ -1202,6 +1127,86 @@
     "urgency": "today",
     "format": "news",
     "score": 58,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 1,
+    "working_title": "Galaxy S27 prices reportedly rising about 10%: should you buy now or wait?",
+    "category": "phone",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 78,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 2,
+    "working_title": "Grok 5 beta: who can use it, what it costs and where it ranks",
+    "category": "ai",
+    "urgency": "today",
+    "format": "news",
+    "score": 76,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 3,
+    "working_title": "ChatGPT Mac app sent uncommitted code to OpenAI, even with analytics off: what to check",
+    "category": "ai",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 73,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 4,
+    "working_title": "iPhone car keys come to Chevy Tahoe, Suburban and GMC Yukon: how to check yours",
+    "category": "phone",
+    "urgency": "today",
+    "format": "how-to",
+    "score": 68,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 5,
+    "working_title": "Every 15-inch Touch Bar MacBook Pro is now obsolete: what that means for repairs",
+    "category": "tech",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 66,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 6,
+    "working_title": "Should you wait for the iPhone 18 or iPhone 18e? What's expected so far",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "explainer",
+    "score": 64,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 7,
+    "working_title": "Galaxy Z Fold 9 S Pen return backed by a second report",
+    "category": "phone",
+    "urgency": "evergreen",
+    "format": "news",
+    "score": 60,
+    "published": false
+  },
+  {
+    "brief_date": "2027-01-01",
+    "rank": 8,
+    "working_title": "Bittensor TAO hack: founder pledges to repay users",
+    "category": "crypto",
+    "urgency": "today",
+    "format": "explainer",
+    "score": 57,
     "published": false
   }
 ]

@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-02",
+  "language": "en",
+  "summary": "A quiet holiday news day led by Google's Pixel 11 price rise and two AI privacy incidents (Claude and Plaud). Only 7 picks and 3 are phone, short of the 70% target, because the other phone items were too thin. The editorial profile was built Nov. 13, more than 30 days ago (updated since), so a /learn-process refresh is due.",
+  "topics": [
+    {
+      "rank": 1,
+      "candidate_ids": ["c01"],
+      "working_title": "Google raises Pixel 11 prices by up to $350: what each model costs now",
+      "category": "phone",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 85,
+      "why_now": "The Verge, Android Authority, PhoneArena, GSMArena, TechRadar and GizmoChina all report the Jan. 1 increase. No Memeburn story on it yet.",
+      "angle": "A model-by-model old and new price table, plus a live check of whether Amazon, Best Buy and carriers still sell at the old price.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": ["Google Raises Pixel 11 Prices by Up to $350: Every Model's New Price", "Pixel 11 Now Costs More: Where to Check for the Old Price"],
+      "seo_keywords": ["pixel 11 price", "pixel 11 pro price", "pixel 11 price increase", "pixel 11 unlocked"],
+      "sources": [
+        {"title": "The Verge: Google raises Pixel 11 prices by up to $350", "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"},
+        {"title": "Android Authority: Google quietly hikes Pixel 11 prices", "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/"},
+        {"title": "PhoneArena: Google hikes Pixel 11 prices in the US, UK, Germany, and Japan", "url": "https://www.phonearena.com/news/pixel-11-series-prices-now-higher-in-several-countries_id185889"},
+        {"title": "TechRadar: Google pushes up the price of the Pixel 11", "url": "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now"}
+      ],
+      "notes_for_writer": "The Verge: a 512GB model went from $1,019 to $1,099, and the 256GB Pixel 11 Pro was $1,099 before the rise. Confirm which model is which and every new price on the Google Store. Android Authority says only two models escaped in the US. Screenshot live retailer prices with the date."
+    },
+    {
+      "rank": 2,
+      "candidate_ids": ["c03"],
+      "working_title": "Anthropic sent Claude chat titles to a fraud vendor: who is affected and how to update",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "high",
+      "score": 76,
+      "why_now": "The Verge, Engadget, The Decoder and Techmeme reported it on Jan. 1. Anthropic says titles went to Sift from June 2024 to December 2026.",
+      "angle": "A check-yourself guide: which Claude apps and date ranges are covered, what was not affected, and the exact app version to update to.",
+      "format": "news",
+      "est_words": 1200,
+      "headline_options": ["Anthropic Sent Claude Chat Titles to a Fraud Vendor: Are You Affected?", "Claude Data Slip: Update Your iPhone or Android App to This Version"],
+      "seo_keywords": ["claude data leak", "anthropic sift", "claude chat titles", "claude privacy"],
+      "sources": [
+        {"title": "Engadget: Some Claude user data was sent to a fraud detection vendor", "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"},
+        {"title": "The Verge: Anthropic says it unintentionally sent chat and location data to a third party", "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"},
+        {"title": "The Decoder: Anthropic discloses a second Claude data leak", "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"}
+      ],
+      "notes_for_writer": "Per Engadget: update Claude iOS/Android to 1.260709 or later; on web or Desktop, refresh tabs and restart. Location data applies only to some mobile users (September 2025 to July 2026). Verify on Anthropic's support page. The Decoder calls this the second disclosure; link our coverage of the first if we ran it."
+    },
+    {
+      "rank": 3,
+      "candidate_ids": ["c04"],
+      "working_title": "Plaud AI recorder breach: recordings and transcripts were accessed",
+      "category": "ai",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 70,
+      "why_now": "The Verge, Engadget, 9to5Mac and Techmeme reported it on Jan. 1. Plaud says recordings, transcriptions and AI summaries were accessed. No Memeburn coverage found.",
+      "angle": "What Plaud owners should do now, and what people who were recorded by someone else's Plaud can and can't find out.",
+      "format": "news",
+      "est_words": 1100,
+      "headline_options": ["Plaud Breach Exposed Recordings and AI Summaries: What to Do Now", "Use a Plaud Recorder? Check Your Email for This Breach Notice"],
+      "seo_keywords": ["plaud data breach", "plaud breach", "is plaud safe"],
+      "sources": [
+        {"title": "Engadget: Plaud users' recordings and AI summaries were accessed in a breach", "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/"},
+        {"title": "The Verge: Plaud says a hacker may have accessed your private recordings", "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"},
+        {"title": "9to5Mac: Plaud discloses data breach", "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"}
+      ],
+      "notes_for_writer": "Discovered Dec. 15; a subset of customers. Plaud says it has no evidence of misuse and affected workspaces get 90 days of free membership. Read Plaud's own security notice before advising any steps."
+    },
+    {
+      "rank": 4,
+      "candidate_ids": ["c12"],
+      "working_title": "iOS 27 GymKit: how to use your iPhone and AirPods with a treadmill",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 66,
+      "why_now": "9to5Mac published a hands-on on Jan. 2 (UTC), as people start New Year fitness plans. No Memeburn coverage found.",
+      "angle": "Setup steps and the catches (heart-rate source needed, Activity ring delay, treadmill compatibility), tested at a gym if possible.",
+      "format": "how-to",
+      "est_words": 1200,
+      "headline_options": ["Your iPhone and AirPods Can Now Pair With Treadmills: How to Set Up GymKit", "No Apple Watch? Your iPhone Can Use GymKit in iOS 27"],
+      "seo_keywords": ["ios 27 gymkit", "gymkit iphone", "airpods heart rate treadmill"],
+      "sources": [
+        {"title": "9to5Mac: iOS 27 turns your iPhone and AirPods into an Apple Watch at the gym", "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/"}
+      ],
+      "notes_for_writer": "9to5Mac tested on iOS 27 beta 1 with AirPods Pro 3, so re-check behavior on the current release. It names no iPhone models or equipment list; confirm both with Apple. Only claim testing if the team does it."
+    },
+    {
+      "rank": 5,
+      "candidate_ids": ["c19"],
+      "working_title": "Why is Bitcoin down today? BTC falls to about $47,000 after US strikes on Iran",
+      "category": "crypto",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 64,
+      "why_now": "CoinDesk (Jan. 2, 02:25 UTC) reports BTC down about 4% in 24 hours, briefly near $46,600.",
+      "angle": "Why Bitcoin moved while stock and commodity markets were closed for the holiday, with a live price check and the oil and S&P perpetual prices CoinDesk cites.",
+      "format": "explainer",
+      "est_words": 1100,
+      "headline_options": ["Why Is Bitcoin Down Today? BTC Drops to $47,000 After Iran Strikes", "Bitcoin Fell While Wall Street Was Closed: What Moved It"],
+      "seo_keywords": ["why is bitcoin down today", "bitcoin price today", "bitcoin iran"],
+      "sources": [
+        {"title": "CoinDesk: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran", "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"}
+      ],
+      "notes_for_writer": "Single source for a war story: confirm the strikes with a major wire before writing and refresh the price at publish. Keep to the market effect; no predictions or advice. Drop it if BTC has recovered. Counts toward the 5/week AI and crypto cap."
+    },
+    {
+      "rank": 6,
+      "candidate_ids": ["c09"],
+      "working_title": "CES 2027: what to expect and when it starts",
+      "category": "tech",
+      "urgency": "today",
+      "traffic_potential": "medium",
+      "score": 62,
+      "why_now": "The Verge (Jan. 1) and Android Authority (Dec. 31) published previews; the show runs Jan. 6-9. No Memeburn preview found.",
+      "angle": "A reader's calendar of press days and keynotes with how to watch each, marking which announcements are likely to be sold in the US.",
+      "format": "explainer",
+      "est_words": 1300,
+      "headline_options": ["CES 2027: What to Expect and How to Watch the Big Keynotes", "CES 2027 Starts Jan. 6: The Dates and Announcements to Watch"],
+      "seo_keywords": ["ces 2027", "what to expect at ces 2027", "ces 2027 dates"],
+      "sources": [
+        {"title": "The Verge: What to expect at CES 2027", "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"},
+        {"title": "Android Authority: CES 2027, what to expect", "url": "https://www.androidauthority.com/ces-2027-what-to-expect-3748244/"}
+      ],
+      "notes_for_writer": "Neither preview could be fetched for this brief, so read both before writing. Check keynote times on organizer and company pages, and label anything unannounced as expected or rumored."
+    },
+    {
+      "rank": 7,
+      "candidate_ids": ["c12"],
+      "working_title": "iOS 27.4: the announced iPhone features still to come",
+      "category": "phone",
+      "urgency": "evergreen",
+      "traffic_potential": "medium",
+      "score": 58,
+      "why_now": "9to5Mac (Dec. 31) lists features Apple announced that have not shipped, with some already in the iOS 27.4 beta.",
+      "angle": "Split the list into what is in the beta now and what has no date, and show the beta features on a test iPhone.",
+      "format": "explainer",
+      "est_words": 1200,
+      "headline_options": ["iOS 27.4: What's in the Beta and Which Promised Features Are Still Missing", "Waiting on New Siri AI Features? What iOS 27.4 Has So Far"],
+      "seo_keywords": ["ios 27.4 features", "ios 27.4 release date", "ios 27.4 beta"],
+      "sources": [
+        {"title": "9to5Mac: iOS 27.4 features and later", "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/"}
+      ],
+      "notes_for_writer": "In beta per 9to5Mac: Google image search in Safari, customizable Siri voices and an iPhone Duo wallpaper option; Siri Recap is also in the 27.4 beta. Automatic password changes has no new date. Do not state a release date."
+    }
+  ],
+  "watchlist": [
+    "Huawei Nova 17 SE teased with a 12,100mAh battery: revisit at launch",
+    "iPhone 20 Pro display part leak: update our Dec. 26 cover glass story only if it adds something solid",
+    "SpaceX's Grok 5 beta (pitched yesterday): update if access widens",
+    "New state tech laws took effect in January: possible explainer on California's OS-level age checks",
+    "Trump press conference on Iran, 9 a.m. ET Saturday: recheck Bitcoin afterwards"
+  ],
+  "upcoming": [
+    {"date": "2027-01-03", "event": "New Congress is sworn in and the CLARITY Act lapses", "prep_idea": "Draft a \"what happens to US crypto rules now\" explainer"},
+    {"date": "2027-01-06", "event": "CES 2027 opens in Las Vegas (through Jan. 9)", "prep_idea": "Plan daily coverage and who takes which keynotes"}
+  ]
+}
